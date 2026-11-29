@@ -158,7 +158,7 @@ export function cycle04Panel(details, {download, csv, shapes, basin, selectTerri
         body.innerHTML = `${header}${share}<section aria-labelledby="lab-c04-title"><h3 id="lab-c04-title">${title}</h3>${block}</section><p aria-live="polite" class="lab-note" data-c04-status></p>`;
         if (revealLinkedArea) {
           revealLinkedArea = false;
-          details.scrollIntoView({block:'start',behavior:'instant'});
+          if (location.hash === '#laboratorio') details.scrollIntoView({block:'start',behavior:'instant'});
         }
       };
       const update = key => display(pivot, target, key);
@@ -429,6 +429,7 @@ export function cycle04Panel(details, {download, csv, shapes, basin, selectTerri
   return Object.assign(display, {
     open({area,pivot,target,month}) {
       checkSharedEdition = false;
+      revealLinkedArea = false;
       selected.area = Object.hasOwn(areas,area) ? area : 'coverage';
       if (area === 'anomalies') selected.anomalyMonth = validMonth(month) ? month : '';
       if (area === 'orbital') selected.orbitalLayer = target.split('_')[0];

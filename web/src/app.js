@@ -94,12 +94,19 @@ function configureLaboratory() {
   const root = $('laboratorio');
   const open = $('lab-open');
   const state = $('lab-load-state');
-  let loading, controller;
+  const inLab = () => location.hash === '#laboratorio';
+  let loading, controller, intent;
   function show() {
     if (loading) return loading;
     open.disabled = true;
     state.textContent = 'Verificando o pacote experimental…';
-    loading = import('./laboratory.js').then(({mountLaboratory}) => mountLaboratory(root,params)).then(result => {
+    loading = import('./laboratory.js').then(({mountLaboratory}) => mountLaboratory(root,params,inLab)).then(result => {
+      if (!result) {
+        state.textContent = '';
+        open.disabled = false;
+        loading = undefined;
+        return null;
+      }
       controller = result;
       return result;
     }).catch(error => {
@@ -110,18 +117,25 @@ function configureLaboratory() {
     });
     return loading;
   }
-  open.addEventListener('click', () => { location.hash = 'laboratorio'; void show(); });
-  window.addEventListener('hashchange', () => { if (location.hash === '#laboratorio') void show(); });
-  if (location.hash === '#laboratorio') void show();
-  return {
-    getController:() => controller,
-    async open(area, selection) {
-      location.hash = 'laboratorio';
-      const target = await show();
-      if (target) await target.open(area,selection);
-      else root.scrollIntoView({block:'start',behavior:'instant'});
-    },
-  };
+  async function openArea(area, selection) {
+    const requested = {area, selection};
+    intent = requested;
+    location.hash = 'laboratorio';
+    const [target, selected] = await Promise.all([show(), selection]);
+    if (intent !== requested || !inLab()) return;
+    if (target) await target.open(area,selected);
+    else root.scrollIntoView({block:'start',behavior:'instant'});
+  }
+  open.addEventListener('click', () => {
+    if (inLab() && intent) void openArea(intent.area,intent.selection);
+    else { location.hash = 'laboratorio'; void show(); }
+  });
+  window.addEventListener('hashchange', () => {
+    if (!inLab()) intent = undefined;
+    else if (!intent) void show();
+  });
+  if (inLab()) void show();
+  return {getController:() => controller,open:openArea};
 }
 
 function selectPivot(id, mapSource = false) {
@@ -257,6 +271,20 @@ async function start() {
     $('package-info').innerHTML=`<dt>Pacote científico original</dt><dd>${esc(data.manifest.source_package_sha256 || data.manifest.package_sha256)}</dd><dt>Pacote público derivado</dt><dd>${esc(data.manifest.package_sha256)}</dd><dt>Agregação temporal</dt><dd>Mediana das medianas de cenas aceitas, com pesos iguais.</dd>`;
     map=createMap($('map'),data.pivots,id=>selectPivot(String(id),true));
     bind(); map.select(state.pivot); render();
+    const initialHash = location.hash;
+    const laboratory = configureLaboratory();
+    const workspace = mountProduct(laboratory.open,params.toString());
+    $('start-showcase').addEventListener('click', async () => {
+      const button = $('start-showcase');
+      button.disabled = true;
+      try {
+        const { startShowcase } = await import('./showcase.js');
+        await startShowcase({button,workspace,laboratory});
+      } catch (error) { $('showcase-status').textContent = error.message; }
+      finally { button.disabled = false; }
+    });
+    const destination = initialHash.slice(1) || (params.get('section') === 'investigacao' ? 'investigacao' : '');
+    if (destination) requestAnimationFrame(() => { if (location.hash === initialHash) $(destination)?.scrollIntoView(); });
     studiesUI = await mountStudies($('estudos'), {
       onStudy: region => investigation?.setSelection({ region, pivot:region === 'paracatu-mg' ? state.pivot : undefined, index:region === 'paracatu-mg' ? state.target : 'ndvi', a:undefined, b:undefined }),
       onPivot: pivot => investigation?.setSelection({ region:'guadalupe-pi', pivot, index:studiesUI?.getState().index }),
@@ -285,18 +313,6 @@ async function start() {
       location.hash='investigacao'; $('investigacao').scrollIntoView();
     } });
     configureDemo(studies);
-    const laboratory = configureLaboratory();
-    const workspace = mountProduct((area, selection) => laboratory.open(area,selection),params.toString());
-    $('start-showcase').addEventListener('click', async () => {
-      const button = $('start-showcase');
-      button.disabled = true;
-      try {
-        const { startShowcase } = await import('./showcase.js');
-        await startShowcase({button,workspace,laboratory});
-      } catch (error) { $('showcase-status').textContent = error.message; }
-      finally { button.disabled = false; }
-    });
-    if (location.hash || params.get('section') === 'investigacao') requestAnimationFrame(()=>$(location.hash ? location.hash.slice(1) : 'investigacao')?.scrollIntoView());
   } catch (error) {
     $('app').innerHTML=`<main class="load-error"><img src="${mark}" alt=""/><h1>Não foi possível abrir o pacote científico.</h1><p>${esc(error.message)}</p><p>Confirme os arquivos do build e sirva a aplicação por HTTP.</p><button onclick="location.reload()">Tentar novamente</button></main>`;
     console.error(error);

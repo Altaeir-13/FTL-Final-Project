@@ -63,8 +63,9 @@ function labState(data) {
     outsidePilot: query.get('lab_scope') === 'outside' };
 }
 
-export async function mountLaboratory(root, initialSearch) {
+export async function mountLaboratory(root, initialSearch, inLab) {
   const { data, verifiedImage } = await loadLab();
+  if (!inLab()) return null;
   const state = labState(data);
   const $ = id => root.querySelector(`#${id}`);
   const common = Object.fromEntries(Object.entries({ scene: data.common, 'scene-nov': data.common_november })
@@ -406,8 +407,9 @@ export async function mountLaboratory(root, initialSearch) {
       }
       if (selection?.index) { state.target = `${selection.index}_median`; $('lab-index').value = state.target; }
       render();
-      await renderCycle04.open({area,pivot:state.pivot,target:state.target,month:selection?.month});
+      const opening = renderCycle04.open({area,pivot:state.pivot,target:state.target,month:selection?.month});
       $('lab-cycle04').scrollIntoView({block:'start',behavior:'instant'});
+      await opening;
     },
     capture:() => ({...state,cycle04:renderCycle04.capture(),map:map?.getView()}),
     restore(saved = initial) {

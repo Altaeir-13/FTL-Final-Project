@@ -1,6 +1,6 @@
 import { investigationId } from './investigation-data.js';
 
-export const AQUACLIMA_VERSION = '2.0.0-ciclo06';
+export const AQUACLIMA_VERSION = '2.0.0-ciclo06-hotfix1';
 const REPOSITORY = 'https://github.com/Altaeir-13/FTL-Final-Project';
 const METHODOLOGY = `${REPOSITORY}/blob/main/docs/investigacao-guiada-ftl.md`;
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));

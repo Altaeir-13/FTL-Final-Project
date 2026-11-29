@@ -125,13 +125,14 @@ export function mountProduct(openLab, search) {
     lastLink = link;
     if (link.dataset.territoryOpen) {
       const region = link.dataset.territoryOpen;
-      await (await getWorkspace({region,pivot:region === 'guadalupe' ? 'PI:5795' : '8087'})).select({region});
       location.hash = 'observatorio';
-      await navigate();
+      await (await getWorkspace({region,pivot:region === 'guadalupe' ? 'PI:5795' : '8087'})).select({region});
+      if (location.hash === '#observatorio') await navigate();
     } else {
-      const selection = workspace ? (await workspace).getState() : undefined;
-      await openLab(link.dataset.labArea,selection);
+      const selection = workspace?.then(target => target.getState(), () => undefined);
+      const opening = openLab(link.dataset.labArea,selection);
       await navigate();
+      await opening;
     }
   });
   window.addEventListener('hashchange', event => void navigate(event.detail?.preserveScroll));
