@@ -1,0 +1,74 @@
+{
+  "history_sha256": "b9366ac7496115467ffd59d798dfd886b12f33d4edd0520a817a01547badbb1b",
+  "web_manifest_sha256": "487517f974e5131760b698007e04c5b3469b7f5b2186c9a8718321f2fee4910e",
+  "files": {
+    "ana-8087-rgb-e-delta.png": {
+      "bytes": 9846,
+      "sha256": "cca8d9e793b2c8e79d6f0afe488b1f76553b3b6e7ff0524b7227572206f286a0"
+    },
+    "anomalies.json": {
+      "bytes": 33109,
+      "sha256": "0df0b4f1f283cf7a8d59d33df0c937f4336f2deaedcb12502e8972f561d0ab70"
+    },
+    "bridge-variants.json": {
+      "bytes": 3142,
+      "sha256": "34cfc5662aac7c745c42b27b46b7fa78d16c05e3f68e9bc832e6577137893963"
+    },
+    "bridge.json": {
+      "bytes": 4254,
+      "sha256": "740480b35cf685e079dc1e7b4c05518f4755a84ed7d24b2d923f8e3c43cbd522"
+    },
+    "coverage-sources-and-gaps.json": {
+      "bytes": 61510,
+      "sha256": "19e880bde029868e4445e9398581f0799dd8b22a0dd11b9e781fc1c697dfb2bc"
+    },
+    "edge-investigacao.png": {
+      "bytes": 117351,
+      "sha256": "b68beee929e9ee68eed289a1c18b90b8482a531f4455f6753c9d1848a3efa19a"
+    },
+    "edge-mobile-orbital.png": {
+      "bytes": 30539,
+      "sha256": "5d0886d152bf91a332f5993b7663d2d3b39b1e5cc9105ace7a1e6da2c2654762"
+    },
+    "guadalupe.json": {
+      "bytes": 14088,
+      "sha256": "09b13242302f6d7d653ab217f77daf163f28f4c66bb355a138505a0288762250"
+    },
+    "observatory.json": {
+      "bytes": 3847,
+      "sha256": "be17ef798f30cd41301e13b9eea0c7d3e4da0c520db8e20478c49c04a4bdbd4c"
+    },
+    "orbital.json": {
+      "bytes": 26468,
+      "sha256": "c73a80529d76ec58d6ad48ed1c77be16f3b86a29a8c81370ed1024014f2a8897"
+    },
+    "paired-before-after.json": {
+      "bytes": 86538,
+      "sha256": "d681d1c327139863dabf9d0233f464781350d7f0dc385e81cc2b0283fc8f4bc2"
+    },
+    "radar.json": {
+      "bytes": 21083,
+      "sha256": "2494b08ac8e0202274f4ee1c2e0842ba02eafbc7112ef84fe76d303860678583"
+    },
+    "radiometric-impact.json": {
+      "bytes": 5409,
+      "sha256": "9570f1ed0d6e102efa2fd577eea46a37bba45a17631d23d118d587f8f2a84d09"
+    },
+    "recovery.json": {
+      "bytes": 206810,
+      "sha256": "b288b985deffcff995c828b3b5afa15a48e860f579e6b696b33c9ac46956a569"
+    },
+    "resources.json": {
+      "bytes": 1151,
+      "sha256": "f91c024f59e0bd3fd1439b4da6eb7e31b0de8730c4f15680a946bcc73b34735c"
+    },
+    "validation-development.json": {
+      "bytes": 100997,
+      "sha256": "97a524915f29ca64e1588eaf2fc760dbbbb247dcd39b020678a99d622b661c1a"
+    },
+    "validation-replay.json": {
+      "bytes": 47886,
+      "sha256": "e43b7696a05cc289b371e0841138deb386c835b7fdfd08f090524921ea994a97"
+    }
+  }
+}

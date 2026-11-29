@@ -1,12 +1,23 @@
 import { investigationId } from './investigation-data.js';
 
-export const AQUACLIMA_VERSION = '1.1.0';
+export const AQUACLIMA_VERSION = '2.0.0-ciclo06-hotfix1';
 const REPOSITORY = 'https://github.com/Altaeir-13/FTL-Final-Project';
 const METHODOLOGY = `${REPOSITORY}/blob/main/docs/investigacao-guiada-ftl.md`;
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 const numeric = value => Number.isFinite(value) ? String(value).replace('.', ',') : 'Ausente';
 const valueWithUnit = (value, unit) => Number.isFinite(value) ? `${numeric(value)} ${unit}` : 'Ausente';
 const statusLabel = status => ({ completed: 'Estudo científico concluído', exploratory_portability: 'Prova exploratória de portabilidade · sem modelo regional validado' }[status] || status || 'Ausente');
+
+export function evidenceReopening(href, label = 'Reabrir a investigação na mesma edição') {
+  const url = new URL(href);
+  const isPublic = url.origin === 'https://altaeir-13.github.io' &&
+    /^\/FTL-Final-Project\/(?:index\.html)?$/.test(url.pathname);
+  if (isPublic) {
+    return `<p><strong>Exportação pública.</strong> <a href="${esc(url.href)}">${esc(label)}</a></p>`;
+  }
+  return `<p><strong>Exportação local.</strong> Extraia a edição indicada no pacote AquaClima e execute <code>offline/INICIAR.cmd</code> ou <code>python offline/servir.py</code>. No navegador, acrescente o trecho abaixo ao endereço informado pelo servidor, a partir de <code>?</code>. O trecho funciona com a porta configurada e conserva a seleção e os hashes.</p>
+    <p><code data-evidence-reopen="offline" style="overflow-wrap:anywhere">${esc(url.search + url.hash)}</code></p>`;
+}
 let activeDialog;
 let activePrintRoot;
 let previousFocus;
@@ -74,7 +85,7 @@ export function renderEvidenceReport(snapshot, generatedAt = snapshot.generatedA
     ['Pixels conjuntos válidos · %', numeric(a.valid_pixel_pct), numeric(b.valid_pixel_pct), 'Não calculada'],
   ];
   return `<article id="evidence-document" class="evidence-document" aria-labelledby="evidence-title">
-    <header class="evidence-heading"><p class="evidence-kicker">CIÊNCIA ABERTA · FUTURE TECH LEADERS BRASIL</p><h1 id="evidence-title">Ficha de Evidências — AquaClima</h1><p>Sistema AquaClima ${esc(snapshot.systemVersion || AQUACLIMA_VERSION)} · análise descritiva de observações publicadas</p></header>
+    <header class="evidence-heading"><p class="evidence-kicker">AQUACLIMA · CIÊNCIA ABERTA</p><h1 id="evidence-title">Ficha de Evidências — AquaClima</h1><p>Sistema AquaClima ${esc(snapshot.systemVersion || AQUACLIMA_VERSION)} · análise descritiva de observações publicadas</p></header>
     <dl class="evidence-identification"><dt>Território / nível de evidência</dt><dd>${esc(study.label)} · ${esc(statusLabel(study.status))}</dd><dt>Pivô ANA / município</dt><dd>${esc(pivot.id)} · ${esc(pivot.municipality || study.label)}${pivot.uf ? ` / ${esc(pivot.uf)}` : ''}</dd><dt>Área do polígono</dt><dd>${esc(valueWithUnit(pivot.area_ha, 'ha'))}</dd><dt>Período disponível / cobertura contínua</dt><dd>${esc(pivot.period?.from || 'Ausente')} a ${esc(pivot.period?.to || 'Ausente')} · ${esc(pivot.observedMonths ?? 'Ausente')}/${esc(pivot.calendarMonths ?? 'Ausente')} meses observados · ${esc(pivot.acceptedObservations ?? 'Ausente')} observações aceitas</dd><dt>Granularidade comparada</dt><dd>${study.granularity === 'month' ? 'Agregado mensal: mediana das medianas espaciais de cenas aceitas, com pesos iguais.' : 'Observação por cena: mediana espacial dos pixels válidos na data efetiva.'}</dd><dt>Observações A → B</dt><dd>${esc(a.label)} → ${esc(b.label)}</dd><dt>Identificador determinístico da investigação</dt><dd class="evidence-hash" data-report-id>${esc(snapshot.investigationId || 'Ausente')}</dd></dl>
     <section><h2>Valores observados e diferenças assinadas</h2><p>Δ = B − A, em unidades adimensionais. Não corresponde a variação percentual nem à diferença absoluta. Valores preservam a precisão numérica publicada.</p><table class="evidence-values"><caption>Índices, chuva e qualidade da seleção congelada nesta ficha</caption><thead><tr><th scope="col">Indicador</th><th scope="col">A · ${esc(a.label)}</th><th scope="col">B · ${esc(b.label)}</th><th scope="col">Δ (B − A)</th></tr></thead><tbody>${rows.map(([name,av,bv,delta]) => `<tr><th scope="row">${esc(name)}</th><td>${esc(av)}</td><td>${esc(bv)}</td><td>${esc(delta)}</td></tr>`).join('')}</tbody></table><p>${study.granularity === 'month' ? 'A qualidade informa o menor percentual de pixels válidos entre as cenas aceitas de cada mês.' : 'A qualidade informa os pixels conjuntos válidos na cena selecionada.'} Aceitação científica por cena: ≥70%. Abaixo de 80% exige atenção à qualidade.</p><p>Intervalo: ${esc(interval.calendarMonths)} meses de calendário${interval.days == null ? ' (agregados mensais; sem intervalo diário único)' : `; ${esc(interval.days)} dias entre aquisições`}. Meses sem observação entre A e B: ${esc(interval.unobservedMonths?.length ? interval.unobservedMonths.join(' · ') : 'Nenhum')}.</p><p>CHIRPS v3 é contexto regional do mês completo; não mede chuva nem consumo de água individualmente no pivô. Os acumulados de A e B não representam toda a precipitação entre as observações.</p></section>
     <section><h2>O que as evidências permitem concluir?</h2><p>${esc(snapshot.synthesis)}</p></section>
@@ -82,7 +93,7 @@ export function renderEvidenceReport(snapshot, generatedAt = snapshot.generatedA
     <section class="evidence-provenance"><h2>Identificadores e proveniência Sentinel-2</h2>${sceneDetails(a, 'A')}${sceneDetails(b, 'B')}</section>
     <section><h2>Limitações científicas</h2><ul>${(snapshot.limitations || []).map(item => `<li>${esc(item)}</li>`).join('')}</ul><p>Fenologia, colheita, manejo, solo exposto e condições ambientais podem contribuir para as diferenças. As evidências disponíveis não permitem atribuir uma causa específica. Não constituem laudo agronômico ou diagnóstico de irrigação.</p></section>
     <section class="evidence-utility"><h2>Possível utilidade da investigação</h2><p>Organizar evidências rastreáveis e identificar períodos para revisão por pesquisadores, estudantes e profissionais. Não comprova ganho econômico, economia de água ou falha de irrigação.</p></section>
-    <footer class="evidence-footer"><h2>Reprodutibilidade</h2><dl><dt>Versão do pacote científico</dt><dd>${esc(study.version)}</dd><dt>Pacote SHA-256</dt><dd class="evidence-hash">${esc(study.packageHash)}</dd>${Object.entries(study.sourceFiles || {}).map(([name, hash]) => `<dt>Arquivo público ${esc(name)} · SHA-256</dt><dd class="evidence-hash">${esc(hash)}</dd>`).join('')}<dt>Parâmetros da investigação</dt><dd class="evidence-hash">${esc(JSON.stringify(snapshot.parameters || {}))}</dd><dt>Gerada em (UTC) — data da ficha, distinta das datas dos dados</dt><dd>${esc(generated.toISOString())}</dd></dl><p><a href="${METHODOLOGY}" target="_blank" rel="noreferrer">Metodologia e regras da investigação</a> · <a href="${REPOSITORY}" target="_blank" rel="noreferrer">Repositório AquaClima</a></p><p class="evidence-link">${REPOSITORY}/blob/main/docs/investigacao-guiada-ftl.md</p><p>O identificador científico deriva do território, pivô, observações, pacote e parâmetros. A data de geração não participa dessa identidade. Esta ficha preserva a seleção no momento da geração, independentemente de mudanças posteriores na interface.</p></footer>
+    <footer class="evidence-footer"><h2>Reprodutibilidade</h2><dl><dt>Versão do pacote científico</dt><dd>${esc(study.version)}</dd><dt>Pacote SHA-256</dt><dd class="evidence-hash">${esc(study.packageHash)}</dd>${Object.entries(study.sourceFiles || {}).map(([name, hash]) => `<dt>Arquivo público ${esc(name)} · SHA-256</dt><dd class="evidence-hash">${esc(hash)}</dd>`).join('')}<dt>Parâmetros da investigação</dt><dd class="evidence-hash">${esc(JSON.stringify(snapshot.parameters || {}))}</dd><dt>Gerada em (UTC) — data da ficha, distinta das datas dos dados</dt><dd>${esc(generated.toISOString())}</dd></dl>${snapshot.reopenHref ? evidenceReopening(snapshot.reopenHref) : ''}<p>O identificador conserva território, pivô, observações, pacote e parâmetros da seleção. <a href="${METHODOLOGY}" target="_blank" rel="noreferrer">Metodologia</a> · <a href="${REPOSITORY}" target="_blank" rel="noreferrer">Repositório</a></p></footer>
   </article>`;
 }
 
@@ -100,12 +111,18 @@ export function closeEvidenceReport() {
 
 export async function openEvidenceReport(snapshot) {
   const copy = await createEvidenceSnapshot(snapshot);
+  openPrintableEvidence(renderEvidenceReport(copy));
+  return copy;
+}
+
+export function openPrintableEvidence(markup, {utility = true, returnFocus = document.activeElement} = {}) {
   closeEvidenceReport();
-  previousFocus = document.activeElement;
+  previousFocus = returnFocus;
   const dialog = document.createElement('dialog');
   dialog.id = 'evidence-report';
   dialog.setAttribute('aria-labelledby', 'evidence-title');
-  dialog.innerHTML = `<div class="evidence-toolbar"><div><strong>Prévia de impressão A4</strong><span>Seleção preservada nesta ficha. Use “Salvar como PDF” no navegador.</span></div><label><input type="checkbox" id="evidence-utility-toggle" checked/> Incluir possível utilidade</label><button type="button" id="evidence-print" class="primary-button">Imprimir / salvar como PDF</button><button type="button" id="evidence-close" class="secondary-button">Fechar ficha</button><span id="evidence-print-status" role="status"></span></div>${renderEvidenceReport(copy)}`;
+  const checkbox = utility ? '<label><input type="checkbox" id="evidence-utility-toggle" checked/> Incluir possível utilidade</label>' : '';
+  dialog.innerHTML = `<div class="evidence-toolbar"><div><strong>Prévia de impressão A4</strong><span>Seleção preservada nesta ficha. Use “Salvar como PDF” no navegador.</span></div>${checkbox}<button type="button" id="evidence-print" class="primary-button">Imprimir / salvar como PDF</button><button type="button" id="evidence-close" class="secondary-button">Fechar ficha</button><span id="evidence-print-status" role="status"></span></div>${markup}`;
   // Native top-layer dialogs can clip content across printed pages in Chromium.
   // A separate normal-flow copy holds exactly the same immutable document.
   const printRoot = document.createElement('div');
@@ -125,7 +142,7 @@ export async function openEvidenceReport(snapshot) {
   activePrintRoot = printRoot;
   dialog.addEventListener('cancel', event => { event.preventDefault(); closeEvidenceReport(); });
   dialog.querySelector('#evidence-close').addEventListener('click', closeEvidenceReport);
-  dialog.querySelector('#evidence-utility-toggle').addEventListener('change', event => {
+  dialog.querySelector('#evidence-utility-toggle')?.addEventListener('change', event => {
     dialog.querySelector('.evidence-utility').hidden = !event.target.checked;
     printRoot.querySelector('.evidence-utility').hidden = !event.target.checked;
   });
@@ -146,5 +163,4 @@ export async function openEvidenceReport(snapshot) {
   document.body.classList.add('evidence-report-open');
   dialog.showModal();
   dialog.querySelector('#evidence-print').focus();
-  return copy;
 }

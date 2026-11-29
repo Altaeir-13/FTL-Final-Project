@@ -1,0 +1,73 @@
+{
+  "contract": "aquaclima-lab-1",
+  "files": {
+    "17373-2025-03-04-false_colour.png": {
+      "bytes": 1361,
+      "sha256": "97ccebfffbb5b1af2ffd17e18d51ce9556fb3f50a059f76d2dfbf67834d1883d"
+    },
+    "17373-2025-03-04-ndmi.png": {
+      "bytes": 884,
+      "sha256": "5d5b29cb953d2f5f945d2be1d9bcd7e9db7e35ec6230ae148ad376b45e3aa9b3"
+    },
+    "17373-2025-03-04-ndvi.png": {
+      "bytes": 723,
+      "sha256": "c31fa2f4f504eb02e5f419727a02c7ff45a07d7913e36d75e3315a8276117cf4"
+    },
+    "17373-2025-04-03-false_colour.png": {
+      "bytes": 1685,
+      "sha256": "30fb4c40af4caa9cb957dde6ebc068f5edfca22f87a038e277f1368a477d6464"
+    },
+    "17373-2025-04-03-ndmi.png": {
+      "bytes": 1488,
+      "sha256": "e4899e9bced405fe61ce5aa4a2a20af681f3e7ecb09936362f9e4c8a713f4500"
+    },
+    "17373-2025-04-03-ndvi.png": {
+      "bytes": 1706,
+      "sha256": "bb5572bf05a9599ced8428a3967386e9b9edca660eda0982f964146af108bd13"
+    },
+    "17373-delta-ndmi.png": {
+      "bytes": 1446,
+      "sha256": "116e6244099b3daf4ec7422e9860be2987770722038bd78420d4f32cda977fac"
+    },
+    "17373-delta-ndvi.png": {
+      "bytes": 655,
+      "sha256": "6480291ee73e561c7e5ee0831211b15f511a5e6cc0ec04fe0d93dbe97d192448"
+    },
+    "8087-2025-07-02-false_colour.png": {
+      "bytes": 2438,
+      "sha256": "e9c4d1c61ac077181b451b5740a9a8a8450340da37e694c103cefbde3320f519"
+    },
+    "8087-2025-07-02-ndmi.png": {
+      "bytes": 2073,
+      "sha256": "774c678fe5ba9cf391c490e9d4ac64d8e6bbe17085d85f88ca72190304655b7a"
+    },
+    "8087-2025-07-02-ndvi.png": {
+      "bytes": 2268,
+      "sha256": "0db713f672072e9335f0d534df19a40f62eade1ef3ddcaa34aa8fad30c3f8ea4"
+    },
+    "8087-2025-07-22-false_colour.png": {
+      "bytes": 2624,
+      "sha256": "cec9c5aef934a84cff51cb2c58d796f4a33e18b39efc54f49c963ca8b1799c70"
+    },
+    "8087-2025-07-22-ndmi.png": {
+      "bytes": 2032,
+      "sha256": "db9e9c713b7c0c2cd04cfecfeb21b569c3572d95034f2d10b2673e7d3368b2ef"
+    },
+    "8087-2025-07-22-ndvi.png": {
+      "bytes": 2819,
+      "sha256": "d81cbc93b405a8542396553de9dab761a23c1283cfe6bd52e0e04718d48a69f5"
+    },
+    "8087-delta-ndmi.png": {
+      "bytes": 3513,
+      "sha256": "a1c8131ac4d1fbd0e228b17088c974b09a99a2f57453447389cdfe89969c81b8"
+    },
+    "8087-delta-ndvi.png": {
+      "bytes": 3560,
+      "sha256": "e8a3b56e72d02119249ff9a26651d6c2a9e98fffa47f8350f5f1f68ad3f811a3"
+    },
+    "data.json": {
+      "bytes": 1272471,
+      "sha256": "f08f4651236e5e454bc8bcb26c788017a179cc9f237ed0556fddd4737507135a"
+    }
+  }
+}

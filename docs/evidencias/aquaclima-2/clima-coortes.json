@@ -1,0 +1,363 @@
+{
+  "protocol": "chirps-v3-final-month-start-lags-2-4-v1",
+  "cohorts": {
+    "sao-marcos-5": {
+      "coverage_by_year": {
+        "2022": {
+          "pivot_months": 60,
+          "pivots": 5,
+          "native_cells": 1,
+          "lag2_available": 50,
+          "three_month_total_available": 40,
+          "valid_rainfall_samples": 60,
+          "sampled_rainfall_months": 12
+        },
+        "2023": {
+          "pivot_months": 60,
+          "pivots": 5,
+          "native_cells": 1,
+          "lag2_available": 60,
+          "three_month_total_available": 60,
+          "valid_rainfall_samples": 60,
+          "sampled_rainfall_months": 12
+        },
+        "2024": {
+          "pivot_months": 60,
+          "pivots": 5,
+          "native_cells": 1,
+          "lag2_available": 60,
+          "three_month_total_available": 60,
+          "valid_rainfall_samples": 60,
+          "sampled_rainfall_months": 12
+        },
+        "2025": {
+          "pivot_months": 60,
+          "pivots": 5,
+          "native_cells": 1,
+          "lag2_available": 60,
+          "three_month_total_available": 60,
+          "valid_rainfall_samples": 60,
+          "sampled_rainfall_months": 12
+        }
+      },
+      "pivots": {
+        "path": "data/processed/pivots.geojson",
+        "bytes": 60231,
+        "sha256": "b7da39ab1b08f1ee7280b6fefe976685b699b9e09b43c0364852679f50991878"
+      },
+      "outputs": {
+        "precipitation": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-5/precipitation.csv",
+          "bytes": 53224,
+          "sha256": "1dce5a1ab4983276da6954306a59815f0db50adb05ac68cbdb9b9b82a491c105"
+        },
+        "features": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-5/antecedent-features.csv",
+          "bytes": 25342,
+          "sha256": "15f8c5333ca0c0ea7d4a511fca9db3a95f74dfad3e4e002fe34865c78cb756aa"
+        },
+        "precipitation_2025": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-5/precipitation-2025.csv",
+          "bytes": 11745,
+          "sha256": "14a15b043a7db2d527d0ffb58de146c5f059ac7bb92621b92943abf51d200677"
+        }
+      },
+      "spectral_monthly": {
+        "path": "web/data/packages/7a072a6e29688039b5b775663262ecf6338b35c41386264e75ee789f93068a4d/monthly.csv",
+        "bytes": 205823,
+        "sha256": "ddffa80c402fc089f20d7c3cab52f678b3239335487ee9cdaea0c2c061832fb4"
+      },
+      "paired_with_accepted_spectral_months_by_year": {
+        "2022": {
+          "pivot_months": 35,
+          "pivots": 5,
+          "native_cells": 1,
+          "lag2_available": 35,
+          "three_month_total_available": 25
+        },
+        "2023": {
+          "pivot_months": 57,
+          "pivots": 5,
+          "native_cells": 1,
+          "lag2_available": 57,
+          "three_month_total_available": 57
+        },
+        "2024": {
+          "pivot_months": 49,
+          "pivots": 5,
+          "native_cells": 1,
+          "lag2_available": 49,
+          "three_month_total_available": 49
+        }
+      },
+      "manifest": {
+        "path": "data/aquaclima-2.0/chirps/sao-marcos-5/climate-manifest.json",
+        "sha256": "ed6664909a05906498aede716517e5b1ac470a589b2d430f6762c9324c03236f"
+      }
+    },
+    "sao-marcos-10": {
+      "coverage_by_year": {
+        "2022": {
+          "pivot_months": 120,
+          "pivots": 10,
+          "native_cells": 6,
+          "lag2_available": 100,
+          "three_month_total_available": 80,
+          "valid_rainfall_samples": 120,
+          "sampled_rainfall_months": 12
+        },
+        "2023": {
+          "pivot_months": 120,
+          "pivots": 10,
+          "native_cells": 6,
+          "lag2_available": 120,
+          "three_month_total_available": 120,
+          "valid_rainfall_samples": 120,
+          "sampled_rainfall_months": 12
+        },
+        "2024": {
+          "pivot_months": 120,
+          "pivots": 10,
+          "native_cells": 6,
+          "lag2_available": 120,
+          "three_month_total_available": 120,
+          "valid_rainfall_samples": 120,
+          "sampled_rainfall_months": 12
+        },
+        "2025": {
+          "pivot_months": 120,
+          "pivots": 10,
+          "native_cells": 6,
+          "lag2_available": 120,
+          "three_month_total_available": 120,
+          "valid_rainfall_samples": 120,
+          "sampled_rainfall_months": 12
+        }
+      },
+      "pivots": {
+        "path": "data/aquaclima-2/territory/sao-marcos-v1/cohort-10.geojson",
+        "bytes": 56419,
+        "sha256": "2f98f0dba6ed61e25a72f24f64c3c3c117a3bcb7b0b7f46c4b9149e72b5347fd"
+      },
+      "outputs": {
+        "precipitation": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-10/precipitation.csv",
+          "bytes": 106248,
+          "sha256": "456015075bd30eb1c758ddb6b0f7d0f45fba27d6fe8b7e334ff09b6f27130f61"
+        },
+        "features": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-10/antecedent-features.csv",
+          "bytes": 50547,
+          "sha256": "05a2483ca8746cda3d7adf3e001057de450f6f7afb3c0494cba6816f6c980d1c"
+        },
+        "precipitation_2025": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-10/precipitation-2025.csv",
+          "bytes": 23313,
+          "sha256": "35e5e19647da6ece2ec5b7e13120624e316c838821966a05deb1f09086cd4e7b"
+        }
+      },
+      "manifest": {
+        "path": "data/aquaclima-2.0/chirps/sao-marcos-10/climate-manifest.json",
+        "sha256": "bdd16ddbd09c73b312ca4d896bc3b29d5f16c9dcd35fe393d6028a52daa84458"
+      }
+    },
+    "sao-marcos-20": {
+      "coverage_by_year": {
+        "2022": {
+          "pivot_months": 240,
+          "pivots": 20,
+          "native_cells": 16,
+          "lag2_available": 200,
+          "three_month_total_available": 160,
+          "valid_rainfall_samples": 240,
+          "sampled_rainfall_months": 12
+        },
+        "2023": {
+          "pivot_months": 240,
+          "pivots": 20,
+          "native_cells": 16,
+          "lag2_available": 240,
+          "three_month_total_available": 240,
+          "valid_rainfall_samples": 240,
+          "sampled_rainfall_months": 12
+        },
+        "2024": {
+          "pivot_months": 240,
+          "pivots": 20,
+          "native_cells": 16,
+          "lag2_available": 240,
+          "three_month_total_available": 240,
+          "valid_rainfall_samples": 240,
+          "sampled_rainfall_months": 12
+        },
+        "2025": {
+          "pivot_months": 240,
+          "pivots": 20,
+          "native_cells": 16,
+          "lag2_available": 240,
+          "three_month_total_available": 240,
+          "valid_rainfall_samples": 240,
+          "sampled_rainfall_months": 12
+        }
+      },
+      "pivots": {
+        "path": "data/aquaclima-2/territory/sao-marcos-v1/cohort-20.geojson",
+        "bytes": 141140,
+        "sha256": "70208cc998a53af7a1f64f50b4b1860f2d177b36b8211e4ccab863f999b2ee2b"
+      },
+      "outputs": {
+        "precipitation": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-20/precipitation.csv",
+          "bytes": 212388,
+          "sha256": "f6ec5bb0235fbf176a53ecb865b2d3fce82db139263876806207c53c7e3e4d2d"
+        },
+        "features": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-20/antecedent-features.csv",
+          "bytes": 101036,
+          "sha256": "e76f4a2ade21313243cfd5f5cc3821dc14412410af6b754cea6829f03ab788cb"
+        },
+        "precipitation_2025": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-20/precipitation-2025.csv",
+          "bytes": 46470,
+          "sha256": "7e6581e2a667ea4240d0375c9121285769ff3fb4244f9f3f7e3fb0d75e8b579a"
+        }
+      },
+      "manifest": {
+        "path": "data/aquaclima-2.0/chirps/sao-marcos-20/climate-manifest.json",
+        "sha256": "015ad789845d0ea167948c57cf4561493fd3766a58af965c7077385e437a87b4"
+      }
+    },
+    "sao-marcos-30": {
+      "coverage_by_year": {
+        "2022": {
+          "pivot_months": 360,
+          "pivots": 30,
+          "native_cells": 26,
+          "lag2_available": 300,
+          "three_month_total_available": 240,
+          "valid_rainfall_samples": 360,
+          "sampled_rainfall_months": 12
+        },
+        "2023": {
+          "pivot_months": 360,
+          "pivots": 30,
+          "native_cells": 26,
+          "lag2_available": 360,
+          "three_month_total_available": 360,
+          "valid_rainfall_samples": 360,
+          "sampled_rainfall_months": 12
+        },
+        "2024": {
+          "pivot_months": 360,
+          "pivots": 30,
+          "native_cells": 26,
+          "lag2_available": 360,
+          "three_month_total_available": 360,
+          "valid_rainfall_samples": 360,
+          "sampled_rainfall_months": 12
+        },
+        "2025": {
+          "pivot_months": 360,
+          "pivots": 30,
+          "native_cells": 26,
+          "lag2_available": 360,
+          "three_month_total_available": 360,
+          "valid_rainfall_samples": 360,
+          "sampled_rainfall_months": 12
+        }
+      },
+      "pivots": {
+        "path": "data/aquaclima-2/territory/sao-marcos-v1/cohort-30.geojson",
+        "bytes": 199848,
+        "sha256": "8b570e6b46cbc46dbbdc2532ae7804c8d6e0c3c459d9dec70b240510e36582de"
+      },
+      "outputs": {
+        "precipitation": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-30/precipitation.csv",
+          "bytes": 318438,
+          "sha256": "c01e1b19d931c752567c7edf001a1579177f40e30f82c892322f229c634f4865"
+        },
+        "features": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-30/antecedent-features.csv",
+          "bytes": 151426,
+          "sha256": "c0ed1d175e9c76ec86569ade4af63db7031678bc4953f0879088b1f503aec6e0"
+        },
+        "precipitation_2025": {
+          "path": "data/aquaclima-2.0/chirps/sao-marcos-30/precipitation-2025.csv",
+          "bytes": 69595,
+          "sha256": "9ad471106352c966a275875113d5175d5ab91992a022d48e3631f1fd7487a0e2"
+        }
+      },
+      "manifest": {
+        "path": "data/aquaclima-2.0/chirps/sao-marcos-30/climate-manifest.json",
+        "sha256": "80e381adb684af5707b07f5bf728ff890e98991aec079bfb68f6f26dca0acaa9"
+      }
+    },
+    "guadalupe-10": {
+      "coverage_by_year": {
+        "2022": {
+          "pivot_months": 120,
+          "pivots": 10,
+          "native_cells": 5,
+          "lag2_available": 100,
+          "three_month_total_available": 80,
+          "valid_rainfall_samples": 120,
+          "sampled_rainfall_months": 12
+        },
+        "2023": {
+          "pivot_months": 120,
+          "pivots": 10,
+          "native_cells": 5,
+          "lag2_available": 120,
+          "three_month_total_available": 120,
+          "valid_rainfall_samples": 120,
+          "sampled_rainfall_months": 12
+        },
+        "2024": {
+          "pivot_months": 120,
+          "pivots": 10,
+          "native_cells": 5,
+          "lag2_available": 120,
+          "three_month_total_available": 120,
+          "valid_rainfall_samples": 120,
+          "sampled_rainfall_months": 12
+        },
+        "2025": {
+          "pivot_months": 120,
+          "pivots": 10,
+          "native_cells": 5,
+          "lag2_available": 120,
+          "three_month_total_available": 120,
+          "valid_rainfall_samples": 120,
+          "sampled_rainfall_months": 12
+        }
+      },
+      "pivots": {
+        "path": "data/aquaclima-2/territory/guadalupe-v1/cohort-10.geojson",
+        "bytes": 38122,
+        "sha256": "51c9e8d52acf71318ad3aa4d53f7aac51ad629f84c5c83ae6f584bca83433ed1"
+      },
+      "outputs": {
+        "precipitation": {
+          "path": "data/aquaclima-2.0/chirps/guadalupe-10/precipitation.csv",
+          "bytes": 106535,
+          "sha256": "39cc40d2109fd6dd0d1145c6a123a6b68244ff6c110f021c1b0cfaf55ce3327f"
+        },
+        "features": {
+          "path": "data/aquaclima-2.0/chirps/guadalupe-10/antecedent-features.csv",
+          "bytes": 51371,
+          "sha256": "530c30b59129eb73715a677207f2e34a68ed859d22f6e86007e894a6792825a2"
+        },
+        "precipitation_2025": {
+          "path": "data/aquaclima-2.0/chirps/guadalupe-10/precipitation-2025.csv",
+          "bytes": 23347,
+          "sha256": "beee02f69096eebc0439a34fce5c887c363d08d2573bcf158314872c9cffdcef"
+        }
+      },
+      "manifest": {
+        "path": "data/aquaclima-2.0/chirps/guadalupe-10/climate-manifest.json",
+        "sha256": "514eb9acfeda9fcdd63a2dccc40e1eaf60ef5145200afd03181c0130a63ca820"
+      }
+    }
+  }
+}

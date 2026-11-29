@@ -1,0 +1,11 @@
+{
+  "version": "sao-marcos-spatial-transfer-v1",
+  "reference_protocol": "sao-marcos-monthly-v1",
+  "development_years": [2022, 2023, 2024],
+  "evaluation_year": 2025,
+  "training_unit": "monthly median of anchors in one CHIRPS cell, with at least three accepted pivots",
+  "minimum_training_pivots_per_cell_month": 3,
+  "evaluation_unit": "new pivot and unseen CHIRPS cell, within São Marcos",
+  "comparison": "seasonal median and matched Ridge with and without CHIRPS on common observed months",
+  "scope": "retrospective joint temporal and spatial transfer; one training cell; no spatial inference outside sampled land"
+}

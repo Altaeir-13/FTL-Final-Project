@@ -190,7 +190,8 @@ def search_pc(http: HttpClient, pivots_path: Path, data_dir: Path, *, start: dat
     return output_path
 
 
-def parse_product_calibration(data: bytes, *, product_uri: str, baseline: str) -> dict:
+def parse_product_calibration(data: bytes, *, product_uri: str, baseline: str, saturation_dn: int = 65535,
+                              include_rgb: bool = False) -> dict:
     """Read product-specific ESA BOA calibration, never infer it from sensing date.
 
     PC preserves SAFE digital numbers in COGs. PB >= 04 must explicitly contain
@@ -242,9 +243,13 @@ def parse_product_calibration(data: bytes, *, product_uri: str, baseline: str) -
         if key in special:
             raise ValueError("Valores especiais SAFE duplicados.")
         special[key] = int(values.get("SPECIAL_VALUE_INDEX", "-1"))
-    if special.get("NODATA") != 0 or special.get("SATURATED") != 65535:
+    if saturation_dn != 65535 and (baseline, saturation_dn) != ("05.13", 32767):
+        raise ValueError("Convenção de saturação SAFE não suportada para o baseline.")
+    if special.get("NODATA") != 0 or special.get("SATURATED") != saturation_dn:
         raise ValueError("NoData ou saturação SAFE inesperados.")
     band_ids = {"red": "3", "nir": "7", "swir16": "11"}
+    if include_rgb:
+        band_ids.update(green="2", blue="1")
     return {"contract": CALIBRATION_VERSION, "product_uri": product_uri, "processing_baseline": baseline,
             "formula": "reflectance=(DN+BOA_ADD_OFFSET)/BOA_QUANTIFICATION_VALUE",
             "quantification_value": quantification, "special_values": special,

@@ -1,0 +1,625 @@
+{
+  "protocol": "chirps-v3-final-month-start-lags-2-4-v1",
+  "product": "CHIRPS v3.0 Final monthly",
+  "availability": "retrospective archive with nominal release lag",
+  "coverage_by_year": {
+    "2022": {
+      "pivot_months": 60,
+      "pivots": 5,
+      "native_cells": 1,
+      "lag2_available": 50,
+      "three_month_total_available": 40,
+      "valid_rainfall_samples": 60,
+      "sampled_rainfall_months": 12
+    },
+    "2023": {
+      "pivot_months": 60,
+      "pivots": 5,
+      "native_cells": 1,
+      "lag2_available": 60,
+      "three_month_total_available": 60,
+      "valid_rainfall_samples": 60,
+      "sampled_rainfall_months": 12
+    },
+    "2024": {
+      "pivot_months": 60,
+      "pivots": 5,
+      "native_cells": 1,
+      "lag2_available": 60,
+      "three_month_total_available": 60,
+      "valid_rainfall_samples": 60,
+      "sampled_rainfall_months": 12
+    },
+    "2025": {
+      "pivot_months": 60,
+      "pivots": 5,
+      "native_cells": 1,
+      "lag2_available": 60,
+      "three_month_total_available": 60,
+      "valid_rainfall_samples": 60,
+      "sampled_rainfall_months": 12
+    }
+  },
+  "pivots": {
+    "path": "data/processed/pivots.geojson",
+    "bytes": 60231,
+    "sha256": "b7da39ab1b08f1ee7280b6fefe976685b699b9e09b43c0364852679f50991878"
+  },
+  "source_manifests": [
+    {
+      "path": "data/history/chirps.json",
+      "bytes": 68706,
+      "sha256": "6b2e003ba4ec4d173c565e83ad7d142847b447bb5dc89d39b54f6b5319ab8377"
+    },
+    {
+      "path": "data/raw/chirps/manifest.json",
+      "bytes": 3381,
+      "sha256": "39e5eb0fc8dfb7b298ea771013319d2152d185e35988ae7c024c03501db9b617"
+    },
+    {
+      "path": "data/aquaclima-2.0/chirps/2025/manifest.json",
+      "bytes": 14904,
+      "sha256": "2d48a9856f0b70bd3bf6d70d4df2a1f68fdbc7ba55de771e59c3e843cae01757"
+    }
+  ],
+  "outputs": {
+    "precipitation": {
+      "path": "data/aquaclima-2.0/chirps/sao-marcos-5/precipitation.csv",
+      "bytes": 53224,
+      "sha256": "1dce5a1ab4983276da6954306a59815f0db50adb05ac68cbdb9b9b82a491c105"
+    },
+    "features": {
+      "path": "data/aquaclima-2.0/chirps/sao-marcos-5/antecedent-features.csv",
+      "bytes": 25342,
+      "sha256": "15f8c5333ca0c0ea7d4a511fca9db3a95f74dfad3e4e002fe34865c78cb756aa"
+    },
+    "precipitation_2025": {
+      "path": "data/aquaclima-2.0/chirps/sao-marcos-5/precipitation-2025.csv",
+      "bytes": 11745,
+      "sha256": "14a15b043a7db2d527d0ffb58de146c5f059ac7bb92621b92943abf51d200677"
+    }
+  },
+  "rasters": {
+    "2022-01": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2022.01.tif",
+      "status": "available",
+      "size_bytes": 4115044,
+      "sha256": "8bfa38c68fb40ed98907c74a7560a72915331037d05419cdcc58a4c364d30e55",
+      "source_http": {
+        "content-length": "4115044",
+        "etag": "\"6747d374-3eca64\"",
+        "last-modified": "Thu, 28 Nov 2024 02:20:36 GMT"
+      }
+    },
+    "2022-02": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2022.02.tif",
+      "status": "available",
+      "size_bytes": 3980522,
+      "sha256": "c51f86ac630e6c74a775308cc31316b6c5882daf90e3e5d19b8e805f9c722ed8",
+      "source_http": {
+        "content-length": "3980522",
+        "etag": "\"67483d8b-3cbcea\"",
+        "last-modified": "Thu, 28 Nov 2024 09:53:15 GMT"
+      }
+    },
+    "2022-03": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2022.03.tif",
+      "status": "available",
+      "size_bytes": 3982032,
+      "sha256": "668dd547e34eccdcb2fb6f555775ceaec4bea4a58ff0115f28d45b781f84bc5f",
+      "source_http": {
+        "content-length": "3982032",
+        "etag": "\"6747e3c3-3cc2d0\"",
+        "last-modified": "Thu, 28 Nov 2024 03:30:11 GMT"
+      }
+    },
+    "2022-04": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2022.04.tif",
+      "status": "available",
+      "size_bytes": 22301454,
+      "sha256": "cf7458878ef25d623b3740942e18f17c815a874ca650c20c9a2106b089612459",
+      "source_http": {
+        "content-length": "22301454",
+        "etag": "\"1544b0e-627f0dcc81b80\"",
+        "last-modified": "Thu, 28 Nov 2024 03:41:50 GMT"
+      }
+    },
+    "2022-05": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2022.05.tif",
+      "status": "available",
+      "size_bytes": 22125512,
+      "sha256": "3746a954ced70e37158b264fc4cc421d2123b7bec52111aeea4f631440c6bb46",
+      "source_http": {
+        "content-length": "22125512",
+        "etag": "\"1519bc8-627f169a0a040\"",
+        "last-modified": "Thu, 28 Nov 2024 04:21:13 GMT"
+      }
+    },
+    "2022-06": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2022.06.tif",
+      "status": "available",
+      "size_bytes": 23023144,
+      "sha256": "2809c7e1f4f95d217ebfbc62a3370522586365028b8454c3a5960b1236452b53",
+      "source_http": {
+        "content-length": "23023144",
+        "etag": "\"15f4e28-6284c2e9e0f40\"",
+        "last-modified": "Mon, 02 Dec 2024 16:38:45 GMT"
+      }
+    },
+    "2022-07": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2022.07.tif",
+      "status": "available",
+      "size_bytes": 23708158,
+      "sha256": "a35d6acfde76a0148fe01e43d31ee446f66afe77ee47eee37c21f1dd0bf6ea1a",
+      "source_http": {
+        "content-length": "23708158",
+        "etag": "\"169c1fe-627ef8547b4c0\"",
+        "last-modified": "Thu, 28 Nov 2024 02:05:47 GMT"
+      }
+    },
+    "2022-08": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2022.08.tif",
+      "status": "available",
+      "size_bytes": 23595942,
+      "sha256": "77339dd0f65c186483650c1b2c9bc9db68f94a4d37d34e94dbcb3d810fd7b259",
+      "source_http": {
+        "content-length": "23595942",
+        "etag": "\"1680ba6-627efccafbc40\"",
+        "last-modified": "Thu, 28 Nov 2024 02:25:45 GMT"
+      }
+    },
+    "2022-09": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2022.09.tif",
+      "status": "available",
+      "size_bytes": 23566596,
+      "sha256": "c26a81d14fd97fd5730781226004aafa8abe531839e72956b2afbbb659017a3a",
+      "source_http": {
+        "content-length": "23566596",
+        "etag": "\"1679904-627f0dba630c0\"",
+        "last-modified": "Thu, 28 Nov 2024 03:41:31 GMT"
+      }
+    },
+    "2022-10": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2022.10.tif",
+      "status": "available",
+      "size_bytes": 22831716,
+      "sha256": "d463dda1f9f40a787a19ec1e212edc7a50db62938adea4e324f64eb65696220a",
+      "source_http": {
+        "content-length": "22831716",
+        "etag": "\"15c6264-628049b13a4c0\"",
+        "last-modified": "Fri, 29 Nov 2024 03:15:07 GMT"
+      }
+    },
+    "2022-11": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2022.11.tif",
+      "status": "available",
+      "size_bytes": 22927916,
+      "sha256": "bf14b2bcf2b69b56d9c56357b4ec36a14a84e471635dc9b6152a40a987aeabd4",
+      "source_http": {
+        "content-length": "22927916",
+        "etag": "\"15dda2c-628049a5c89c0\"",
+        "last-modified": "Fri, 29 Nov 2024 03:14:55 GMT"
+      }
+    },
+    "2022-12": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2022.12.tif",
+      "status": "available",
+      "size_bytes": 21745036,
+      "sha256": "d8fc1bc353bc0100c290f8323b99379d64bff14640eb370aca2631849fa901f9",
+      "source_http": {
+        "content-length": "21745036",
+        "etag": "\"14bcd8c-627ef50786b40\"",
+        "last-modified": "Thu, 28 Nov 2024 01:51:01 GMT"
+      }
+    },
+    "2023-01": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.01.tif",
+      "status": "available",
+      "size_bytes": 21667044,
+      "sha256": "8d6fc8f75f3df29565f49b881edf277d2782d1a08edaa1664d094aa2e1d60060",
+      "source_http": {
+        "content-length": "21667044",
+        "etag": "\"14a9ce4-627efc0b4b800\"",
+        "last-modified": "Thu, 28 Nov 2024 02:22:24 GMT"
+      }
+    },
+    "2023-02": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.02.tif",
+      "status": "available",
+      "size_bytes": 21831600,
+      "sha256": "8c9d688872451e00fcc0c21e4119533e42b34e7576c91886cffe5901969ca65c",
+      "source_http": {
+        "content-length": "21831600",
+        "etag": "\"14d1fb0-627f6156a73c0\"",
+        "last-modified": "Thu, 28 Nov 2024 09:55:35 GMT"
+      }
+    },
+    "2023-03": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.03.tif",
+      "status": "available",
+      "size_bytes": 22572936,
+      "sha256": "366782db9e821bdc9e89e0231da1f7077b6b665b3d6c47ab21eda20b6d750bae",
+      "source_http": {
+        "content-length": "22572936",
+        "etag": "\"1586f88-627f0baa0d240\"",
+        "last-modified": "Thu, 28 Nov 2024 03:32:17 GMT"
+      }
+    },
+    "2023-04": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.04.tif",
+      "status": "available",
+      "size_bytes": 22905310,
+      "sha256": "40d0434ac6c4c2f5cfa37d71d8614f935c94e6aa32d3d336b38ad388252c9e02",
+      "source_http": {
+        "content-length": "22905310",
+        "etag": "\"15d81de-627f0e4b586c0\"",
+        "last-modified": "Thu, 28 Nov 2024 03:44:03 GMT"
+      }
+    },
+    "2023-05": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.05.tif",
+      "status": "available",
+      "size_bytes": 23373006,
+      "sha256": "24dc834edd59e7e86fa29f6c6b25bf1ef0eaa6df76a22e41006f78ca09ec42b3",
+      "source_http": {
+        "content-length": "23373006",
+        "etag": "\"164a4ce-627f1702f17c0\"",
+        "last-modified": "Thu, 28 Nov 2024 04:23:03 GMT"
+      }
+    },
+    "2023-06": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.06.tif",
+      "status": "available",
+      "size_bytes": 23075946,
+      "sha256": "c658d70de0ed3c31b870527c42472fce385df011bc76f7bdf148ca1d5b0dd447",
+      "source_http": {
+        "content-length": "23075946",
+        "etag": "\"1601c6a-6284c35881440\"",
+        "last-modified": "Mon, 02 Dec 2024 16:40:41 GMT"
+      }
+    },
+    "2023-07": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.07.tif",
+      "status": "available",
+      "size_bytes": 23368314,
+      "sha256": "6760bad8e97b16d275be90d14b6c8fdbdb0903c2c4f7a0aa1a15c51534d1da60",
+      "source_http": {
+        "content-length": "23368314",
+        "etag": "\"164927a-627ef8b3d95c0\"",
+        "last-modified": "Thu, 28 Nov 2024 02:07:27 GMT"
+      }
+    },
+    "2023-08": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.08.tif",
+      "status": "available",
+      "size_bytes": 23723094,
+      "sha256": "8c921063ed30368a7d4db1713ab045809dc462f3996c96a7ac83b6a9422b0676",
+      "source_http": {
+        "content-length": "23723094",
+        "etag": "\"169fc56-627efd3012ac0\"",
+        "last-modified": "Thu, 28 Nov 2024 02:27:31 GMT"
+      }
+    },
+    "2023-09": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.09.tif",
+      "status": "available",
+      "size_bytes": 23750264,
+      "sha256": "9076facf2b26437664162315b0d0886c02015c0c383cf97df77c3c4464e1f0aa",
+      "source_http": {
+        "content-length": "23750264",
+        "etag": "\"16a6678-627f0e3b22080\"",
+        "last-modified": "Thu, 28 Nov 2024 03:43:46 GMT"
+      }
+    },
+    "2023-10": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.10.tif",
+      "status": "available",
+      "size_bytes": 23149522,
+      "sha256": "4330edcafa459e47f21956ad8385ae8b4f023a50f077fd4a2b99d3f8c86eb473",
+      "source_http": {
+        "content-length": "23149522",
+        "etag": "\"1613bd2-62804a33e1900\"",
+        "last-modified": "Fri, 29 Nov 2024 03:17:24 GMT"
+      }
+    },
+    "2023-11": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.11.tif",
+      "status": "available",
+      "size_bytes": 22786692,
+      "sha256": "e018f694eae9ba479e9576cf5813e7fb35cbe2f63e11836df0bdea196af74b76",
+      "source_http": {
+        "content-length": "22786692",
+        "etag": "\"15bb284-62804a2a58280\"",
+        "last-modified": "Fri, 29 Nov 2024 03:17:14 GMT"
+      }
+    },
+    "2023-12": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2023.12.tif",
+      "status": "available",
+      "size_bytes": 22777212,
+      "sha256": "68562ad2118aac300a21304b12416523d457b4a277ce7d0f101f6ba1f1f7475f",
+      "source_http": {
+        "content-length": "22777212",
+        "etag": "\"15b8d7c-627ef551e9ac0\"",
+        "last-modified": "Thu, 28 Nov 2024 01:52:19 GMT"
+      }
+    },
+    "2024-01": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.01.tif",
+      "status": "available",
+      "size_bytes": 22243892,
+      "sha256": "b1bc94b7f3558fb159aaf15bb8c568e99246a7370186bccdbb4ce6df1b3c5e0f",
+      "source_http": {
+        "content-length": "22243892",
+        "etag": "\"1536a34-6288d46f19080\"",
+        "last-modified": "Thu, 05 Dec 2024 22:18:26 GMT"
+      }
+    },
+    "2024-02": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.02.tif",
+      "status": "available",
+      "size_bytes": 22780952,
+      "sha256": "44f788b19eb84fff7fff1ea2a00a8885c51c19155ba95f3806079aafc4b078f4",
+      "source_http": {
+        "content-length": "22780952",
+        "etag": "\"15b9c18-6288d5122d140\"",
+        "last-modified": "Thu, 05 Dec 2024 22:21:17 GMT"
+      }
+    },
+    "2024-03": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.03.tif",
+      "status": "available",
+      "size_bytes": 22379354,
+      "sha256": "8fedccdda1a0ca02565d1deacbf6bae405f655fd98a4df0343ed45405564c9ca",
+      "source_http": {
+        "content-length": "22379354",
+        "etag": "\"1557b5a-6288d5b44cfc0\"",
+        "last-modified": "Thu, 05 Dec 2024 22:24:07 GMT"
+      }
+    },
+    "2024-04": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.04.tif",
+      "status": "available",
+      "size_bytes": 22590744,
+      "sha256": "9f6a5b040132f442cad5e9a05cb8a62484396aa6e1e89ccd5159d56059bc1aec",
+      "source_http": {
+        "content-length": "22590744",
+        "etag": "\"158b518-6288d64ecbc40\"",
+        "last-modified": "Thu, 05 Dec 2024 22:26:49 GMT"
+      }
+    },
+    "2024-05": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.05.tif",
+      "status": "available",
+      "size_bytes": 22706158,
+      "sha256": "fd70239bee420066001718e07d35e67f911bcdaeca8824e6dfae5a13b9cc62b3",
+      "source_http": {
+        "content-length": "22706158",
+        "etag": "\"15a77ee-6288d6f2d3f40\"",
+        "last-modified": "Thu, 05 Dec 2024 22:29:41 GMT"
+      }
+    },
+    "2024-06": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.06.tif",
+      "status": "available",
+      "size_bytes": 22843890,
+      "sha256": "1242147f1d572420e14512767acc00ee057810d7603a4558ee4283cf6f3d1bd8",
+      "source_http": {
+        "content-length": "22843890",
+        "etag": "\"15c91f2-6288d799b8900\"",
+        "last-modified": "Thu, 05 Dec 2024 22:32:36 GMT"
+      }
+    },
+    "2024-07": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.07.tif",
+      "status": "available",
+      "size_bytes": 23329694,
+      "sha256": "5edb23d3705685f1a8b8a38c77dbc2cbdf0c53b9209b16f5b39cee7ac262b590",
+      "source_http": {
+        "content-length": "23329694",
+        "etag": "\"163fb9e-6288d83ae4540\"",
+        "last-modified": "Thu, 05 Dec 2024 22:35:25 GMT"
+      }
+    },
+    "2024-08": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.08.tif",
+      "status": "available",
+      "size_bytes": 23776602,
+      "sha256": "2cdbb0a8a0bf797425ee67cfcbfcd179a823db3b7e8045f3d15f60a8651be98f",
+      "source_http": {
+        "content-length": "23776602",
+        "etag": "\"16acd5a-6288d8da27d00\"",
+        "last-modified": "Thu, 05 Dec 2024 22:38:12 GMT"
+      }
+    },
+    "2024-09": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.09.tif",
+      "status": "available",
+      "size_bytes": 23952762,
+      "sha256": "6de750f78e05e4a1dd6ab49369d8bbf5b3aa141d0106af64010b169237b0b7c8",
+      "source_http": {
+        "content-length": "23952762",
+        "etag": "\"16d7d7a-6288d97877280\"",
+        "last-modified": "Thu, 05 Dec 2024 22:40:58 GMT"
+      }
+    },
+    "2024-10": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.10.tif",
+      "status": "available",
+      "size_bytes": 23108000,
+      "sha256": "7448188e1d22013457aa64adca83318867f118a99a652aff80c2360cb8f94a1b",
+      "source_http": {
+        "content-length": "23108000",
+        "etag": "\"16099a0-6288da18aec80\"",
+        "last-modified": "Thu, 05 Dec 2024 22:43:46 GMT"
+      }
+    },
+    "2024-11": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.11.tif",
+      "status": "available",
+      "size_bytes": 22265002,
+      "sha256": "09cdee3b9ec6e4fc1b4469cda2bf86852bf4605661f9ea4c3b90776d787a863c",
+      "source_http": {
+        "content-length": "22265002",
+        "etag": "\"153bcaa-629a3059f54c0\"",
+        "last-modified": "Thu, 19 Dec 2024 17:40:11 GMT"
+      }
+    },
+    "2024-12": {
+      "source": "https://edcintl.cr.usgs.gov/downloads/sciweb1/shared/fews/web/global/monthly/chirps/final/downloads/monthly/chirps-v3.0.2024.12.tif",
+      "status": "available",
+      "size_bytes": 22076726,
+      "sha256": "f5e2a83fdf0cf9ea93f14e196cc6081ac570b9f4da4c85eacafb898e33dc50fe",
+      "source_http": {
+        "content-length": "22076726",
+        "etag": "\"150dd36-62bc657927940\"",
+        "last-modified": "Wed, 15 Jan 2025 22:38:53 GMT"
+      }
+    },
+    "2025-01": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.01.tif",
+      "status": "available",
+      "size_bytes": 4212510,
+      "sha256": "b4cb24217be955d8634f574db89625d00b9fc21f39e4a8a664d1c562d5a4d9a1",
+      "source_http": {
+        "content-length": "4212510",
+        "etag": "\"67ae7aec-40471e\"",
+        "last-modified": "Thu, 13 Feb 2025 23:06:20 GMT"
+      }
+    },
+    "2025-02": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.02.tif",
+      "status": "available",
+      "size_bytes": 4145188,
+      "sha256": "db76337ee4bec924bd6fc510c0c9ea640453825ad09556e4dfb7991f5975b3bd",
+      "source_http": {
+        "content-length": "4145188",
+        "etag": "\"67d47747-3f4024\"",
+        "last-modified": "Fri, 14 Mar 2025 18:36:55 GMT"
+      }
+    },
+    "2025-03": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.03.tif",
+      "status": "available",
+      "size_bytes": 4132866,
+      "sha256": "852b05d19f4d79dbaf66bbdb235a70af8c95d91758794772ddf8370621cf3dd4",
+      "source_http": {
+        "content-length": "4132866",
+        "etag": "\"67faa2f9-3f1002\"",
+        "last-modified": "Sat, 12 Apr 2025 17:29:29 GMT"
+      }
+    },
+    "2025-04": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.04.tif",
+      "status": "available",
+      "size_bytes": 4166536,
+      "sha256": "0da1737d849bdaec9d42cc2b8df5802aba20f08d32ddecf37f5ab9f36f9e6bf3",
+      "source_http": {
+        "content-length": "4166536",
+        "etag": "\"6823de89-3f9388\"",
+        "last-modified": "Wed, 14 May 2025 00:06:33 GMT"
+      }
+    },
+    "2025-05": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.05.tif",
+      "status": "available",
+      "size_bytes": 4217286,
+      "sha256": "1a3f070a3f73dde8b3539fc48fd8e078b73e9d97780179a7060b0dc7cc7a2aae",
+      "source_http": {
+        "content-length": "4217286",
+        "etag": "\"685041fb-4059c6\"",
+        "last-modified": "Mon, 16 Jun 2025 16:10:35 GMT"
+      }
+    },
+    "2025-06": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.06.tif",
+      "status": "available",
+      "size_bytes": 4178734,
+      "sha256": "6080ed1202ae9016d2f45570bae0692fdf738a87829cc6bdfdcadfc768721fd0"
+    },
+    "2025-07": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.07.tif",
+      "status": "available",
+      "size_bytes": 4108730,
+      "sha256": "76ab834f3babafbcb32e94e31b0909b77870e29b2787fb51996889f5df272b0f"
+    },
+    "2025-08": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.08.tif",
+      "status": "available",
+      "size_bytes": 4263636,
+      "sha256": "4475c5e7e6367e507a9222289dcf57f376cb1c84caa13d7d6934b5beb3ad6df8"
+    },
+    "2025-09": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.09.tif",
+      "status": "available",
+      "size_bytes": 4281784,
+      "sha256": "89a4dc17a1dbda8ce05c1c2bc88f21f45c53b3202d0b9c0e908865a15de4e241",
+      "source_http": {
+        "content-length": "4281784",
+        "etag": "\"68f00f80-4155b8\"",
+        "last-modified": "Wed, 15 Oct 2025 21:17:52 GMT"
+      }
+    },
+    "2025-10": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.10.tif",
+      "status": "available",
+      "size_bytes": 4275926,
+      "sha256": "2918dfe1b08ecdcc129c0f587290b79167d7b2c938aa3f43fd804711f55d2108",
+      "source_http": {
+        "content-length": "4275926",
+        "etag": "\"6ae8edd4-413ed6\"",
+        "last-modified": "Mon, 02 Nov 2026 20:08:52 GMT"
+      }
+    },
+    "2025-11": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.11.tif",
+      "status": "available",
+      "size_bytes": 4151190,
+      "sha256": "bea021e86b83abcbc482979362adf4930ac352baf8dd3f672ae17930d63e6fd5",
+      "source_http": {
+        "content-length": "4151190",
+        "etag": "\"6ae8eec7-3f5796\"",
+        "last-modified": "Mon, 02 Nov 2026 20:12:55 GMT"
+      }
+    },
+    "2025-12": {
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.12.tif",
+      "status": "available",
+      "size_bytes": 4199818,
+      "sha256": "5236fb4c4c7550005d6cd85354bba0317ade8c95fe716706a9901ef039a2f962",
+      "source_http": {
+        "content-length": "4199818",
+        "etag": "\"6ae8efa3-40158a\"",
+        "last-modified": "Mon, 02 Nov 2026 20:16:35 GMT"
+      }
+    }
+  },
+  "spectral_monthly": {
+    "path": "web/data/packages/7a072a6e29688039b5b775663262ecf6338b35c41386264e75ee789f93068a4d/monthly.csv",
+    "bytes": 205823,
+    "sha256": "ddffa80c402fc089f20d7c3cab52f678b3239335487ee9cdaea0c2c061832fb4"
+  },
+  "paired_with_accepted_spectral_months_by_year": {
+    "2022": {
+      "pivot_months": 35,
+      "pivots": 5,
+      "native_cells": 1,
+      "lag2_available": 35,
+      "three_month_total_available": 25
+    },
+    "2023": {
+      "pivot_months": 57,
+      "pivots": 5,
+      "native_cells": 1,
+      "lag2_available": 57,
+      "three_month_total_available": 57
+    },
+    "2024": {
+      "pivot_months": 49,
+      "pivots": 5,
+      "native_cells": 1,
+      "lag2_available": 49,
+      "three_month_total_available": 49
+    }
+  }
+}

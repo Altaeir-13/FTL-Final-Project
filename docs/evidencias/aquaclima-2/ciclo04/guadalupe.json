@@ -1,0 +1,588 @@
+{
+  "contract": "aqua4-regional-transfer-guadalupe-v1",
+  "history_sha256": "b9366ac7496115467ffd59d798dfd886b12f33d4edd0520a817a01547badbb1b",
+  "target_monthly_sha256": "ad8e3356b1d694619f6c85f6b7c9199392f1c530765adf27f029868f22ea640a",
+  "target_receipt_sha256": "0415b8c7e2e1405cec8b72283a7950cc2304c2bbc347152d32c4b3299c5ae752",
+  "chirps_sha256": "39cc40d2109fd6dd0d1145c6a123a6b68244ff6c110f021c1b0cfaf55ce3327f",
+  "policy_sha256": "5920a36d127629034a35ee32fbb5817c45d9a1dc0e48ee36b252d4d60cdcfe92",
+  "scope": "Transferência geográfica exploratória. Ajuste em São Marcos 2022–2024 e avaliação em Guadalupe 2025, sem recalibração local. A região já foi estudada no piloto de 2024. A avaliação se restringe às datas e à coorte observadas.",
+  "territory": "Guadalupe, Piauí",
+  "pivots": 10,
+  "potential": 120,
+  "processed": 120,
+  "observed": 111,
+  "chirps_cells": 5,
+  "observed_cells": 5,
+  "coverage": [
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-01",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-02",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-03",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-04",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-05",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-06",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-07",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-08",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-09",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-10",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-11",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.7750",
+      "month": "2025-12",
+      "potential": 1,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-01",
+      "potential": 2,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-02",
+      "potential": 2,
+      "observed": 0
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-03",
+      "potential": 2,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-04",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-05",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-06",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-07",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-08",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-09",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-10",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-11",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.5750,-6.8250",
+      "month": "2025-12",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-01",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-02",
+      "potential": 3,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-03",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-04",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-05",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-06",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-07",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-08",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-09",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-10",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-11",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.7750",
+      "month": "2025-12",
+      "potential": 3,
+      "observed": 3
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-01",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-02",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-03",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-04",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-05",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-06",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-07",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-08",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-09",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-10",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-11",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.6250,-6.8250",
+      "month": "2025-12",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-01",
+      "potential": 2,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-02",
+      "potential": 2,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-03",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-04",
+      "potential": 2,
+      "observed": 1
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-05",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-06",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-07",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-08",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-09",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-10",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-11",
+      "potential": 2,
+      "observed": 2
+    },
+    {
+      "weather_cell": "-43.8250,-6.7750",
+      "month": "2025-12",
+      "potential": 2,
+      "observed": 2
+    }
+  ],
+  "training": {
+    "ndvi_median": {
+      "training_pivots": 30,
+      "training_cells": 26,
+      "training_cell_months": 729,
+      "training_rows": 833,
+      "state": "fitted",
+      "feature_names": [
+        "precip_lag2_mm",
+        "precip_lag2_4_total_mm"
+      ],
+      "means": [
+        92.49758026798975,
+        286.4728517834664
+      ],
+      "scales": [
+        102.06181579097048,
+        248.0784258808389
+      ],
+      "coefficients": {
+        "harmonic": [
+          0.5176019991392651,
+          0.1619690901393355,
+          0.05491564440114215,
+          -0.1208264706932883,
+          0.09589013743422482
+        ],
+        "rain": [
+          0.5109430450832815,
+          0.0489740639183347,
+          0.049260222721756404,
+          -0.11579542131035492,
+          0.1061962668613537,
+          -0.006719898145627913,
+          0.0904439912200999
+        ]
+      }
+    },
+    "ndmi_median": {
+      "training_pivots": 30,
+      "training_cells": 26,
+      "training_cell_months": 729,
+      "training_rows": 833,
+      "state": "fitted",
+      "feature_names": [
+        "precip_lag2_mm",
+        "precip_lag2_4_total_mm"
+      ],
+      "means": [
+        92.49758026798975,
+        286.4728517834664
+      ],
+      "scales": [
+        102.06181579097048,
+        248.0784258808389
+      ],
+      "coefficients": {
+        "harmonic": [
+          0.060009492318639515,
+          0.12650139834955623,
+          0.010151308876789944,
+          -0.08955287988600691,
+          0.08249321020481655
+        ],
+        "rain": [
+          0.0550434428177741,
+          0.03180597579889848,
+          0.010272416534638293,
+          -0.0843531924402988,
+          0.09186078726287121,
+          -0.012751039470427206,
+          0.08096109640056705
+        ]
+      }
+    }
+  },
+  "antecedent_rain_features": [
+    "precip_lag2_mm",
+    "precip_lag2_4_total_mm"
+  ],
+  "training_precip_mm_p10_p50_p90": {
+    "0.1": 2.1876206398010254,
+    "0.5": 76.7534065246582,
+    "0.9": 266.8214569091797
+  },
+  "regional_precip_mm_p10_p50_p90": {
+    "0.1": 2.0605289220809935,
+    "0.5": 50.67243576049805,
+    "0.9": 243.1959197998047
+  },
+  "metrics": [
+    {
+      "scenario": "E_guadalupe_2025",
+      "comparison": "rain",
+      "target": "ndvi_median",
+      "method": "harmonic",
+      "level": "pooled",
+      "group": "all",
+      "n": 111,
+      "mae": 0.24036601642772978,
+      "rmse": 0.28012270155248337,
+      "bias_observed_minus_estimate": -0.06608673224056032,
+      "median_absolute_error": 0.201761608557739,
+      "r2": -0.0643838162485979,
+      "error_p10": -0.3889118708191984,
+      "error_p90": 0.34577602376355,
+      "gain_vs_harmonic": 0.0,
+      "pivots": 10,
+      "weather_cells": 5,
+      "pivot_macro_mae": 0.24213334799551856,
+      "cell_macro_mae": 0.22742674949530742,
+      "paired_interval": null
+    },
+    {
+      "scenario": "E_guadalupe_2025",
+      "comparison": "rain",
+      "target": "ndvi_median",
+      "method": "rain",
+      "level": "pooled",
+      "group": "all",
+      "n": 111,
+      "mae": 0.2322977434919915,
+      "rmse": 0.26758738279250655,
+      "bias_observed_minus_estimate": -0.03650174020381085,
+      "median_absolute_error": 0.20509416987566348,
+      "r2": 0.028745790606785504,
+      "error_p10": -0.3708906847788561,
+      "error_p90": 0.3581764960406396,
+      "gain_vs_harmonic": 0.033566612517223926,
+      "pivots": 10,
+      "weather_cells": 5,
+      "pivot_macro_mae": 0.23412419346099958,
+      "cell_macro_mae": 0.2204531182355986,
+      "paired_interval": {
+        "cells": 5,
+        "calendar_quarters": 4,
+        "state": "insufficient_blocks",
+        "interval": null
+      }
+    },
+    {
+      "scenario": "E_guadalupe_2025",
+      "comparison": "rain",
+      "target": "ndmi_median",
+      "method": "harmonic",
+      "level": "pooled",
+      "group": "all",
+      "n": 111,
+      "mae": 0.20416338942891393,
+      "rmse": 0.239307575481736,
+      "bias_observed_minus_estimate": -0.06535358577457935,
+      "median_absolute_error": 0.20511452242437753,
+      "r2": -0.23592917869424657,
+      "error_p10": -0.3501777984888871,
+      "error_p90": 0.28011452040829676,
+      "gain_vs_harmonic": 0.0,
+      "pivots": 10,
+      "weather_cells": 5,
+      "pivot_macro_mae": 0.20490059144520423,
+      "cell_macro_mae": 0.19509239387743038,
+      "paired_interval": null
+    },
+    {
+      "scenario": "E_guadalupe_2025",
+      "comparison": "rain",
+      "target": "ndmi_median",
+      "method": "rain",
+      "level": "pooled",
+      "group": "all",
+      "n": 111,
+      "mae": 0.19479492436849222,
+      "rmse": 0.22614448250574662,
+      "bias_observed_minus_estimate": -0.04114390182462284,
+      "median_absolute_error": 0.19691351822155534,
+      "r2": -0.10370417260749387,
+      "error_p10": -0.2938825437917295,
+      "error_p90": 0.30444613505578355,
+      "gain_vs_harmonic": 0.045887096049037956,
+      "pivots": 10,
+      "weather_cells": 5,
+      "pivot_macro_mae": 0.19566515359041223,
+      "cell_macro_mae": 0.18614071958855283,
+      "paired_interval": {
+        "cells": 5,
+        "calendar_quarters": 4,
+        "state": "insufficient_blocks",
+        "interval": null
+      }
+    }
+  ],
+  "acquisition": {
+    "http_requests": 5449,
+    "http_payload_bytes": 688838571,
+    "http_errors": 0,
+    "reused_window_count": 0
+  },
+  "files": {
+    "predictions.csv": {
+      "sha256": "af92bb7d45d8663b82d8c1e55c792b8c2cc92fb2b37c10662ee6d7eff6064d42",
+      "bytes": 28511
+    },
+    "coverage.csv": {
+      "sha256": "242f0219d2b45ac9e8d192c74f255dfef205227bdd9d529a9f3dce61a9090d3e",
+      "bytes": 1898
+    },
+    "metrics.json": {
+      "sha256": "b29f6b53ae1b47ac45e58e7f47e5ddc57af2ec119cefca46dc3ba6ef546696d1",
+      "bytes": 44801
+    }
+  }
+}

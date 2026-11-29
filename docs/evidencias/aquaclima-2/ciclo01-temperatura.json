@@ -1,0 +1,97 @@
+{
+  "protocol": "power-merra2-t2m-native-cells-v1",
+  "parameter": "T2M",
+  "units": "degree Celsius",
+  "native_grid": {
+    "lat_deg": 0.5,
+    "lon_deg": 0.625
+  },
+  "first_month": "2022-01",
+  "last_month": "2025-12",
+  "pivots_sha256": "8b570e6b46cbc46dbbdc2532ae7804c8d6e0c3c459d9dec70b240510e36582de",
+  "cell_count": 5,
+  "cell_month_count": 240,
+  "valid_cell_months": 240,
+  "cells": {
+    "-48.125,-17.500": {
+      "sha256": "4b7e1fda162f3d0beff3ecb7125fb5caa29947104c75d4afa4452017dc3b7379",
+      "bytes": 1256,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M&community=AG&longitude=-48.125&latitude=-17.5&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "12910"
+      ]
+    },
+    "-47.500,-18.000": {
+      "sha256": "066ce12f7bdebcc175c17b4597e9f97b3706322c74b1dcb3291404bcc4044d68",
+      "bytes": 1258,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M&community=AG&longitude=-47.5&latitude=-18.0&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "7036",
+        "8167"
+      ]
+    },
+    "-47.500,-17.500": {
+      "sha256": "f0d6a6075140dec78fcb7404020644e9b419c43b5b48ff64fd0e12f13b4d8528",
+      "bytes": 1254,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M&community=AG&longitude=-47.5&latitude=-17.5&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "7199",
+        "12950",
+        "8255",
+        "19913",
+        "12913",
+        "19822",
+        "8192",
+        "8257",
+        "12957",
+        "10507",
+        "13562",
+        "7033",
+        "8174",
+        "12969",
+        "19836",
+        "9955",
+        "8138"
+      ]
+    },
+    "-47.500,-17.000": {
+      "sha256": "5d9a7c134bb41bc7e5fe9fed186943d18d8fa3962c3fecd5785fd2533661477f",
+      "bytes": 1259,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M&community=AG&longitude=-47.5&latitude=-17.0&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "8031",
+        "19842",
+        "19861",
+        "7972"
+      ]
+    },
+    "-46.875,-17.500": {
+      "sha256": "7c391d03d9c7439b84505419a6e860453aade78b5a31b895a8cf798538549322",
+      "bytes": 1261,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M&community=AG&longitude=-46.875&latitude=-17.5&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "8087",
+        "16708",
+        "17373",
+        "17382",
+        "19997",
+        "17377"
+      ]
+    }
+  },
+  "outputs": {
+    "temperature.csv": {
+      "sha256": "af8664e7a4c6c0b9bdfefb3aab3d0da2aad9ecd97985ab8a6a5d6302fc07abf9",
+      "bytes": 11500
+    },
+    "pivot_cells.csv": {
+      "sha256": "ce0f9ea89293bec485c497d282d506f74773dd6bec957107fa20f24b35a5b204",
+      "bytes": 730
+    }
+  }
+}

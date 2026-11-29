@@ -1,0 +1,54 @@
+{
+  "protocol": "sao-marcos-prospective-december-2026-v1",
+  "policy_sha256": "ac624b9853b2fb881693fd701603351648d76013c4ebd8044ebcf4e9c23298be",
+  "historical_sha256": "207c073b20c55e3243be947f5965e2b2ca155534ad6b5f549471165ac1040773",
+  "issued_at_utc": "2026-11-28T02:38:17.994231+00:00",
+  "target_month": "2026-12",
+  "observations_used_from_target_period": 0,
+  "state": "issued_awaiting_observations",
+  "fits": {
+    "ndvi_median": {
+      "training_pivots": 30,
+      "training_cells": 26,
+      "training_cell_months": 626,
+      "training_rows": 738,
+      "state": "fitted",
+      "feature_names": [],
+      "means": [],
+      "scales": [],
+      "coefficients": {
+        "harmonic": [
+          0.5139628189945269,
+          0.16588661433032514,
+          0.0477770215469158,
+          -0.13217066827775714,
+          0.10656213854229554
+        ]
+      }
+    },
+    "ndmi_median": {
+      "training_pivots": 30,
+      "training_cells": 26,
+      "training_cell_months": 626,
+      "training_rows": 738,
+      "state": "fitted",
+      "feature_names": [],
+      "means": [],
+      "scales": [],
+      "coefficients": {
+        "harmonic": [
+          0.05812528837200762,
+          0.12698767632784957,
+          0.003015881851693827,
+          -0.10077577427582952,
+          0.09271770346522049
+        ]
+      }
+    }
+  },
+  "predictions": {
+    "sha256": "3a9832c4c6016b14563f8292383b6e05d8620aed6e66e291ce335da67b08854f",
+    "bytes": 2736,
+    "rows": 60
+  }
+}

@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 import requests
 
-from aquaclima.storage.http import AcquisitionError, BudgetError, HttpClient, read_ledger
+from aquaclima.storage.http import AcquisitionError, BudgetError, HttpClient, PublicRangeCache, read_ledger
 
 URL = "https://example.test/product.tif"
 
@@ -74,6 +74,30 @@ def test_range_verifies_response_and_budget(tmp_path):
     with pytest.raises(BudgetError):
         client.range_bytes(URL, 0, 1)
     assert len(session.calls) == 1
+
+
+def test_range_reuse_requires_same_strong_etag_and_public_url(tmp_path):
+    cache = PublicRangeCache(2)
+
+    def reply(data: bytes, tag: str) -> Response:
+        return Response(data, status=206, headers={"Content-Range": "bytes 0-1/9", "Content-Length": "2", "ETag": tag})
+
+    first = HttpClient(ledger=tmp_path / "first.jsonl", session=Session(reply(b"ab", '"v1"')), range_cache=cache)
+    assert first.range_bytes(URL, 0, 2, etag='"v1"') == b"ab" and first.transferred == 2
+    second = HttpClient(ledger=tmp_path / "second.jsonl", session=Session(reply(b"cd", '"v2"')), range_cache=cache)
+    assert second.range_bytes(URL, 0, 2, etag='"v1"') == b"ab"
+    assert second.range_cache_hits == 1 and second.range_cache_bytes == 2 and second.downloads == 0
+    assert read_ledger(second.ledger)[0]["event"] == "range_cache"
+    assert second.range_bytes(URL, 0, 2, etag='"v2"') == b"cd" and second.downloads == 1
+    assert cache.bytes == 2 and cache.get((URL, '"v1"', 0, 2)) is None
+
+    excluded = HttpClient(ledger=tmp_path / "bypass.jsonl",
+        session=Session(reply(b"qp", '"v2"'), reply(b"ok", 'W/"v2"'), reply(b"qp", '"v2"'), reply(b"ok", 'W/"v2"')),
+        range_cache=cache)
+    for _ in range(2):
+        assert excluded.range_bytes(URL + "?version=2", 0, 2, etag='"v2"') == b"qp"
+        assert excluded.range_bytes(URL, 0, 2, etag='W/"v2"') == b"ok"
+    assert excluded.range_cache_hits == 0 and excluded.downloads == 4
 
 
 def test_unknown_length_is_bounded_before_next_read(tmp_path):

@@ -80,3 +80,4 @@
   .ac-map .leaflet-control-zoom { margin: 10px 10px 0 0; }
   .ac-map-actions { margin-right: 10px !important; }
 }
+.ac-map-labels-hidden .ac-map-pivot-label:not(.ac-map-label-selected) { display: none; }

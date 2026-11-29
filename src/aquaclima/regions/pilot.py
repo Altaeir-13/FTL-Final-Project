@@ -36,7 +36,7 @@ POLICY = {"version": 1, "months": list(MONTHS), "min_valid_fraction": .70,
           "temporal_inference": "descriptive only; six prespecified months, no annual seasonality claim"}
 
 
-def product_radiometry(http: HttpClient, item: dict, root: Path) -> dict:
+def product_radiometry(http: HttpClient, item: dict, root: Path, *, experimental_pb513: bool = False) -> dict:
     """Check each C1 product against its own ESA XML, without PC approvals."""
     if re.fullmatch(r"[A-Za-z0-9_-]+", item["id"]) is None:
         raise ValueError("Identificador de produto incompatível com o cache regional.")
@@ -50,8 +50,10 @@ def product_radiometry(http: HttpClient, item: dict, root: Path) -> dict:
     expected = asset.get("file:checksum")
     if expected and expected != "1220" + checksum(path):
         raise ValueError("XML ESA diverge do checksum STAC.")
+    baseline = properties["s2:processing_baseline"]
+    saturation_dn = 32767 if experimental_pb513 and baseline == "05.13" else 65535
     calibration = parse_product_calibration(payload, product_uri=properties["s2:product_uri"],
-                                             baseline=properties["s2:processing_baseline"])
+                                             baseline=baseline, saturation_dn=saturation_dn)
     for name in ("red", "nir", "swir16"):
         band = _asset_band(item, name)
         if any(not math.isclose(band[field], calibration["bands"][name][field], abs_tol=1e-12)

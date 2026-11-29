@@ -222,9 +222,20 @@ export function parseInvestigationURL(search, studies) {
 
 export function serializeInvestigationURL(selection, current = '') {
   const params = new URLSearchParams(current);
-  // Keep the legacy exploration period, but discard arbitrary/personal input.
   const output = new URLSearchParams();
   for (const key of ['from', 'to']) if (MONTH.test(params.get(key) || '')) output.set(key, params.get(key));
+  const lab = {
+    lab_period: /^(scene|scene-nov|2025|2026)$/, lab_pivot: /^[1-9]\d{0,7}$/, lab_month: /^202[56]-(0[1-9]|1[0-2])$/,
+    lab_cohort: /^(10|20|30)$/, lab_layer: /^(spectral|quality|coverage|residual)$/, lab_index: /^(ndvi|ndmi)$/,
+    lab_model: /^(calendar_month_median|previous_year_same_month|harmonic_ridge(?:_climate_training_rows|_with_antecedent_precipitation)?)$/,
+    lab_compare: /^(ablation|all)$/, lab_scope: /^(outside|all)$/,
+    lab04_area: /^(anomalies|observatory|orbital|radar)$/, lab04_month: /^2025-(0[1-9]|1[0-2])$/,
+    lab04_layer: /^(ndvi|ndmi|rgb|false_colour)$/, lab04_split: /^(?:\d|[1-9]\d|100)$/, lab04_revision: /^[a-f0-9]{64}$/,
+    lab04_inventory: HASH, lab04_views: HASH, lab04_mode: /^(swipe|side)$/, lab04_extent: /^(fixed|extended)$/,
+    ac_region: /^(sao-marcos|guadalupe)$/, ac_pivot: /^(?:PI:)?\d{1,8}$/, ac_month: /^202[2-6]-(0[1-9]|1[0-2])$/,
+    ac_index: /^(ndvi|ndmi)$/, ac_edition: HASH, ac_views: HASH, ac_snapshot: HASH,
+  };
+  for (const [key, pattern] of Object.entries(lab)) if (pattern.test(params.get(key) || '')) output.set(key, params.get(key));
   for (const [key, value] of Object.entries({ region: selection.region, pivot: selection.pivot, a: selection.a, b: selection.b, indice: selection.index, section: 'investigacao', package: selection.package })) {
     if (typeof value === 'string') output.set(key, value);
   }

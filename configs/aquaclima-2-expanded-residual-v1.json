@@ -1,0 +1,15 @@
+{
+  "version": "sao-marcos-expanded-residuals-v1",
+  "calibration_year": 2024,
+  "assessment_year": 2025,
+  "minimum_calibration_months": 8,
+  "minimum_valid_pixel_pct": 80,
+  "mad_to_scale": 1.4826,
+  "mad_multiplier": 3,
+  "maximum_jackknife_width_ratio": 2,
+  "minimum_centered_residual": 0.15,
+  "minimum_prediction_for_relative_residual": 0.1,
+  "comparison": "rain_ablation",
+  "models": ["harmonic", "rain"],
+  "scope": "local calibration per pivot and index using 2024 outside its training window; 2025 retrospective assessment; jackknife envelope is not a predictive confidence interval"
+}

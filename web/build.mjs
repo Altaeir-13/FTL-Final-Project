@@ -10,6 +10,8 @@ await validateRegions('regions');
 await build();
 await cp('data', 'dist/data', { recursive: true });
 await cp('regions', 'dist/regions', { recursive: true });
+await cp('lab', 'dist/lab', { recursive: true });
+await cp('NOTICE.txt', 'dist/NOTICE.txt');
 await writeFile('dist/.nojekyll', '');
 await verifyDist('dist');
 console.log('AquaClima: pacote íntegro e aplicação estática compilada em web/dist.');

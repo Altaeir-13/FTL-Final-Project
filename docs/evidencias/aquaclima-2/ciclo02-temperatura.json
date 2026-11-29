@@ -1,0 +1,1843 @@
+{
+  "2024": {
+    "protocol": "sao-marcos-antecedent-temperature-v1",
+    "protocol_sha256": "2d750e2ea2697bfa7eaa037d8de858d28f2d265313abadf8d798e2269d06ab96",
+    "reference_sha256": "fe5c640880f33c1469196c2722acb3102d5ec6eae52e5a5f008d2db5c8982495",
+    "evaluation_year": 2024,
+    "evaluation_previously_examined": true,
+    "evaluation_role": "2024_development_check",
+    "training_years": [
+      2022,
+      2023
+    ],
+    "development_sha256": "ddffa80c402fc089f20d7c3cab52f678b3239335487ee9cdaea0c2c061832fb4",
+    "evaluation_sha256": null,
+    "precipitation_sha256": "1dce5a1ab4983276da6954306a59815f0db50adb05ac68cbdb9b9b82a491c105",
+    "temperature_manifest_sha256": "49c12dde8c83e49509753e0e4bbdd640566568c2c8ae15c0bd13e28e82e78f54",
+    "temperature_cell_count": 1,
+    "macro_metrics": [
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_climate_training_rows",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.07584433804002244,
+        "max_pivot_mae": 0.2831879097864169,
+        "macro_mae": 0.162738404973507,
+        "macro_rmse": 0.20127801745330318,
+        "macro_bias_observed_minus_estimate": 0.03550976373682243,
+        "macro_median_absolute_error": 0.1535529627585002,
+        "macro_r2": -0.8147024735609947,
+        "macro_relative_mae_gain": -0.07456525684703401
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_with_antecedent_precipitation",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.07030503214189249,
+        "max_pivot_mae": 0.2720341280426659,
+        "macro_mae": 0.15313607826139441,
+        "macro_rmse": 0.1908115310631496,
+        "macro_bias_observed_minus_estimate": 0.02434488904212549,
+        "macro_median_absolute_error": 0.14372416133679328,
+        "macro_r2": -0.6988473210076076,
+        "macro_relative_mae_gain": 0.0
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_with_precipitation_and_temperature",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.10068244728457257,
+        "max_pivot_mae": 0.30052079176661056,
+        "macro_mae": 0.17266592915620863,
+        "macro_rmse": 0.2157795652612844,
+        "macro_bias_observed_minus_estimate": 0.10074211518775984,
+        "macro_median_absolute_error": 0.12212523180062447,
+        "macro_r2": -0.9937771632686646,
+        "macro_relative_mae_gain": -0.17007946164975116
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_climate_training_rows",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.10639213917072902,
+        "max_pivot_mae": 0.2756665787191061,
+        "macro_mae": 0.17685757520458192,
+        "macro_rmse": 0.21839013965891177,
+        "macro_bias_observed_minus_estimate": 0.0674020048034438,
+        "macro_median_absolute_error": 0.15278214918964367,
+        "macro_r2": -0.2880930957207145,
+        "macro_relative_mae_gain": -0.02899406004510563
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_with_antecedent_precipitation",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.10161292638596561,
+        "max_pivot_mae": 0.2679040406552868,
+        "macro_mae": 0.17134921616480286,
+        "macro_rmse": 0.207177649722815,
+        "macro_bias_observed_minus_estimate": 0.05459550790864108,
+        "macro_median_absolute_error": 0.14427694660691143,
+        "macro_r2": -0.3181145519620422,
+        "macro_relative_mae_gain": 0.0
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_with_precipitation_and_temperature",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.14295119183665433,
+        "max_pivot_mae": 0.2727880991015728,
+        "macro_mae": 0.19171358934991298,
+        "macro_rmse": 0.23563773296720697,
+        "macro_bias_observed_minus_estimate": 0.12513389399289776,
+        "macro_median_absolute_error": 0.1488199835952593,
+        "macro_r2": -0.5662577988748541,
+        "macro_relative_mae_gain": -0.1673854034228121
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_climate_training_rows",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.07584433804002244,
+        "max_pivot_mae": 0.2831879097864169,
+        "macro_mae": 0.162738404973507,
+        "macro_rmse": 0.20127801745330318,
+        "macro_bias_observed_minus_estimate": 0.03550976373682243,
+        "macro_median_absolute_error": 0.1535529627585002,
+        "macro_r2": -0.8147024735609947,
+        "macro_relative_mae_gain": -0.07456525684703401
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_with_antecedent_precipitation",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.07030503214189249,
+        "max_pivot_mae": 0.2720341280426659,
+        "macro_mae": 0.15313607826139441,
+        "macro_rmse": 0.1908115310631496,
+        "macro_bias_observed_minus_estimate": 0.02434488904212549,
+        "macro_median_absolute_error": 0.14372416133679328,
+        "macro_r2": -0.6988473210076076,
+        "macro_relative_mae_gain": 0.0
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_with_precipitation_and_temperature",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.10068244728457257,
+        "max_pivot_mae": 0.30052079176661056,
+        "macro_mae": 0.17266592915620863,
+        "macro_rmse": 0.2157795652612844,
+        "macro_bias_observed_minus_estimate": 0.10074211518775984,
+        "macro_median_absolute_error": 0.12212523180062447,
+        "macro_r2": -0.9937771632686646,
+        "macro_relative_mae_gain": -0.17007946164975116
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_climate_training_rows",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.10639213917072902,
+        "max_pivot_mae": 0.2756665787191061,
+        "macro_mae": 0.17685757520458192,
+        "macro_rmse": 0.21839013965891177,
+        "macro_bias_observed_minus_estimate": 0.0674020048034438,
+        "macro_median_absolute_error": 0.15278214918964367,
+        "macro_r2": -0.2880930957207145,
+        "macro_relative_mae_gain": -0.02899406004510563
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_with_antecedent_precipitation",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.10161292638596561,
+        "max_pivot_mae": 0.2679040406552868,
+        "macro_mae": 0.17134921616480286,
+        "macro_rmse": 0.207177649722815,
+        "macro_bias_observed_minus_estimate": 0.05459550790864108,
+        "macro_median_absolute_error": 0.14427694660691143,
+        "macro_r2": -0.3181145519620422,
+        "macro_relative_mae_gain": 0.0
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_with_precipitation_and_temperature",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 49,
+        "min_pivot_mae": 0.14295119183665433,
+        "max_pivot_mae": 0.2727880991015728,
+        "macro_mae": 0.19171358934991298,
+        "macro_rmse": 0.23563773296720697,
+        "macro_bias_observed_minus_estimate": 0.12513389399289776,
+        "macro_median_absolute_error": 0.1488199835952593,
+        "macro_r2": -0.5662577988748541,
+        "macro_relative_mae_gain": -0.1673854034228121
+      }
+    ],
+    "files": {
+      "predictions": {
+        "sha256": "b88dcb2f9afcb6621442e7070e670eea659110fd1801eb590a3bb0d847604aa3",
+        "bytes": 78272
+      },
+      "metrics": {
+        "sha256": "69a6c46998a577031c7aad22ff8f4bfbea5757f74f85af9b78cbce15460c172d",
+        "bytes": 20158
+      },
+      "parameters": {
+        "sha256": "2c72c949c8d403e64f917dbb3ff10e2db967130abb9231522a4f52c9e4ade53b",
+        "bytes": 14922
+      }
+    },
+    "parameters": [
+      {
+        "pivot_id": "16708",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          81.99766249209642,
+          251.6545653566718,
+          23.853125
+        ],
+        "standardization_std": [
+          108.93476664119295,
+          266.31480720899947,
+          1.3420260744020587
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.38577307918398596,
+            0.21275921311412574,
+            0.21867194562720121,
+            0.12247525329095875,
+            0.01821334030223564
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.3533370647240713,
+            0.05186782051444383,
+            0.12330034916083764,
+            0.07204456705493159,
+            0.02405791520977035,
+            0.09134219096196046,
+            0.07200957309584946
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.3503840420357039,
+            0.05677333386010892,
+            0.10712538441364156,
+            0.08392906525855867,
+            0.0017885154163928632,
+            0.08655156003129436,
+            0.08817842689584712,
+            -0.029836767282081452
+          ]
+        }
+      },
+      {
+        "pivot_id": "16708",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          81.99766249209642,
+          251.6545653566718,
+          23.853125
+        ],
+        "standardization_std": [
+          108.93476664119295,
+          266.31480720899947,
+          1.3420260744020587
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            -0.03948960345886358,
+            0.11351138297276184,
+            0.19473626553288176,
+            0.14249348114771068,
+            0.05478903971265254
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            -0.06405246516787565,
+            0.00016531755408933271,
+            0.11120665537362166,
+            0.10045830403728169,
+            0.05096218539717002,
+            0.0926337516980444,
+            0.03182629673164827
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            -0.0664706091652891,
+            0.004182299102446376,
+            0.09796144934595301,
+            0.11019017237225198,
+            0.032726424578777,
+            0.08871084400266951,
+            0.045066498683207085,
+            -0.02443245694982293
+          ]
+        }
+      },
+      {
+        "pivot_id": "17373",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          75.87012018362681,
+          248.1339462518692,
+          24.028
+        ],
+        "standardization_std": [
+          109.80507219390739,
+          274.68800270959537,
+          1.1965795697180637
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.4527091870803458,
+            -0.04725292273209566,
+            0.10701003698017428,
+            0.03748898141196354,
+            0.2687177792322028
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.4487393648894556,
+            -0.05231461811147702,
+            0.0915963334797021,
+            0.03140054308661578,
+            0.2624839792534225,
+            0.022470034061504707,
+            -0.01099147901014382
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.4436767034227843,
+            -0.044952270201778756,
+            0.07824420479022128,
+            0.04628618431823344,
+            0.2398508463473038,
+            0.0152822518214096,
+            0.00831504220544853,
+            -0.031660918073747185
+          ]
+        }
+      },
+      {
+        "pivot_id": "17373",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          75.87012018362681,
+          248.1339462518692,
+          24.028
+        ],
+        "standardization_std": [
+          109.80507219390739,
+          274.68800270959537,
+          1.1965795697180637
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.05933945589155618,
+            -0.04480960386468077,
+            0.1325976752904896,
+            0.032772298854114625,
+            0.23723931786513894
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.054639395027205474,
+            -0.0557471356152354,
+            0.11725368768938933,
+            0.026243794416207212,
+            0.23295743355315188,
+            0.019695876947036572,
+            -0.004083859478610564
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.048815558898183724,
+            -0.04727785359169913,
+            0.10189405719205814,
+            0.04336750212984016,
+            0.20692139341905358,
+            0.011427406662585635,
+            0.018125410590363766,
+            -0.036421159062236114
+          ]
+        }
+      },
+      {
+        "pivot_id": "17382",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          75.87012018362681,
+          248.1339462518692,
+          24.028
+        ],
+        "standardization_std": [
+          109.80507219390739,
+          274.68800270959537,
+          1.1965795697180637
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.43535280099400103,
+            0.21097440797367104,
+            0.13333594111886715,
+            0.030615737966381132,
+            0.050419341764635674
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.3925098836865471,
+            0.05210118567138208,
+            0.028233557759744978,
+            -0.020758038685548114,
+            0.04846896314839228,
+            0.09687487557060151,
+            0.06963203999251233
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.3916758638764891,
+            0.053314054445178255,
+            0.026033936096953626,
+            -0.018305787087388954,
+            0.04474039442388951,
+            0.09569076464039487,
+            0.07281258470463857,
+            -0.005215800632130074
+          ]
+        }
+      },
+      {
+        "pivot_id": "17382",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          75.87012018362681,
+          248.1339462518692,
+          24.028
+        ],
+        "standardization_std": [
+          109.80507219390739,
+          274.68800270959537,
+          1.1965795697180637
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.013028912276242303,
+            0.12252128675327839,
+            0.13854989231463394,
+            0.04890831839621568,
+            0.06908407676451853
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            -0.0154757928821631,
+            0.029349758975415464,
+            0.061259721782197796,
+            0.013004705414689155,
+            0.059933496635986815,
+            0.08195970107900215,
+            0.023697979431679995
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            -0.017124871751475205,
+            0.03174792295425058,
+            0.0569104850364439,
+            0.017853458698475735,
+            0.052561125114105454,
+            0.07961839900154927,
+            0.02998676180161663,
+            -0.010313024349378084
+          ]
+        }
+      },
+      {
+        "pivot_id": "19997",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          75.87012018362681,
+          248.1339462518692,
+          24.028
+        ],
+        "standardization_std": [
+          109.80507219390739,
+          274.68800270959537,
+          1.1965795697180637
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.47470357360030563,
+            0.11623858036009686,
+            0.22917206576287422,
+            0.0833494688381727,
+            0.19801034221145708
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.45295671758493294,
+            0.06407193566004418,
+            0.15909266662068816,
+            0.05335694925972775,
+            0.17917557860906483,
+            0.08895302784572771,
+            -0.016079615828118336
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.4473240768988934,
+            0.07226317275024823,
+            0.1442372898990335,
+            0.06991848887500174,
+            0.15399429676772403,
+            0.08095600988304506,
+            0.005400528088423783,
+            -0.03522545927148662
+          ]
+        }
+      },
+      {
+        "pivot_id": "19997",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          75.87012018362681,
+          248.1339462518692,
+          24.028
+        ],
+        "standardization_std": [
+          109.80507219390739,
+          274.68800270959537,
+          1.1965795697180637
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.04031195912723436,
+            0.02388871699202493,
+            0.215982660208289,
+            0.10975502651238014,
+            0.22982827234089798
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.021769810692164954,
+            0.009934072260960606,
+            0.1382973906677288,
+            0.07998531285315229,
+            0.19464102393814894,
+            0.11848508820243854,
+            -0.06883271291123699
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.016975128638875535,
+            0.016906712565885617,
+            0.12565202375506454,
+            0.09408301962947954,
+            0.17320591972091323,
+            0.1116777733668693,
+            -0.0505481344551711,
+            -0.02998502599437586
+          ]
+        }
+      },
+      {
+        "pivot_id": "8087",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          81.99766249209642,
+          251.6545653566718,
+          23.853125
+        ],
+        "standardization_std": [
+          108.93476664119295,
+          266.31480720899947,
+          1.3420260744020587
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.4478567624847435,
+            0.15831049061626082,
+            0.1104095954996484,
+            -0.12414037653664112,
+            -0.013292575194744773
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.4513505820608379,
+            0.1608442504391184,
+            0.14038380448688026,
+            -0.11200818808075642,
+            0.00045698160880245,
+            -0.05071911063916013,
+            0.031802329622529005
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.4426100499050798,
+            0.17536388054801874,
+            0.09250818197709201,
+            -0.07683174358100875,
+            -0.06545731215880053,
+            -0.06489870494461669,
+            0.0796598645874105,
+            -0.08831263805733926
+          ]
+        }
+      },
+      {
+        "pivot_id": "8087",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          81.99766249209642,
+          251.6545653566718,
+          23.853125
+        ],
+        "standardization_std": [
+          108.93476664119295,
+          266.31480720899947,
+          1.3420260744020587
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.023176333375642583,
+            0.13980758041694055,
+            0.09816276746033455,
+            -0.10899000561051206,
+            0.012564852314876421
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.026885520409739294,
+            0.14895529382772874,
+            0.12138624980007541,
+            -0.09903413198617704,
+            0.020886379991025272,
+            -0.03600386306419656,
+            0.016497748025069633
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.016526869145830063,
+            0.16616291712786987,
+            0.06464749879682516,
+            -0.05734553513831844,
+            -0.057230509264471735,
+            -0.052808500339876996,
+            0.07321506296852705,
+            -0.10466179902206107
+          ]
+        }
+      }
+    ]
+  },
+  "2025": {
+    "protocol": "sao-marcos-antecedent-temperature-v1",
+    "protocol_sha256": "2d750e2ea2697bfa7eaa037d8de858d28f2d265313abadf8d798e2269d06ab96",
+    "reference_sha256": "fe5c640880f33c1469196c2722acb3102d5ec6eae52e5a5f008d2db5c8982495",
+    "evaluation_year": 2025,
+    "evaluation_previously_examined": true,
+    "evaluation_role": "2025_retrospective_sensitivity",
+    "training_years": [
+      2022,
+      2023,
+      2024
+    ],
+    "development_sha256": "ddffa80c402fc089f20d7c3cab52f678b3239335487ee9cdaea0c2c061832fb4",
+    "evaluation_sha256": "527487fc2ad093ce62c9bee24d7b6eeb9f47e536c7136e6bdc6c33dba319d1d0",
+    "precipitation_sha256": "1dce5a1ab4983276da6954306a59815f0db50adb05ac68cbdb9b9b82a491c105",
+    "temperature_manifest_sha256": "49c12dde8c83e49509753e0e4bbdd640566568c2c8ae15c0bd13e28e82e78f54",
+    "temperature_cell_count": 1,
+    "macro_metrics": [
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_climate_training_rows",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 60,
+        "min_pivot_mae": 0.1073239810437586,
+        "max_pivot_mae": 0.25283243745270084,
+        "macro_mae": 0.1604794968034093,
+        "macro_rmse": 0.20009896267804655,
+        "macro_bias_observed_minus_estimate": -0.05001202948860132,
+        "macro_median_absolute_error": 0.1338947743635141,
+        "macro_r2": -0.01909970550347657,
+        "macro_relative_mae_gain": 0.008304427224760458
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_with_antecedent_precipitation",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 60,
+        "min_pivot_mae": 0.0930583463822151,
+        "max_pivot_mae": 0.2541292780806617,
+        "macro_mae": 0.16344138929481186,
+        "macro_rmse": 0.20249560628890806,
+        "macro_bias_observed_minus_estimate": -0.0437638379856985,
+        "macro_median_absolute_error": 0.1326574712697395,
+        "macro_r2": -0.052104074230701736,
+        "macro_relative_mae_gain": 0.0
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_with_precipitation_and_temperature",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 60,
+        "min_pivot_mae": 0.0924827873922579,
+        "max_pivot_mae": 0.2535414916811804,
+        "macro_mae": 0.16074614399112566,
+        "macro_rmse": 0.2003594995601386,
+        "macro_bias_observed_minus_estimate": -0.04527403787072053,
+        "macro_median_absolute_error": 0.1292073436392735,
+        "macro_r2": -0.03309870580028018,
+        "macro_relative_mae_gain": 0.01654637306653124
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_climate_training_rows",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 60,
+        "min_pivot_mae": 0.13340152274359038,
+        "max_pivot_mae": 0.2788812118910404,
+        "macro_mae": 0.18592417751739485,
+        "macro_rmse": 0.23479866579971276,
+        "macro_bias_observed_minus_estimate": -0.036248445789879805,
+        "macro_median_absolute_error": 0.15031398488144393,
+        "macro_r2": 0.09879894656855073,
+        "macro_relative_mae_gain": 0.010068605552456677
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_with_antecedent_precipitation",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 60,
+        "min_pivot_mae": 0.1393646226830208,
+        "max_pivot_mae": 0.28265555460536107,
+        "macro_mae": 0.18808660428546148,
+        "macro_rmse": 0.24093325749936817,
+        "macro_bias_observed_minus_estimate": -0.03133147354859923,
+        "macro_median_absolute_error": 0.15173952609646882,
+        "macro_r2": 0.04232936056916552,
+        "macro_relative_mae_gain": 0.0
+      },
+      {
+        "scope": "all_calendar_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_with_precipitation_and_temperature",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 60,
+        "min_pivot_mae": 0.13840978323476533,
+        "max_pivot_mae": 0.29512665763406154,
+        "macro_mae": 0.18894451795639017,
+        "macro_rmse": 0.24006076920692068,
+        "macro_bias_observed_minus_estimate": -0.03530468929088133,
+        "macro_median_absolute_error": 0.15221518007626464,
+        "macro_r2": 0.044360310104761644,
+        "macro_relative_mae_gain": 0.0013945343420119327
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_climate_training_rows",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 45,
+        "min_pivot_mae": 0.120766586663157,
+        "max_pivot_mae": 0.2835747115823727,
+        "macro_mae": 0.1699072686163034,
+        "macro_rmse": 0.20989025612611428,
+        "macro_bias_observed_minus_estimate": -0.06779013578270257,
+        "macro_median_absolute_error": 0.15673468498968238,
+        "macro_r2": -0.07791866629103346,
+        "macro_relative_mae_gain": -0.022651356211823882
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_with_antecedent_precipitation",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 45,
+        "min_pivot_mae": 0.09156235734973334,
+        "max_pivot_mae": 0.28633706045546453,
+        "macro_mae": 0.1704132782083352,
+        "macro_rmse": 0.2110566882702299,
+        "macro_bias_observed_minus_estimate": -0.06344515044615694,
+        "macro_median_absolute_error": 0.14259225273039525,
+        "macro_r2": -0.1295234992051496,
+        "macro_relative_mae_gain": 0.0
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndmi_median",
+        "method": "harmonic_ridge_with_precipitation_and_temperature",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 45,
+        "min_pivot_mae": 0.09996567838263769,
+        "max_pivot_mae": 0.2856850394387622,
+        "macro_mae": 0.16973796069285366,
+        "macro_rmse": 0.2102498000845489,
+        "macro_bias_observed_minus_estimate": -0.06461399605167602,
+        "macro_median_absolute_error": 0.1408193516834481,
+        "macro_r2": -0.12057781775581067,
+        "macro_relative_mae_gain": -0.005907525926214708
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_climate_training_rows",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 45,
+        "min_pivot_mae": 0.1485610679588648,
+        "max_pivot_mae": 0.30347025005201483,
+        "macro_mae": 0.19529690550161527,
+        "macro_rmse": 0.24670066745660346,
+        "macro_bias_observed_minus_estimate": -0.06785497808992083,
+        "macro_median_absolute_error": 0.15902147521613472,
+        "macro_r2": 0.04179717392204172,
+        "macro_relative_mae_gain": -0.022515372040452487
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_with_antecedent_precipitation",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 45,
+        "min_pivot_mae": 0.12136602065284044,
+        "max_pivot_mae": 0.3105479029580205,
+        "macro_mae": 0.19466975124158842,
+        "macro_rmse": 0.2490152230151185,
+        "macro_bias_observed_minus_estimate": -0.06690689934318181,
+        "macro_median_absolute_error": 0.15173128577190706,
+        "macro_r2": -0.013089755645727142,
+        "macro_relative_mae_gain": 0.0
+      },
+      {
+        "scope": "outside_previously_sampled_months",
+        "comparison": "temperature_ablation",
+        "target": "ndvi_median",
+        "method": "harmonic_ridge_with_precipitation_and_temperature",
+        "eligible_pivots": 5,
+        "scored_pivot_months": 45,
+        "min_pivot_mae": 0.12664091447624043,
+        "max_pivot_mae": 0.32453893985049187,
+        "macro_mae": 0.19759439749933058,
+        "macro_rmse": 0.2502602562532873,
+        "macro_bias_observed_minus_estimate": -0.0694719819103842,
+        "macro_median_absolute_error": 0.14552636828707421,
+        "macro_r2": -0.02445360073917635,
+        "macro_relative_mae_gain": -0.012907706566619149
+      }
+    ],
+    "files": {
+      "predictions": {
+        "sha256": "9a50644e7444566dab1bd56d19461b5744a97febad9915f580fc26ed72f52a55",
+        "bytes": 80765
+      },
+      "metrics": {
+        "sha256": "577fbd3f5e5161408c885632fa25d5399bec1406ad10c730a386cab520b2e519",
+        "bytes": 19727
+      },
+      "parameters": {
+        "sha256": "d3f3b5efb0aa9ce025ccdb76be1e669cf7735493a4092bcc622f968d8c68caf3",
+        "bytes": 16706
+      }
+    },
+    "parameters": [
+      {
+        "pivot_id": "16708",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          99.54028821048828,
+          293.7930113461155,
+          24.888846153846153
+        ],
+        "standardization_std": [
+          113.61407833534214,
+          268.4213942237913,
+          2.0765195120739097
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.45439338045813177,
+            0.2427765394632271,
+            0.15948279349957614,
+            0.009124567450355872,
+            0.03519667704541941
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.4198676602406582,
+            -0.08148599059474614,
+            0.03786818993433185,
+            -0.00899228368193789,
+            0.05883918971664578,
+            0.10990174541699504,
+            0.18900276429920684
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.42966777212386187,
+            -0.08277631658351811,
+            0.09055024832672894,
+            -0.020532597491799497,
+            0.10501040391032361,
+            0.09973739639623404,
+            0.1504581065120507,
+            0.07653745976589384
+          ]
+        }
+      },
+      {
+        "pivot_id": "16708",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          99.54028821048828,
+          293.7930113461155,
+          24.888846153846153
+        ],
+        "standardization_std": [
+          113.61407833534214,
+          268.4213942237913,
+          2.0765195120739097
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.015550824014749814,
+            0.14081457567326988,
+            0.14441367386742943,
+            0.04843447825695057,
+            0.056317478709353976
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            -0.013283845754859101,
+            -0.10708694293459359,
+            0.033316975154477305,
+            0.030978105167275834,
+            0.06891855019341446,
+            0.11101432359641811,
+            0.12597513331845114
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            -0.004489201571799237,
+            -0.10824488460777452,
+            0.08059398218399835,
+            0.020621799552792763,
+            0.11035270984103836,
+            0.10189281212232654,
+            0.09138506389517878,
+            0.06868490210504107
+          ]
+        }
+      },
+      {
+        "pivot_id": "17373",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          96.56546785414218,
+          293.3661777228117,
+          25.035200000000003
+        ],
+        "standardization_std": [
+          114.86686505630344,
+          273.72853306083056,
+          1.9817933696528507
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.49303958230717543,
+            -0.02658075889141297,
+            0.11522334614172516,
+            0.0042682441823141595,
+            0.2574596224740496
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.4828276149566511,
+            -0.07669782397189857,
+            0.07598507255904392,
+            -0.002061043991490065,
+            0.25370420705566965,
+            0.04444784043896571,
+            0.011074990244432498
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.49115721843079163,
+            -0.07843729482308194,
+            0.10658008846189726,
+            -0.009850270956567578,
+            0.2815283158790138,
+            0.03927522335445889,
+            -0.015216685504284455,
+            0.04850184766588247
+          ]
+        }
+      },
+      {
+        "pivot_id": "17373",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          96.56546785414218,
+          293.3661777228117,
+          25.035200000000003
+        ],
+        "standardization_std": [
+          114.86686505630344,
+          273.72853306083056,
+          1.9817933696528507
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.0609973480132225,
+            -0.04474049362214036,
+            0.11928642752135812,
+            0.0033053026547049534,
+            0.21659768614110245
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.05395870619421511,
+            -0.0829892005455509,
+            0.09319975358918811,
+            -0.0008136711382154353,
+            0.21502703623279423,
+            0.028478178616313056,
+            0.012202659192985486
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.05354273405752872,
+            -0.08290233309634797,
+            0.09167186883734199,
+            -0.0004246848684779595,
+            0.2136375278324757,
+            0.028736493983615146,
+            0.013515639405334283,
+            -0.002422134171146181
+          ]
+        }
+      },
+      {
+        "pivot_id": "17382",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          91.32648756168783,
+          296.14688397633535,
+          25.13166666666667
+        ],
+        "standardization_std": [
+          114.27156406519453,
+          279.0268318138526,
+          1.964307907522534
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.4434508141807742,
+            0.1510876609462553,
+            0.1006099755382002,
+            0.06682466964699516,
+            0.04367696597970648
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.4325766068828487,
+            0.07112404386271683,
+            0.061498211567056926,
+            0.05614762399749726,
+            0.046770410534824704,
+            0.04612359301701353,
+            0.03302974157218664
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.43558403417321495,
+            0.07054008525866749,
+            0.07011915046675964,
+            0.053942627787472545,
+            0.054624521963964154,
+            0.04466702598005275,
+            0.025569001357862654,
+            0.013523387110874334
+          ]
+        }
+      },
+      {
+        "pivot_id": "17382",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          91.32648756168783,
+          296.14688397633535,
+          25.13166666666667
+        ],
+        "standardization_std": [
+          114.27156406519453,
+          279.0268318138526,
+          1.964307907522534
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.014531269712538195,
+            0.06619231377783036,
+            0.10194522677860572,
+            0.06725403039773582,
+            0.05000996115781017
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.004731926307278707,
+            0.015178508733733234,
+            0.0641094965740008,
+            0.05665460723318165,
+            0.048004167301946496,
+            0.04996161725272882,
+            0.00593414523391818
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.0059130147994640595,
+            0.014949174249283867,
+            0.06749514508456934,
+            0.05578865258240267,
+            0.051088664358621104,
+            0.04938958860519942,
+            0.00300413444411487,
+            0.005310956957524826
+          ]
+        }
+      },
+      {
+        "pivot_id": "19997",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          96.56546785414218,
+          293.3661777228117,
+          25.035200000000003
+        ],
+        "standardization_std": [
+          114.86686505630344,
+          273.72853306083056,
+          1.9817933696528507
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.47746557363591663,
+            0.08540243015296559,
+            0.1929193422679573,
+            0.0321022049367324,
+            0.18865518534111547
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.46122543291822893,
+            -0.016613442852945606,
+            0.1362907348523216,
+            0.023503227018726345,
+            0.18881234124869564,
+            0.05769139849240834,
+            0.045129544216012354
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.45912511795839883,
+            -0.01617483414098577,
+            0.12857618159699596,
+            0.02546728568863228,
+            0.181796474024399,
+            0.05899567727083882,
+            0.05175900743901772,
+            -0.012229772587411727
+          ]
+        }
+      },
+      {
+        "pivot_id": "19997",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          96.56546785414218,
+          293.3661777228117,
+          25.035200000000003
+        ],
+        "standardization_std": [
+          114.86686505630344,
+          273.72853306083056,
+          1.9817933696528507
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.019001621890768622,
+            0.013236382240132589,
+            0.16331905322078083,
+            0.04566352135943725,
+            0.17906695875111536
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            -0.0016440017980859161,
+            -0.06142705963504133,
+            0.07709474553215488,
+            0.03111552111424082,
+            0.16415191132989557,
+            0.10538453074865543,
+            -0.010483554878815454
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            -0.006728626768648542,
+            -0.06036523755035858,
+            0.05841868462272989,
+            0.03587028501758488,
+            0.14716729027968126,
+            0.1085420421563344,
+            0.005565625786853066,
+            -0.029606896237736508
+          ]
+        }
+      },
+      {
+        "pivot_id": "8087",
+        "target": "ndvi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          99.54028821048828,
+          293.7930113461155,
+          24.888846153846153
+        ],
+        "standardization_std": [
+          113.61407833534214,
+          268.4213942237913,
+          2.0765195120739097
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.44200307559360746,
+            0.08761225410346159,
+            0.07395693379867718,
+            -0.12752843381968115,
+            0.11980747577042665
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.4509600797154955,
+            0.02399111905206554,
+            0.16695238997091558,
+            -0.10783017309025655,
+            0.15974466847830798,
+            -0.15250670028683913,
+            0.1565048900977869
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.44780817485526614,
+            0.024406112758643447,
+            0.15000882464504675,
+            -0.1041185857513185,
+            0.14489511613093495,
+            -0.14923764974319056,
+            0.16890159491739587,
+            -0.024615922175254937
+          ]
+        }
+      },
+      {
+        "pivot_id": "8087",
+        "target": "ndmi_median",
+        "training_months": [
+          "2022-07",
+          "2022-08",
+          "2022-09",
+          "2022-10",
+          "2023-01",
+          "2023-02",
+          "2023-03",
+          "2023-04",
+          "2023-05",
+          "2023-06",
+          "2023-07",
+          "2023-08",
+          "2023-09",
+          "2023-10",
+          "2023-11",
+          "2023-12",
+          "2024-02",
+          "2024-03",
+          "2024-04",
+          "2024-05",
+          "2024-06",
+          "2024-07",
+          "2024-08",
+          "2024-09",
+          "2024-10",
+          "2024-12"
+        ],
+        "feature_order": [
+          "precip_lag2_mm",
+          "precip_lag2_4_total_mm",
+          "temperature_lag6_c"
+        ],
+        "standardization_mean": [
+          99.54028821048828,
+          293.7930113461155,
+          24.888846153846153
+        ],
+        "standardization_std": [
+          113.61407833534214,
+          268.4213942237913,
+          2.0765195120739097
+        ],
+        "method_coefficients": {
+          "harmonic_ridge_climate_training_rows": [
+            0.018774826300698145,
+            0.04311744927138059,
+            0.027632120722543056,
+            -0.099051137733984,
+            0.11561636823393821
+          ],
+          "harmonic_ridge_with_antecedent_precipitation": [
+            0.028854290460290883,
+            -0.0024118201917336427,
+            0.12144149948545112,
+            -0.07953029896188765,
+            0.15243068377971922,
+            -0.1497434963283558,
+            0.13985716460412345
+          ],
+          "harmonic_ridge_with_precipitation_and_temperature": [
+            0.02756156122178198,
+            -0.002241613754014056,
+            0.11449222808525343,
+            -0.07800802031227906,
+            0.14634025549920937,
+            -0.14840272069985844,
+            0.14494157656835585,
+            -0.010096028826991826
+          ]
+        }
+      }
+    ]
+  }
+}

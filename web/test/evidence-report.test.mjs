@@ -3,7 +3,21 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { parseCSV } from '../src/science.js';
 import { createStudies, resolveSelection, compareSelection } from '../src/investigation-data.js';
-import { AQUACLIMA_VERSION, createEvidenceSnapshot, renderEvidenceReport } from '../src/evidence-report.js';
+import { AQUACLIMA_VERSION, createEvidenceSnapshot, evidenceReopening, renderEvidenceReport } from '../src/evidence-report.js';
+
+test('report links use the serving Pages edition, and local copies preserve only the portable selection', () => {
+  const suffix = '?lab_pivot=8087&lab04_extent=extended&lab04_split=38#laboratorio';
+  const escaped = suffix.replaceAll('&','&amp;');
+  const path = '/FTL-Final-Project/';
+  assert.match(evidenceReopening(`https://altaeir-13.github.io${path}${suffix}`), /Exportação pública/);
+  assert.ok(evidenceReopening(`https://altaeir-13.github.io${path}${suffix}`).includes(`href="https://altaeir-13.github.io${path}${escaped}"`));
+  for (const origin of ['http://127.0.0.1:4989','https://preview.example.org','http://altaeir-13.github.io']) {
+    const report = evidenceReopening(origin + path + suffix);
+    assert.match(report, /offline\/INICIAR\.cmd/);
+    assert.ok(report.includes(escaped));
+    assert.doesNotMatch(report, /href=|127\.0\.0\.1|github\.io/);
+  }
+});
 
 const loadJSON = async path => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
 const manifest = await loadJSON('../data/manifest.json');

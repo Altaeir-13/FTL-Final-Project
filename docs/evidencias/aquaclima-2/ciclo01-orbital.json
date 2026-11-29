@@ -1,0 +1,342 @@
+{
+  "version": "sentinel-c1-native-20m-v1",
+  "scene": {
+    "catalog_sha256": "134b61e4e5c0f395d4b2701822374c1eb9c4f561c0502a48f4e01336c56db868",
+    "scene_id": "S2C_T23KKA_20250702T132518_L2A",
+    "date": "2025-07-02"
+  },
+  "features": {
+    "sha256": "1d5d32e976181164b5d6a8ce50087775aa453a232a238db5164229d002fdb19c",
+    "bytes": 11420,
+    "rows": 30,
+    "ndvi_savi_median_pearson": 0.9664747879971197,
+    "savi_l": 0.5
+  },
+  "second_scene": {
+    "scene": {
+      "catalog_sha256": "5de3ee0dfd6eed43ce3f2dbbab0a936cffe36ceefbc60ba861ca08f7300c1e58",
+      "scene_id": "S2B_T23KKA_20251114T132456_L2A",
+      "date": "2025-11-14"
+    },
+    "features": {
+      "sha256": "73fa34a657c4fe0aa9cf9aa455421eef1b8658d9b8918ebc233418a6984db048",
+      "bytes": 11179,
+      "rows": 29,
+      "ndvi_savi_median_pearson": 0.9975199512697643,
+      "savi_l": 0.5
+    },
+    "comparable_pivots": 29,
+    "median_pivot_differences_november_minus_july": {
+      "ndvi_median": -0.3957457095384598,
+      "ndmi_median": -0.25096338987350464
+    }
+  },
+  "images": {
+    "17373-2025-03-04-false_colour.png": {
+      "bytes": 1361,
+      "sha256": "97ccebfffbb5b1af2ffd17e18d51ce9556fb3f50a059f76d2dfbf67834d1883d"
+    },
+    "17373-2025-03-04-ndmi.png": {
+      "bytes": 884,
+      "sha256": "5d5b29cb953d2f5f945d2be1d9bcd7e9db7e35ec6230ae148ad376b45e3aa9b3"
+    },
+    "17373-2025-03-04-ndvi.png": {
+      "bytes": 723,
+      "sha256": "c31fa2f4f504eb02e5f419727a02c7ff45a07d7913e36d75e3315a8276117cf4"
+    },
+    "17373-2025-04-03-false_colour.png": {
+      "bytes": 1685,
+      "sha256": "30fb4c40af4caa9cb957dde6ebc068f5edfca22f87a038e277f1368a477d6464"
+    },
+    "17373-2025-04-03-ndmi.png": {
+      "bytes": 1488,
+      "sha256": "e4899e9bced405fe61ce5aa4a2a20af681f3e7ecb09936362f9e4c8a713f4500"
+    },
+    "17373-2025-04-03-ndvi.png": {
+      "bytes": 1706,
+      "sha256": "bb5572bf05a9599ced8428a3967386e9b9edca660eda0982f964146af108bd13"
+    },
+    "17373-delta-ndmi.png": {
+      "bytes": 1446,
+      "sha256": "116e6244099b3daf4ec7422e9860be2987770722038bd78420d4f32cda977fac"
+    },
+    "17373-delta-ndvi.png": {
+      "bytes": 655,
+      "sha256": "6480291ee73e561c7e5ee0831211b15f511a5e6cc0ec04fe0d93dbe97d192448"
+    },
+    "8087-2025-07-02-false_colour.png": {
+      "bytes": 2438,
+      "sha256": "e9c4d1c61ac077181b451b5740a9a8a8450340da37e694c103cefbde3320f519"
+    },
+    "8087-2025-07-02-ndmi.png": {
+      "bytes": 2073,
+      "sha256": "774c678fe5ba9cf391c490e9d4ac64d8e6bbe17085d85f88ca72190304655b7a"
+    },
+    "8087-2025-07-02-ndvi.png": {
+      "bytes": 2268,
+      "sha256": "0db713f672072e9335f0d534df19a40f62eade1ef3ddcaa34aa8fad30c3f8ea4"
+    },
+    "8087-2025-07-22-false_colour.png": {
+      "bytes": 2624,
+      "sha256": "cec9c5aef934a84cff51cb2c58d796f4a33e18b39efc54f49c963ca8b1799c70"
+    },
+    "8087-2025-07-22-ndmi.png": {
+      "bytes": 2032,
+      "sha256": "db9e9c713b7c0c2cd04cfecfeb21b569c3572d95034f2d10b2673e7d3368b2ef"
+    },
+    "8087-2025-07-22-ndvi.png": {
+      "bytes": 2819,
+      "sha256": "d81cbc93b405a8542396553de9dab761a23c1283cfe6bd52e0e04718d48a69f5"
+    },
+    "8087-delta-ndmi.png": {
+      "bytes": 3513,
+      "sha256": "a1c8131ac4d1fbd0e228b17088c974b09a99a2f57453447389cdfe89969c81b8"
+    },
+    "8087-delta-ndvi.png": {
+      "bytes": 3560,
+      "sha256": "e8a3b56e72d02119249ff9a26651d6c2a9e98fffa47f8350f5f1f68ad3f811a3"
+    }
+  },
+  "pairs": [
+    {
+      "pivot_id": "8087",
+      "scenes": [
+        {
+          "pivot_id": "8087",
+          "scene_id": "S2C_T23KKA_20250702T132518_L2A",
+          "date": "2025-07-02",
+          "datetime": "2025-07-02T13:27:35.470000Z",
+          "sensor": "Sentinel-2 MSI L2A",
+          "baseline": "05.11",
+          "resolution_m": 20,
+          "grid_crs": "EPSG:32723",
+          "affine": [
+            20.0,
+            0.0,
+            273740.0,
+            0.0,
+            -20.0,
+            8061800.0
+          ],
+          "shape": [
+            43,
+            42
+          ],
+          "valid_pixel_pct": 100.0,
+          "batch_sha256": "844f5a6824b89a1852ad655567058b93aee3b07c5065e5c87ef87dc7f61b313a",
+          "crop_sha256": {
+            "red": "66ee7e0196d3fe61ed9cd00fddc5ad48a9613ded0e37f673b228daf764f46457",
+            "nir": "33ef0e57c202d66db003e6bf14060ec52e2891cf8fc9a6c81e63a3700d76af58",
+            "swir16": "a60cb829af3946ccbf5c38604fd3a1b7520bf0536ad16093dcfc0f2a9d1a7478",
+            "scl": "7752e7c4db83707d69a1550c00805131109057f5a75dbce3fe5768ac64d9de9a"
+          }
+        },
+        {
+          "pivot_id": "8087",
+          "scene_id": "S2C_T23KKA_20250722T132603_L2A",
+          "date": "2025-07-22",
+          "datetime": "2025-07-22T13:27:36.414000Z",
+          "sensor": "Sentinel-2 MSI L2A",
+          "baseline": "05.11",
+          "resolution_m": 20,
+          "grid_crs": "EPSG:32723",
+          "affine": [
+            20.0,
+            0.0,
+            273740.0,
+            0.0,
+            -20.0,
+            8061800.0
+          ],
+          "shape": [
+            43,
+            42
+          ],
+          "valid_pixel_pct": 100.0,
+          "batch_sha256": "844f5a6824b89a1852ad655567058b93aee3b07c5065e5c87ef87dc7f61b313a",
+          "crop_sha256": {
+            "red": "c786a7ef5a90e178abc7dbf6031fa9d5e418c8e3c4975f2c5e067ab95526bae4",
+            "nir": "6bef73116ecaf3c07bb000103b004728bfa6fdbc65cc0f034934633af19193bd",
+            "swir16": "41d782343c07664c8764f41e125993b10c17ca0c8a3471a71cce72de13cf0d18",
+            "scl": "fa13af8ad9dfa1a05df5de6c8c7fd589a330cdd5d1ba78d04863d3c67831caea"
+          }
+        }
+      ],
+      "products": {
+        "ndvi": {
+          "first": "8087-2025-07-02-ndvi.png",
+          "second": "8087-2025-07-22-ndvi.png",
+          "difference": "8087-delta-ndvi.png",
+          "median_pixel_difference": -0.19919952750205994
+        },
+        "ndmi": {
+          "first": "8087-2025-07-02-ndmi.png",
+          "second": "8087-2025-07-22-ndmi.png",
+          "difference": "8087-delta-ndmi.png",
+          "median_pixel_difference": -0.2245810627937317
+        },
+        "false_colour": {
+          "first": "8087-2025-07-02-false_colour.png",
+          "second": "8087-2025-07-22-false_colour.png"
+        }
+      },
+      "common_valid_pixels": 1327,
+      "summaries": [
+        {
+          "pivot_pixels": 1327,
+          "joint_valid_pixels": 1327,
+          "valid_pixel_pct": 100.0,
+          "ndvi_p10": 0.5834404587745666,
+          "ndvi_median": 0.6348759531974792,
+          "ndvi_p90": 0.6640602469444274,
+          "ndvi_mad": 0.01963043212890625,
+          "ndmi_p10": 0.02448940984904766,
+          "ndmi_median": 0.07853974401950836,
+          "ndmi_p90": 0.1155816599726677,
+          "ndmi_mad": 0.023958243429660797,
+          "savi_p10": 0.3599530577659607,
+          "savi_median": 0.40071335434913635,
+          "savi_p90": 0.4261420965194702,
+          "savi_mad": 0.01705014705657959
+        },
+        {
+          "pivot_pixels": 1327,
+          "joint_valid_pixels": 1327,
+          "valid_pixel_pct": 100.0,
+          "ndvi_p10": 0.36190749406814576,
+          "ndvi_median": 0.4330696761608124,
+          "ndvi_p90": 0.4983045637607575,
+          "ndvi_mad": 0.03482517600059509,
+          "ndmi_p10": -0.2046165108680725,
+          "ndmi_median": -0.14631378650665283,
+          "ndmi_p90": -0.07522312849760054,
+          "ndmi_mad": 0.03318078815937042,
+          "savi_p10": 0.20919149518013,
+          "savi_median": 0.2515662610530853,
+          "savi_p90": 0.2982882976531983,
+          "savi_mad": 0.02389511466026306
+        }
+      ]
+    },
+    {
+      "pivot_id": "17373",
+      "scenes": [
+        {
+          "pivot_id": "17373",
+          "scene_id": "S2C_T23KKA_20250304T132257_L2A",
+          "date": "2025-03-04",
+          "datetime": "2025-03-04T13:27:37.846000Z",
+          "sensor": "Sentinel-2 MSI L2A",
+          "baseline": "05.11",
+          "resolution_m": 20,
+          "grid_crs": "EPSG:32723",
+          "affine": [
+            20.0,
+            0.0,
+            272920.0,
+            0.0,
+            -20.0,
+            8062660.0
+          ],
+          "shape": [
+            31,
+            31
+          ],
+          "valid_pixel_pct": 96.67128987517337,
+          "batch_sha256": "6d9c935dcfb16b6c3e7bca39cf62bfdbe2dfbd30f2994b0d4e09b702688b73a2",
+          "crop_sha256": {
+            "red": "a7078f54edc4739c45c1790fb82e6eaba9c99143c0b8e66685ace841ffe4bfe8",
+            "nir": "dc8a55eb8cacb4cfa603a1cdb7ae96dce15880e51aa15c5a412e68ec3b266134",
+            "swir16": "4336bb0061e02c59949011f584bd6ecb91e190f3f498732d8a6673226bc28470",
+            "scl": "78cd420bec2ee4fc941f14fb89cffbfb9ee362398f54c404fe57d3463dcd6dbf"
+          }
+        },
+        {
+          "pivot_id": "17373",
+          "scene_id": "S2C_T23KKA_20250403T132255_L2A",
+          "date": "2025-04-03",
+          "datetime": "2025-04-03T13:27:36.561000Z",
+          "sensor": "Sentinel-2 MSI L2A",
+          "baseline": "05.11",
+          "resolution_m": 20,
+          "grid_crs": "EPSG:32723",
+          "affine": [
+            20.0,
+            0.0,
+            272920.0,
+            0.0,
+            -20.0,
+            8062660.0
+          ],
+          "shape": [
+            31,
+            31
+          ],
+          "valid_pixel_pct": 100.0,
+          "batch_sha256": "212df773f2488fa18dc3ef0bc0d4823458f6fa6d6e2f71f079e8f97e283d59ed",
+          "crop_sha256": {
+            "red": "fefc25e873228fe7b0b855e22e427d6c3d1caa8b766880d909ab1bbeb77f5061",
+            "nir": "e1d1b5dec8c19b469ee6c7fc16563846fc609bed74b2a3d5b30e9ad001513825",
+            "swir16": "66999fc104bbaa282dfe82376a51ce2b55afb868511ae1dfd3074b2e865b3228",
+            "scl": "16e4df30f0a02bbb19ab5ba7a3d6dd4fc8818e1c0b929b8fd1b840172f363900"
+          }
+        }
+      ],
+      "products": {
+        "ndvi": {
+          "first": "17373-2025-03-04-ndvi.png",
+          "second": "17373-2025-04-03-ndvi.png",
+          "difference": "17373-delta-ndvi.png",
+          "median_pixel_difference": 0.6019167304039001
+        },
+        "ndmi": {
+          "first": "17373-2025-03-04-ndmi.png",
+          "second": "17373-2025-04-03-ndmi.png",
+          "difference": "17373-delta-ndmi.png",
+          "median_pixel_difference": 0.3958618640899658
+        },
+        "false_colour": {
+          "first": "17373-2025-03-04-false_colour.png",
+          "second": "17373-2025-04-03-false_colour.png"
+        }
+      },
+      "common_valid_pixels": 697,
+      "summaries": [
+        {
+          "pivot_pixels": 721,
+          "joint_valid_pixels": 697,
+          "valid_pixel_pct": 96.67128987517337,
+          "ndvi_p10": 0.1582115799188614,
+          "ndvi_median": 0.16426338255405426,
+          "ndvi_p90": 0.17169930934906005,
+          "ndvi_mad": 0.0032153576612472534,
+          "ndmi_p10": -0.2547569751739502,
+          "ndmi_median": -0.24339810013771057,
+          "ndmi_p90": -0.23148976862430573,
+          "ndmi_mad": 0.005938172340393066,
+          "savi_p10": 0.12010790556669235,
+          "savi_median": 0.12561574578285217,
+          "savi_p90": 0.13113152980804443,
+          "savi_mad": 0.0030926764011383057
+        },
+        {
+          "pivot_pixels": 721,
+          "joint_valid_pixels": 721,
+          "valid_pixel_pct": 100.0,
+          "ndvi_p10": 0.5609501004219055,
+          "ndvi_median": 0.7645298838615417,
+          "ndvi_p90": 0.8284100890159607,
+          "ndvi_mad": 0.05190974473953247,
+          "ndmi_p10": -0.05531521886587143,
+          "ndmi_median": 0.14579814672470093,
+          "ndmi_p90": 0.2598952353000641,
+          "ndmi_mad": 0.07898274064064026,
+          "savi_p10": 0.36502090096473694,
+          "savi_median": 0.5260120630264282,
+          "savi_p90": 0.6037445068359375,
+          "savi_mad": 0.05497467517852783
+        }
+      ]
+    }
+  ]
+}

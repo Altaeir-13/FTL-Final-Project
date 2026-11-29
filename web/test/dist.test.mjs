@@ -89,10 +89,13 @@ test('only declared data and referenced build assets may be published', async t 
 });
 
 test('private environment paths, credentials and source-map comments cannot enter a runtime bundle', async t => {
-  for (const script of ['const source="C:\\Users\\researcher\\secret";', 'const token="Bearer abcdefsecret";', '//# sourceMappingURL=app.js.map']) {
+  for (const script of ['const source="C:\\Users\\researcher\\secret";', 'const token="Bearer abcdefsecret";',
+    'const signed="https://example.invalid/files?name=view&se=forever";', '//# sourceMappingURL=app.js.map']) {
     const directory = await artifact(t, { script });
     await assert.rejects(verifyDist(directory), /caminho privado|credencial|source map/);
   }
+  const comparison = await artifact(t,{script:'function ready(a,se,value){return a&&se===value;}'});
+  await assert.doesNotReject(verifyDist(comparison));
 });
 
 test('corruption of the copied scientific package fails integrity validation', async t => {

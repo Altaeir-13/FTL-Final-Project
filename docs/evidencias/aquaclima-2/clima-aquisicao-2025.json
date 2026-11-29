@@ -1,0 +1,89 @@
+{
+  "product": "CHIRPS v3.0 Final monthly",
+  "start_utc": "2026-11-26T16:38:05.557980+00:00",
+  "end_utc": "2026-11-26T16:38:35.949709+00:00",
+  "requests": 18,
+  "http_failures": 0,
+  "transfer_bytes": 37783104,
+  "new_raster_bytes": 37783104,
+  "reused_pilot_bytes": 12551100,
+  "new_files": [
+    {
+      "path": "raw/chirps/latam/chirps-v3.0.2025.01.tif",
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.01.tif",
+      "bytes": 4212510,
+      "sha256": "b4cb24217be955d8634f574db89625d00b9fc21f39e4a8a664d1c562d5a4d9a1"
+    },
+    {
+      "path": "raw/chirps/latam/chirps-v3.0.2025.02.tif",
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.02.tif",
+      "bytes": 4145188,
+      "sha256": "db76337ee4bec924bd6fc510c0c9ea640453825ad09556e4dfb7991f5975b3bd"
+    },
+    {
+      "path": "raw/chirps/latam/chirps-v3.0.2025.03.tif",
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.03.tif",
+      "bytes": 4132866,
+      "sha256": "852b05d19f4d79dbaf66bbdb235a70af8c95d91758794772ddf8370621cf3dd4"
+    },
+    {
+      "path": "raw/chirps/latam/chirps-v3.0.2025.04.tif",
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.04.tif",
+      "bytes": 4166536,
+      "sha256": "0da1737d849bdaec9d42cc2b8df5802aba20f08d32ddecf37f5ab9f36f9e6bf3"
+    },
+    {
+      "path": "raw/chirps/latam/chirps-v3.0.2025.05.tif",
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.05.tif",
+      "bytes": 4217286,
+      "sha256": "1a3f070a3f73dde8b3539fc48fd8e078b73e9d97780179a7060b0dc7cc7a2aae"
+    },
+    {
+      "path": "raw/chirps/latam/chirps-v3.0.2025.09.tif",
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.09.tif",
+      "bytes": 4281784,
+      "sha256": "89a4dc17a1dbda8ce05c1c2bc88f21f45c53b3202d0b9c0e908865a15de4e241"
+    },
+    {
+      "path": "raw/chirps/latam/chirps-v3.0.2025.10.tif",
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.10.tif",
+      "bytes": 4275926,
+      "sha256": "2918dfe1b08ecdcc129c0f587290b79167d7b2c938aa3f43fd804711f55d2108"
+    },
+    {
+      "path": "raw/chirps/latam/chirps-v3.0.2025.11.tif",
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.11.tif",
+      "bytes": 4151190,
+      "sha256": "bea021e86b83abcbc482979362adf4930ac352baf8dd3f672ae17930d63e6fd5"
+    },
+    {
+      "path": "raw/chirps/latam/chirps-v3.0.2025.12.tif",
+      "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.12.tif",
+      "bytes": 4199818,
+      "sha256": "5236fb4c4c7550005d6cd85354bba0317ade8c95fe716706a9901ef039a2f962"
+    }
+  ],
+  "reused_months": [
+    "2025-06",
+    "2025-07",
+    "2025-08"
+  ],
+  "ledger": {
+    "path": "data/aquaclima-2.0/chirps/2025/acquisition.jsonl",
+    "sha256": "aeb49254efee37e3a28e2a6d33127e30e5b5e4237a5092217a9815f43b85baab"
+  },
+  "2026_head_checks": {
+    "datetime_local_date": "2026-11-26",
+    "2026-10": {
+      "http": 200,
+      "content_length": 4207262,
+      "last_modified": "Fri, 13 Nov 2026 20:19:49 GMT",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.10.tif"
+    },
+    "2026-11": {
+      "http": 404,
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2026.11.tif"
+    },
+    "rasters_downloaded": 0
+  }
+}

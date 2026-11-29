@@ -1,0 +1,5636 @@
+{
+  "status": "offline_replayed",
+  "orbit": {
+    "annual-10": {
+      "scene": null,
+      "groups": {
+        "sao-marcos-grupo-01": {
+          "pivots_sha256": "b7da39ab1b08f1ee7280b6fefe976685b699b9e09b43c0364852679f50991878",
+          "policy_sha256": "5078b5f92d37884f3bd8d657f27231b8559b77f3fcadb90099951b10f20226c7",
+          "pivot_count": 5,
+          "accepted_observations": 117,
+          "attempts": 120,
+          "pivot_months": 60,
+          "observed_pivot_months": 60,
+          "files": {
+            "observations": {
+              "sha256": "6de82fa29b8ac0fda91d83199921d3c80f8c5fa65bf540563ffde2839a5e0895",
+              "bytes": 80596
+            },
+            "attempts": {
+              "sha256": "4d2133fbe92ed1db585d84aba9d8f87a2ef69b0181d7d5a13c58acb78ed85abf",
+              "bytes": 82705
+            },
+            "monthly": {
+              "sha256": "cb244c8e352b4409193d610346132a3d3c07c109de9f777771358704b925a435",
+              "bytes": 44539
+            }
+          },
+          "attempt_statuses": {
+            "ok": 117,
+            "insufficient_valid_pixels": 3
+          },
+          "cache": {
+            "requests": 1014,
+            "bytes": 109052376,
+            "errors": 0,
+            "verified_files": 470
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2B_T23KKA_20250118T132231_L2A",
+                "S2C_T23KKA_20250123T132301_L2A"
+              ],
+              "batch_sha256": "2732dbc3919b04180d88ecd09754bdaff7b7ed665a68365fa10080a7c258a188"
+            },
+            "2025-02": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2B_T23KKA_20250217T132237_L2A",
+                "S2B_T23KKA_20250227T132235_L2A"
+              ],
+              "batch_sha256": "381c6bac3a853005663097720c8e8c1fa5218b3c104fe7029086ce430ee02bc3"
+            },
+            "2025-03": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2C_T23KKA_20250304T132257_L2A",
+                "S2C_T23KKA_20250314T132255_L2A"
+              ],
+              "batch_sha256": "6d9c935dcfb16b6c3e7bca39cf62bfdbe2dfbd30f2994b0d4e09b702688b73a2"
+            },
+            "2025-04": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2C_T23KKA_20250403T132255_L2A",
+                "S2B_T23KKA_20250408T132234_L2A"
+              ],
+              "batch_sha256": "212df773f2488fa18dc3ef0bc0d4823458f6fa6d6e2f71f079e8f97e283d59ed"
+            },
+            "2025-05": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2B_T23KKA_20250508T132234_L2A",
+                "S2C_T23KKA_20250523T132251_L2A"
+              ],
+              "batch_sha256": "02cbd4567b81a9c4dfbf8c487c6e0576c5260f6c52c35653ef294d1789f7328e"
+            },
+            "2025-06": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2C_T23KKA_20250622T132251_L2A",
+                "S2B_T23KKA_20250627T132241_L2A"
+              ],
+              "batch_sha256": "10765c2df579db2da0a6040bc8eda3a13d3bb0622b9c57518cf2764e74186bb1"
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A",
+                "S2C_T23KKA_20250722T132603_L2A"
+              ],
+              "batch_sha256": "844f5a6824b89a1852ad655567058b93aee3b07c5065e5c87ef87dc7f61b313a"
+            },
+            "2025-08": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2C_T23KKA_20250801T132633_L2A",
+                "S2B_T23KKA_20250826T132234_L2A"
+              ],
+              "batch_sha256": "450ae1227ef81c18d706c45f2489c95c0270fa2bce0d9db49baea055745c884a"
+            },
+            "2025-09": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2C_T23KKA_20250910T132247_L2A",
+                "S2C_T23KKA_20250930T132248_L2A"
+              ],
+              "batch_sha256": "9bcadbb743bfa1d27e74cc0c1b885b333e7221d4708584f63d85a88ba5035c30"
+            },
+            "2025-10": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2A_T23KKA_20251012T132645_L2A",
+                "S2B_T23KKA_20251025T132232_L2A"
+              ],
+              "batch_sha256": "127580feab45da2554396d2d58b7409538281b60fbb7454d75699ee18b8bebed"
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A",
+                "S2C_T23KKA_20251119T132242_L2A"
+              ],
+              "batch_sha256": "85b8d82edf7beee5b4ccfa530bbe78a76a8bd6f7de411ad9b3b0940e9936e57a"
+            },
+            "2025-12": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2A_T23KKA_20251211T132246_L2A",
+                "S2C_T23KKA_20251229T132240_L2A"
+              ],
+              "batch_sha256": "4fbe4545908da9681e8bdbe7a2310a11f1421db30dfd446bd8596cd0b4829168"
+            }
+          }
+        },
+        "sao-marcos-grupo-02": {
+          "pivots_sha256": "2d58b9127d7100f1a45df235794446db5fb65931856121c4c0937d846c5a41fa",
+          "policy_sha256": "c7a9195f4b00d6928b8c4729f011319b4988266d2135388b85c4ab891f72383f",
+          "pivot_count": 1,
+          "accepted_observations": 23,
+          "attempts": 23,
+          "pivot_months": 12,
+          "observed_pivot_months": 12,
+          "files": {
+            "observations": {
+              "sha256": "965ac0a9516d26b2349af14f0cf39ce7fb3a534047807b81b99d96936dde513e",
+              "bytes": 16141
+            },
+            "attempts": {
+              "sha256": "965ac0a9516d26b2349af14f0cf39ce7fb3a534047807b81b99d96936dde513e",
+              "bytes": 16141
+            },
+            "monthly": {
+              "sha256": "78d262f102a50e1421f7ace5652e71462edee8fe1ed428a6d229f9608c1b366e",
+              "bytes": 9352
+            }
+          },
+          "attempt_statuses": {
+            "ok": 23
+          },
+          "cache": {
+            "requests": 1058,
+            "bytes": 115435795,
+            "errors": 0,
+            "verified_files": 468
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20250118T132231_L2A"
+              ],
+              "batch_sha256": "7eeab16931984e67bdcee6fac3a28740aeb3de34916b3ecd7b6abac90587b3d9"
+            },
+            "2025-02": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20250217T132237_L2A",
+                "S2C_T22KHF_20250222T132559_L2A"
+              ],
+              "batch_sha256": "2061bc724306dfc2a352bb97ed78c1c5cf37411a36c8e52b4bc10e560e7205b0"
+            },
+            "2025-03": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250304T132257_L2A",
+                "S2C_T22KHF_20250314T132255_L2A"
+              ],
+              "batch_sha256": "41b9c7ab0fe6dffafbd3943539b89a34580c64f11b648c3b5a94b1627e1e7fa0"
+            },
+            "2025-04": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250403T132255_L2A",
+                "S2B_T22KHF_20250408T132234_L2A"
+              ],
+              "batch_sha256": "166697cc69e497656713db45e1216ddcc4378a807ce8249aa4f95d571b45afce"
+            },
+            "2025-05": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20250508T132234_L2A",
+                "S2C_T22KHF_20250523T132251_L2A"
+              ],
+              "batch_sha256": "0c7f5526ba4fa5de11d4374115caa46d2847021d15f51d0db4d72f43a740e7e7"
+            },
+            "2025-06": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250622T132251_L2A",
+                "S2B_T22KHF_20250627T132241_L2A"
+              ],
+              "batch_sha256": "758d8bcc6d73c5d3092340a35c1f83db6eb14a0c105cee2c6940db9b0d79affd"
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A",
+                "S2C_T22KHF_20250722T132603_L2A"
+              ],
+              "batch_sha256": "9b8edb8bdd690b00b88ed540944c4b6c47c3193ef39254799d4aad18d0923e3a"
+            },
+            "2025-08": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250801T132633_L2A",
+                "S2B_T22KHF_20250826T132234_L2A"
+              ],
+              "batch_sha256": "9ca7478e481bed0120b011885c3a4b966a3a7959e10bf629dbe0fc31ad683c81"
+            },
+            "2025-09": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250910T132247_L2A",
+                "S2A_T22KHF_20250912T132621_L2A"
+              ],
+              "batch_sha256": "fc1a7e282762cb0c89d171919caf1ec59e343c7822e7376fafdd48da20f57efb"
+            },
+            "2025-10": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2A_T23KKA_20251002T132248_L2A",
+                "S2A_T22KHF_20251022T132248_L2A"
+              ],
+              "batch_sha256": "77051562133b658a94026d3121e21926b4b82fc59f3025130260d2cab0df7a71"
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20251114T132456_L2A",
+                "S2C_T22KHF_20251129T132241_L2A"
+              ],
+              "batch_sha256": "011ae4382c3a140ec222a0e93d8fbaf20c4592ceb60008f22d95d678488cebd3"
+            },
+            "2025-12": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251224T132300_L2A",
+                "S2C_T23KKA_20251229T132240_L2A"
+              ],
+              "batch_sha256": "808238625a3e2db242c1fe9f03517874b0b2b8509c76add430f24901bbcecb71"
+            }
+          }
+        },
+        "sao-marcos-grupo-03": {
+          "pivots_sha256": "63f05d0d89d5f4667a26a79880df90bc09656ed7c47b3444ea92aa61aa165d8a",
+          "policy_sha256": "8cf6d2b44092fa16d753acef4d4a3e1359f259bac431bb9ded7e270309d759c3",
+          "pivot_count": 1,
+          "accepted_observations": 22,
+          "attempts": 22,
+          "pivot_months": 12,
+          "observed_pivot_months": 11,
+          "files": {
+            "observations": {
+              "sha256": "cef0f3357a3f864ed49c0c67381d2d1203b54848e65189dd89bd2505e3667e1f",
+              "bytes": 15444
+            },
+            "attempts": {
+              "sha256": "cef0f3357a3f864ed49c0c67381d2d1203b54848e65189dd89bd2505e3667e1f",
+              "bytes": 15444
+            },
+            "monthly": {
+              "sha256": "82d8e7b4cc4b0de10aa509485a55bd3aa51718c21f1427323bcd6f80f8bebed9",
+              "bytes": 9186
+            }
+          },
+          "attempt_statuses": {
+            "ok": 22
+          },
+          "cache": {
+            "requests": 1030,
+            "bytes": 111578513,
+            "errors": 0,
+            "verified_files": 462
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "complete",
+              "observed_pivots": 0,
+              "selected_scenes": [],
+              "batch_sha256": "48a506e38328c5c2ee63f4355df68ecb365c7414023118f3e57825ad897e9d47"
+            },
+            "2025-02": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20250207T132628_L2A",
+                "S2C_T23KKA_20250212T132738_L2A"
+              ],
+              "batch_sha256": "e5d35da29b4551c4efc2730c526779e08b52c3436940939e28f21cb3f2ed6885"
+            },
+            "2025-03": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20250309T132235_L2A",
+                "S2C_T22KHF_20250314T132733_L2A"
+              ],
+              "batch_sha256": "106ff03561fa0e95fff5c0e2e6c373143a0b0f75e7c23a8a9e23b87610da156f"
+            },
+            "2025-04": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250403T132255_L2A",
+                "S2B_T22KHF_20250408T132234_L2A"
+              ],
+              "batch_sha256": "3f50bb665e19ed3f0d9197c3332137115c1adf93806b7e21eecea83b1ae19758"
+            },
+            "2025-05": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20250508T132234_L2A",
+                "S2C_T22KHF_20250523T132251_L2A"
+              ],
+              "batch_sha256": "d83fcc37f2a5f9071db941ad4d91b07a6321ab31847ccfac1fa3e872af013a66"
+            },
+            "2025-06": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250622T132251_L2A",
+                "S2B_T22KHF_20250627T132241_L2A"
+              ],
+              "batch_sha256": "b9a3e9602c6d6db1f3b16e03c5091e9ca401fa81759fd65ef029c3468bf93efa"
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A",
+                "S2C_T22KHF_20250722T132603_L2A"
+              ],
+              "batch_sha256": "145d841ed8cbdddce98643edaa59b0c6a6378b4de322da00b167308f127afa51"
+            },
+            "2025-08": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250801T132633_L2A",
+                "S2B_T22KHF_20250826T132234_L2A"
+              ],
+              "batch_sha256": "fe63abfb92d5c94d4f7e9ac30136065f81cac38f861efcd27e2c80052dff1ea0"
+            },
+            "2025-09": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250910T132247_L2A",
+                "S2C_T23KKA_20250930T132248_L2A"
+              ],
+              "batch_sha256": "63e93d6cee3918480750e1054417a9514132446da41b473f132488b5804579d8"
+            },
+            "2025-10": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20251015T132232_L2A",
+                "S2B_T23KKA_20251025T132232_L2A"
+              ],
+              "batch_sha256": "992c27f11080d5d6b321e28b99ab96aaed5ead28de56f0458ac6dc6247302c89"
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20251114T132456_L2A",
+                "S2C_T22KHF_20251129T132241_L2A"
+              ],
+              "batch_sha256": "aade06c637a7367e81a4be3ce03f0c47d7829b1f6ca6489059a49cbbb6922db5"
+            },
+            "2025-12": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251224T132300_L2A",
+                "S2C_T23KKA_20251229T132240_L2A"
+              ],
+              "batch_sha256": "508bdba579eff24c55484aca63f9aab14861ef7030abc824fbbe5fe3b01e8749"
+            }
+          }
+        },
+        "sao-marcos-grupo-04": {
+          "pivots_sha256": "e050c2179d0300ba0dece1e8d69798d56bb6c02f13376a1f3fae333598cf42b6",
+          "policy_sha256": "e695cc815c20be0a71b4a9bef43789b44ff1f5584ce80365933d4e5c9559f334",
+          "pivot_count": 1,
+          "accepted_observations": 23,
+          "attempts": 23,
+          "pivot_months": 12,
+          "observed_pivot_months": 12,
+          "files": {
+            "observations": {
+              "sha256": "b8ce32d0a4d279e15fb01221214af0dc75c118c5ec05d1c91cb39ba4ad3af5ea",
+              "bytes": 16051
+            },
+            "attempts": {
+              "sha256": "b8ce32d0a4d279e15fb01221214af0dc75c118c5ec05d1c91cb39ba4ad3af5ea",
+              "bytes": 16051
+            },
+            "monthly": {
+              "sha256": "c3f36a991fd2c8ad826e28ec91dc146d606709d02b9f9677ee4909ec0c27cb7e",
+              "bytes": 9290
+            }
+          },
+          "attempt_statuses": {
+            "ok": 23
+          },
+          "cache": {
+            "requests": 1075,
+            "bytes": 120060950,
+            "errors": 0,
+            "verified_files": 468
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250123T132301_L2A"
+              ],
+              "batch_sha256": "2081381cffb7a8c752d4a94042a9db43d256206dc4aac67fa8de2c1c5073cee0"
+            },
+            "2025-02": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHG_20250222T132559_L2A",
+                "S2B_T22KHG_20250227T132235_L2A"
+              ],
+              "batch_sha256": "8b54589042970916ee53fc0656b96547e651134065fcbc8bd90bbae51c6160b8"
+            },
+            "2025-03": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250314T132255_L2A",
+                "S2B_T23KKB_20250319T132235_L2A"
+              ],
+              "batch_sha256": "21dcaa4dcdb7bbd1af6505aea20aea3bc500b5409c6cb1b9a1e197af10e57d6d"
+            },
+            "2025-04": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHG_20250403T132255_L2A",
+                "S2C_T23KKB_20250413T132254_L2A"
+              ],
+              "batch_sha256": "affb3462ad04daf6f2f71f3ad070a4bc9ec480d8d10105cfb171853864343171"
+            },
+            "2025-05": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20250508T132234_L2A",
+                "S2C_T22KHF_20250523T132251_L2A"
+              ],
+              "batch_sha256": "76d32f97854861941dd247adf5196b36d70294fb01c86ce61e469c63930c8749"
+            },
+            "2025-06": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250622T132251_L2A",
+                "S2B_T22KHG_20250627T132241_L2A"
+              ],
+              "batch_sha256": "ef318b9a47e4da3de9e8cf5d5cd0b226973495128001c48a1f9c5d9043ab5f3c"
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHG_20250702T132518_L2A",
+                "S2B_T22KHG_20250717T132503_L2A"
+              ],
+              "batch_sha256": "402e52268b277d11edc51f811710b219a4d3fc4dce29eda8e77d90ac6db128fa"
+            },
+            "2025-08": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHG_20250801T132633_L2A",
+                "S2B_T22KHF_20250826T132234_L2A"
+              ],
+              "batch_sha256": "e04fe982fc3e4b80e05b399c259f0c0d1cefe7ee804a6ac1781d18aa062d7f9b"
+            },
+            "2025-09": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHG_20250910T132247_L2A",
+                "S2A_T22KHF_20250912T132621_L2A"
+              ],
+              "batch_sha256": "732b1938a0c98686bd62eec9d2e307e91c9bbe9490d8f77cfd91f99b5cc9ee77"
+            },
+            "2025-10": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2A_T23KKA_20251002T132248_L2A",
+                "S2A_T22KHG_20251022T132248_L2A"
+              ],
+              "batch_sha256": "c10705c6dbac30b4ac4590304a2864063bf51efe3e0cb955520457ae7c130ba8"
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20251114T132456_L2A",
+                "S2C_T22KHF_20251129T132241_L2A"
+              ],
+              "batch_sha256": "a39b7e119f894e5becf1396a4262ae79b3265fe13fb40718e4fdb2562728dc33"
+            },
+            "2025-12": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKB_20251224T132300_L2A",
+                "S2C_T23KKA_20251229T132240_L2A"
+              ],
+              "batch_sha256": "69bd3136a40bd4056f764715d8b186b370200e47a5ac3cc08be0e423bda301e6"
+            }
+          }
+        },
+        "sao-marcos-grupo-05": {
+          "pivots_sha256": "3003c07f5881e9499ba921d624f086c8bc084cc2d0cabdaa9fb203ab1fc80202",
+          "policy_sha256": "39989b6339b361e302394a1edd691a1f861afd72ea68188c866d1e6ff34053b0",
+          "pivot_count": 1,
+          "accepted_observations": 21,
+          "attempts": 21,
+          "pivot_months": 12,
+          "observed_pivot_months": 12,
+          "files": {
+            "observations": {
+              "sha256": "ce7f85bc2ce848be947d1a1f20e5087319c3c93b007ebdb580d64574f95180a7",
+              "bytes": 14613
+            },
+            "attempts": {
+              "sha256": "ce7f85bc2ce848be947d1a1f20e5087319c3c93b007ebdb580d64574f95180a7",
+              "bytes": 14613
+            },
+            "monthly": {
+              "sha256": "0b6dcd24dd3ec821eb921c3c2fe9cfa398ef345aee7e30e18b7dc5756a48398d",
+              "bytes": 9146
+            }
+          },
+          "attempt_statuses": {
+            "ok": 21
+          },
+          "cache": {
+            "requests": 1409,
+            "bytes": 161581409,
+            "errors": 0,
+            "verified_files": 456
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20250128T132539_L2A"
+              ],
+              "batch_sha256": "1e5d63b2513596b94199bd968b7322894e601d8b09992bad6764a92dc18e5660"
+            },
+            "2025-02": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20250207T132628_L2A"
+              ],
+              "batch_sha256": "8a697f5061605212b6d57fc069eb45d92a9203f6343b8be1bf81032b0db2dfee"
+            },
+            "2025-03": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250314T132255_L2A"
+              ],
+              "batch_sha256": "e47a6abb6ee03d284a6e9f46d78ce2c3547154b42f40e589b51dad42ca699494"
+            },
+            "2025-04": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20250408T132234_L2A",
+                "S2C_T22KHF_20250413T132254_L2A"
+              ],
+              "batch_sha256": "71f9f0bfb86d3d6237c7027c229af1df2e2af8c65d271c4b82e320647949cedc"
+            },
+            "2025-05": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20250508T132234_L2A",
+                "S2C_T22KHF_20250523T132251_L2A"
+              ],
+              "batch_sha256": "d37e5b232865e1439600660ada9066315344d20a6767a32ebb5100bb2ee3212a"
+            },
+            "2025-06": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250622T132251_L2A",
+                "S2B_T22KHF_20250627T132241_L2A"
+              ],
+              "batch_sha256": "e7016de87d5cde575993f212f52095caf1084704d417c53b0f6a2faa7c41c2ad"
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A",
+                "S2C_T22KHF_20250722T132603_L2A"
+              ],
+              "batch_sha256": "8a224dca23a81f95a038ac9f31d684e6114308232a99e9da3a0dfcc9744d208c"
+            },
+            "2025-08": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250801T132633_L2A",
+                "S2B_T22KHF_20250826T132234_L2A"
+              ],
+              "batch_sha256": "a4aff532e47ebe42588d0f5034153de39be012feb8426ea77754c541d7ed398f"
+            },
+            "2025-09": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250910T132247_L2A",
+                "S2C_T23KKA_20250930T132248_L2A"
+              ],
+              "batch_sha256": "cb277fedbdcb82795ac91c1c9a2fe28dbe710af535b84048fdf0c23def7e3955"
+            },
+            "2025-10": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20251015T132232_L2A",
+                "S2B_T23KKA_20251025T132232_L2A"
+              ],
+              "batch_sha256": "c57ee24d9c083b8ee6c068f7de321ec9bf4cf431f2c10a863768e77b30e065b2"
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20251114T132456_L2A",
+                "S2C_T22KHF_20251129T132241_L2A"
+              ],
+              "batch_sha256": "be11eec6fa2248502c33ca0800019e4c328b41ffac639fa755eeeed77aceef15"
+            },
+            "2025-12": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251224T132300_L2A",
+                "S2C_T23KKA_20251229T132240_L2A"
+              ],
+              "batch_sha256": "e5c2a6482ff6c16ddfffc9502d98ea3d77c348b86b69dd328489f320ab34c89e"
+            }
+          }
+        },
+        "sao-marcos-grupo-06": {
+          "pivots_sha256": "b39b33247c78a29cde07f22aed6270a651fde4d7df17aa4d045bcf4361660732",
+          "policy_sha256": "6b0fe4da35c8109337f9b2a77b3f1037cea4fb08cfc0838586dc88fffe62df5a",
+          "pivot_count": 1,
+          "accepted_observations": 22,
+          "attempts": 22,
+          "pivot_months": 12,
+          "observed_pivot_months": 12,
+          "files": {
+            "observations": {
+              "sha256": "1098a898f95c987ef6565a0ecbea478c6a0a318e41ff6bd1705a3bb1c2cd6455",
+              "bytes": 15378
+            },
+            "attempts": {
+              "sha256": "1098a898f95c987ef6565a0ecbea478c6a0a318e41ff6bd1705a3bb1c2cd6455",
+              "bytes": 15378
+            },
+            "monthly": {
+              "sha256": "7daa53f022bfc07cf4b92d430fbd76730538893c03f16739d8e775cb5c5f824b",
+              "bytes": 9248
+            }
+          },
+          "attempt_statuses": {
+            "ok": 22
+          },
+          "cache": {
+            "requests": 1405,
+            "bytes": 161012640,
+            "errors": 0,
+            "verified_files": 462
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250123T132301_L2A"
+              ],
+              "batch_sha256": "73bc559747f2e1a82cd03faac8f6e72f44ed3dba6522adfc3138ec9dde83a656"
+            },
+            "2025-02": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20250227T132235_L2A"
+              ],
+              "batch_sha256": "90731611ae802caa0a3ad262863a101535a27f6cba605e7e0b905874e475f7ef"
+            },
+            "2025-03": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20250309T132235_L2A",
+                "S2C_T22KHF_20250314T132255_L2A"
+              ],
+              "batch_sha256": "8e42fa616f24c16ae9b14c64a4bc18fdbc296d8c5ab01c2e8dbcbee1180dcdd3"
+            },
+            "2025-04": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250403T132255_L2A",
+                "S2C_T22KHF_20250413T132254_L2A"
+              ],
+              "batch_sha256": "3ba35826e32e1581a512e02d0f7918131ce28074764df2823f377483d0de7fa3"
+            },
+            "2025-05": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20250508T132234_L2A",
+                "S2C_T22KHF_20250523T132251_L2A"
+              ],
+              "batch_sha256": "f5e6e93ddfc835f5af17104a3155272400ed40694a96574078cce29009fb55d5"
+            },
+            "2025-06": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250622T132251_L2A",
+                "S2B_T22KHF_20250627T132241_L2A"
+              ],
+              "batch_sha256": "467ac107a2ff7ecc8c8ce9bca31d4286690a59d54ce7fb24cd4783b28a6ceb18"
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A",
+                "S2C_T22KHF_20250722T132603_L2A"
+              ],
+              "batch_sha256": "f97d0de98c3bdddb2f01d13c58e29be5d5b88cf7b92f0691e78f9e34a6eae24a"
+            },
+            "2025-08": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250801T132633_L2A",
+                "S2B_T22KHF_20250826T132234_L2A"
+              ],
+              "batch_sha256": "6d8a847d5110bea63c258bca36749b4331e4dada3fca2cde24dcbd24e9e47b76"
+            },
+            "2025-09": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T22KHF_20250910T132247_L2A",
+                "S2C_T23KKA_20250930T132248_L2A"
+              ],
+              "batch_sha256": "9cb7006f0ea35a08529a8efabffc7c166e35d50ff849847efa8eec8ef5824783"
+            },
+            "2025-10": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2A_T23KKA_20251002T132248_L2A",
+                "S2A_T22KHF_20251022T132248_L2A"
+              ],
+              "batch_sha256": "004f5e85fcbbac09f0ef7d1b1e4e2d857e3b87b080b9e7c7c7fda20c4a2e336a"
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T22KHF_20251114T132456_L2A",
+                "S2C_T22KHF_20251129T132241_L2A"
+              ],
+              "batch_sha256": "2464bfb81a217d9ac23acb25e58d6634db57bbb76da098d6d2aa0fb74ef949fa"
+            },
+            "2025-12": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251224T132300_L2A",
+                "S2C_T23KKA_20251229T132240_L2A"
+              ],
+              "batch_sha256": "41a3ab58c2364aa2c2752b8c6b931d5790600ea626c62097500f1fb54927f310"
+            }
+          }
+        }
+      }
+    },
+    "common-date-30": {
+      "scene": {
+        "catalog_sha256": "134b61e4e5c0f395d4b2701822374c1eb9c4f561c0502a48f4e01336c56db868",
+        "scene_id": "S2C_T23KKA_20250702T132518_L2A",
+        "date": "2025-07-02"
+      },
+      "groups": {
+        "sao-marcos-grupo-01": {
+          "pivots_sha256": "b7da39ab1b08f1ee7280b6fefe976685b699b9e09b43c0364852679f50991878",
+          "policy_sha256": "cad26c20a4fd3f3df969e2038036388bbff8fa19ce2d5637a4998ebf09da7206",
+          "pivot_count": 5,
+          "accepted_observations": 5,
+          "attempts": 5,
+          "pivot_months": 60,
+          "observed_pivot_months": 5,
+          "files": {
+            "observations": {
+              "sha256": "2b35f40f10354f0fa37e851105c8e249c26b1d74b5bb6f958d99f42fa93e398c",
+              "bytes": 3618
+            },
+            "attempts": {
+              "sha256": "2b35f40f10354f0fa37e851105c8e249c26b1d74b5bb6f958d99f42fa93e398c",
+              "bytes": 3618
+            },
+            "monthly": {
+              "sha256": "9975fadc88eb936a9e34ae041b5e324a1842d7c9e483ba42cdef3d514e03a21e",
+              "bytes": 20993
+            }
+          },
+          "attempt_statuses": {
+            "ok": 5
+          },
+          "cache": {
+            "requests": 1,
+            "bytes": 58259,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "77f71998f6b9cb3277321573cba436bff96f443e33863fd5c1ea118658f08d1f"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-02": {
+          "pivots_sha256": "2d58b9127d7100f1a45df235794446db5fb65931856121c4c0937d846c5a41fa",
+          "policy_sha256": "9b0ea9462887d140fa8c1b61b258ed5e19f7853f877ee2ed76cb9d8ff6efe349",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "be5e278a6e8324b0a3857a437d060f6ef2800e37901fe8b7bbc569d7a93e9dab",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "be5e278a6e8324b0a3857a437d060f6ef2800e37901fe8b7bbc569d7a93e9dab",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "24c835f31cedb40e50f9bd8c2cfd8ae79bdd66daabd9f36de16377f23772e1b0",
+              "bytes": 4597
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 1,
+            "bytes": 58259,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "cd2744ae4d9257ed66d041eaaa93c3ceefcd8c03eecac0ab8d7497aa8bd0ca00"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-03": {
+          "pivots_sha256": "63f05d0d89d5f4667a26a79880df90bc09656ed7c47b3444ea92aa61aa165d8a",
+          "policy_sha256": "5c9523e71229cf1ad3723895b6296949e96674e9c3fe2bd872a3c8cd36c8fbbe",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "c0c65e5d00f6bf4a699981755b354d11351cad5c4e5293b079ea4725bff90d1d",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "c0c65e5d00f6bf4a699981755b354d11351cad5c4e5293b079ea4725bff90d1d",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "0a895f77888edc56bd95879f6e084166a64849e0c32e8897511d0039299a9426",
+              "bytes": 4586
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 1,
+            "bytes": 58259,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "5da4270a55d8968c4fa562efa7a3dce517589229cf558f386c89511ea5080db4"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-04": {
+          "pivots_sha256": "e050c2179d0300ba0dece1e8d69798d56bb6c02f13376a1f3fae333598cf42b6",
+          "policy_sha256": "c2a23379c4c6bf544ca142008d516a12e51678d4fd77b1c6d2bcc7c11e10c6d1",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "a6c68532776ae73e3dda962fe1e54cb0c12b9a2bc0d28d69f8c0f8f99fc1a246",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "a6c68532776ae73e3dda962fe1e54cb0c12b9a2bc0d28d69f8c0f8f99fc1a246",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "dbf683f8d8084e3c561e1b65f772dd04819ab1b5326780f3f89e8a1167834bcb",
+              "bytes": 4586
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4121491,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "d02e5e30eb3d2c70d68cba9b20d6be44cc2a0bc75e107486d81a428bf9123518"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-05": {
+          "pivots_sha256": "3003c07f5881e9499ba921d624f086c8bc084cc2d0cabdaa9fb203ab1fc80202",
+          "policy_sha256": "651bfdebd5e05a6a0321610367ef5bbd4ca21742d35c72b90a77fe253e5384ca",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "a2e16b87727b0c721c34be3b9dd1f595cea5be9f83ee119cfd8b7abb432949a7",
+              "bytes": 1039
+            },
+            "attempts": {
+              "sha256": "a2e16b87727b0c721c34be3b9dd1f595cea5be9f83ee119cfd8b7abb432949a7",
+              "bytes": 1039
+            },
+            "monthly": {
+              "sha256": "9d6ca6763a9dd7bcfc96ddbcdf99b82f5e2b83d12622cd52d9dfc0fa250ffc39",
+              "bytes": 4584
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 1,
+            "bytes": 58259,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "9fa0d3028cbdaa5536307a5a9ed5a6a7ea505a6bf877aea786bd7c4769203c5e"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-06": {
+          "pivots_sha256": "b39b33247c78a29cde07f22aed6270a651fde4d7df17aa4d045bcf4361660732",
+          "policy_sha256": "4b2f35633f9c77a00c9365d7c56433126e5d698da81e5f474fb0052a050e4ac1",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "cc434dee31662ffb13d3ab3f4f7189e753b62452900acbbcb5eccfccbd5860d4",
+              "bytes": 1039
+            },
+            "attempts": {
+              "sha256": "cc434dee31662ffb13d3ab3f4f7189e753b62452900acbbcb5eccfccbd5860d4",
+              "bytes": 1039
+            },
+            "monthly": {
+              "sha256": "ef693884194aa8c541f4944da160dddf16505b55716f1ca3c908c5ae2f6031f3",
+              "bytes": 4606
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 1,
+            "bytes": 58259,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "825d71591d5d8198681c6b78d889b24fe8c9ff19986a5576fd0ef418f5f5917c"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-07": {
+          "pivots_sha256": "f7fe70b6e4140bf3823f9e63501f67fc10b38e84ad0407ba52715e8f5b11c628",
+          "policy_sha256": "bdf991cdc0e5b6fe65f19b93a364d89c19ebc5062e16dd83ba31058d206ed756",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "b80cfe167c9ab56266c1907609aa6ed0ddaa8225c6d9ad81f0d4ad310d55dc39",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "b80cfe167c9ab56266c1907609aa6ed0ddaa8225c6d9ad81f0d4ad310d55dc39",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "bb5b6e90abb5fe9cdcc807370eae2a91d90ff578f656768491917824a783cdb5",
+              "bytes": 4597
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4121491,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "8db8b5f0325dd1ac54977390da63f984a20eb6913eb945e07e4cc848af40c0ad"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-08": {
+          "pivots_sha256": "57de6a9a8232d369e207020cf14297be679b8e29c549098692dea3969aa96c5c",
+          "policy_sha256": "caa2798d32f59e82dedb7a41abc722870399547febe286a154d055dda7c4cc6b",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "9a34e2506f5cf8e5e8683e25137924d0755c59842c371c724c6d43d614df332f",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "9a34e2506f5cf8e5e8683e25137924d0755c59842c371c724c6d43d614df332f",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "ed3b09a15703f16e0ef6a759bb65cb2ae5423dcb14b700b8f8cd7735451ea4a0",
+              "bytes": 4608
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 59,
+            "bytes": 7136147,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "1492de982f090ba46d8e72ef5971c2dd2f67f924108709ad135e5d287ce56681"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-09": {
+          "pivots_sha256": "2624d79ce4f9e5b4bafbe3c974708de2cc9b77c653539071a8f46cfbcfdba9d3",
+          "policy_sha256": "d695ec6b2a3b1af54889fb012168312ccbeb28d0c8f4cd9da1afe17132ca44c9",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "efe3c9f775c7ed088d6ead80edddf23bf36a56225f0a27cb7e2780b9d7e7a9ce",
+              "bytes": 1040
+            },
+            "attempts": {
+              "sha256": "efe3c9f775c7ed088d6ead80edddf23bf36a56225f0a27cb7e2780b9d7e7a9ce",
+              "bytes": 1040
+            },
+            "monthly": {
+              "sha256": "e601e8e289d2d09d155fab34169b180e564139b5d270acaae1af1a5e800391b1",
+              "bytes": 4609
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 38,
+            "bytes": 4383635,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "71605335d3f22c9b6127556d2eb5e2a0dcd6d6322da41091ed868ebc5b394da4"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-10": {
+          "pivots_sha256": "f9d057e82b6df4476689884a22f9c89b072cb06bf1a30e507d0f8d7244ceaf21",
+          "policy_sha256": "e689e9bea6599b8f3509da4fbbd9818a066d13214f828c29912fbd3098437ec3",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "b61e74cf6c036796d5bcf125b593532ca1568bc83370e9c2ba0ae127a6b451ec",
+              "bytes": 1039
+            },
+            "attempts": {
+              "sha256": "b61e74cf6c036796d5bcf125b593532ca1568bc83370e9c2ba0ae127a6b451ec",
+              "bytes": 1039
+            },
+            "monthly": {
+              "sha256": "60c8ffed0406e002899a4c46d9a4a57af43616d867e914d63df33226ef428a9c",
+              "bytes": 4584
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4121491,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "26304668c7832dff10ca886c85cc1a0ccf15ab271ebf05ac048ca06a357e9fcb"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-11": {
+          "pivots_sha256": "72c64cd65cfa3a9afab7ea47940b8c764110e419fdbdace7a2b21d4c77f027ca",
+          "policy_sha256": "19244d5e2a5c2655e8847fa3fd1deba4977587b1f254d87451a6cc6ca11581e6",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "1f8ecaebf8c53a57109ad9ce8b0a6a225e79da30f2d80d3f19a14fcecf4090a7",
+              "bytes": 1038
+            },
+            "attempts": {
+              "sha256": "1f8ecaebf8c53a57109ad9ce8b0a6a225e79da30f2d80d3f19a14fcecf4090a7",
+              "bytes": 1038
+            },
+            "monthly": {
+              "sha256": "a22f66eee9bde62f1757b93ede93a7ee1c40e884e5093ead764930af0313f5e9",
+              "bytes": 4585
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4252563,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "eed6fec7ef743d684fb65783d73e79f5c8d5510584c06b7348c7a93377482aac"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-12": {
+          "pivots_sha256": "5b38df5ba5cb1407f3f0f46e1ba3ad59ac282dffed66bba5dfe25bd2b49213d9",
+          "policy_sha256": "c8d4ed551b19d8823dfc8ec980a77073333c3d5cbfc52f54a11ecffc79dedad6",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "39166d533f961b353ceeb6ae17480f9b2bd947b743fdf89ef90f28ae45816bf5",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "39166d533f961b353ceeb6ae17480f9b2bd947b743fdf89ef90f28ae45816bf5",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "9033490e5eb934bb7e1747130576d37391d6da1aacf150e0f0f8ad037b79616a",
+              "bytes": 4587
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 38,
+            "bytes": 4383635,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "3c5ca86871d69238fa29e97a065d09c31ed1ffd1bed21120f3c1ef48a3833897"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-13": {
+          "pivots_sha256": "1fc6e2c6a1c037e0bcbc98e1929b6261de4a9b8b2255b33157208224da582feb",
+          "policy_sha256": "4be01e7a10c8ec194c1ed607fdb9ce8f1ca065510b3065ea09d1ef21ed675b45",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "42c96006467766e76bfcfea732759446fa8c496d3dafc86664def273274399ca",
+              "bytes": 1040
+            },
+            "attempts": {
+              "sha256": "42c96006467766e76bfcfea732759446fa8c496d3dafc86664def273274399ca",
+              "bytes": 1040
+            },
+            "monthly": {
+              "sha256": "9a35d572bab390f4cac3e978268a6299446f64cf85578510916c3379786edcde",
+              "bytes": 4585
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4252563,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "c641d88a56d1f5fc6a2733ab451dee194d3ddca468a2eee4f084b81f2298d70b"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-14": {
+          "pivots_sha256": "f5fd2122cd68755e530885df0900f774313abedbafd0834e88dbedcd2c6deac8",
+          "policy_sha256": "4bcea4daff405550ffd76eb63000537622b48d326026ad3b7f1bb7a64990446a",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "b7a8a1878f993e3c41ca6239cffa00ac2c4cfda2ba3a6fceb2ca535c5e4e63f5",
+              "bytes": 1040
+            },
+            "attempts": {
+              "sha256": "b7a8a1878f993e3c41ca6239cffa00ac2c4cfda2ba3a6fceb2ca535c5e4e63f5",
+              "bytes": 1040
+            },
+            "monthly": {
+              "sha256": "e7094c7b342a925245d34063a41487dbc7b2104f3a46dc7c4323f653619e3fdb",
+              "bytes": 4596
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 59,
+            "bytes": 7136147,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "229f5041d87648ccc5d35dbfa628a11b1a9dcf6073072bf47a80ed5cb672c005"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-15": {
+          "pivots_sha256": "146cd001c5656a820cbf68b28210bb0b230aebf9953d253e33667821a394b626",
+          "policy_sha256": "c85a0be10ee05d9a397a3c2493b2f22d075228aee0a45a86a5efbbee849097ca",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "8037b258258086c5d24312832b7bf08d9c38e287f5bbb12485f3466a684c4736",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "8037b258258086c5d24312832b7bf08d9c38e287f5bbb12485f3466a684c4736",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "eeac8ddb832954cd015a48b856822456fa78fe6f909f74792a39fe3cc3378728",
+              "bytes": 4597
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 39,
+            "bytes": 4514707,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "f64096b8b9d7a02ae279618ed60a181abf59e5979c86a4269becb8461ce20e91"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-16": {
+          "pivots_sha256": "5bfff0daf50a7e8f31063ad52d20cec11222d6ef61649851b6aa338c19f5d312",
+          "policy_sha256": "e91f3188567e3078dae2c20a82f20b65aea770093b0a6e185f03b05845ece24b",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "badc003227b2a0947d0c0d51911f2db7384a2af59a1170657b6965680dcba836",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "badc003227b2a0947d0c0d51911f2db7384a2af59a1170657b6965680dcba836",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "c3f987b5fd8ace5e89c654826e5d70bd361b6d2213c133ea31253f25773c1246",
+              "bytes": 4609
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 35,
+            "bytes": 3990419,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "826c248c973a65eabda99bb30b74dadd9a4fb87c3a24d327d6630f91b720f88a"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-17": {
+          "pivots_sha256": "5c15837cf24608e8f62ee3a671f8ed34eabff0e0dd9ef3a5f78a0950fc7d0208",
+          "policy_sha256": "4dc007880b8dece3a892bfd73aa544d844246ef4d69d94f6169cfbf2e769cc37",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "73c4a4a6d309d23d3dd484141cc4422bbc33fcae1603c8c06f73c0ec0be0f558",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "73c4a4a6d309d23d3dd484141cc4422bbc33fcae1603c8c06f73c0ec0be0f558",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "b220aa4dbbb56da386834a037bf7a66f639f51fa330aea31d46ae26d9f533be4",
+              "bytes": 4608
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4252563,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "d4c015936c17d20f588ce65f7e3caaf468bcfb4098ad45d6dd82d1d730842e29"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-18": {
+          "pivots_sha256": "9c540fe05d5f68c689df0ef90e9e13c937fa3334500a0a800b646b9ceca28bca",
+          "policy_sha256": "a35c9e4dfcd71251861afb1ed8ddc9cf57ba6f7f365ae2146b5eef498b46b53b",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "5a2523db2da133a8c20f8042942c56ad37e688ec2d80d65bd9fdd097a3b4fc60",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "5a2523db2da133a8c20f8042942c56ad37e688ec2d80d65bd9fdd097a3b4fc60",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "de3255803981d21d4fa6398652a866626f98097eb4ce55e16d4fa0639baf1a43",
+              "bytes": 4597
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4252563,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "008075628700cd9a064c4f510d424241a19fb14746285a54a43dc2c27cc1baf6"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-19": {
+          "pivots_sha256": "5cd5a4ae09f2ffdda2de105a9a313807250dffe279f60a9f4178ff227cc4bd3e",
+          "policy_sha256": "77ec2d9a34cb41d0413145d7bfb5f06c910fd7aa0cc8786086bf5e735150251d",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "25cc2d78cc8360e5572172b6400166ec76f3da6f4fe85a600d1ed5b15c91f337",
+              "bytes": 1039
+            },
+            "attempts": {
+              "sha256": "25cc2d78cc8360e5572172b6400166ec76f3da6f4fe85a600d1ed5b15c91f337",
+              "bytes": 1039
+            },
+            "monthly": {
+              "sha256": "cacf48a66255f41488e791ca260b274402408c4bcc93ecb0b6572b79b7a31c78",
+              "bytes": 4573
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4252563,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "b5c5ee3e1723707cdd2e01af6029e2bda95a4292669652a0efc1be637d56ecbb"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-20": {
+          "pivots_sha256": "5e51cd5d70f5fa303dc41a5c9815fa77b919f30a6ceb95362f76f69c588dd1b7",
+          "policy_sha256": "db9bab05a5dbeeb68bbc273a92aed5703256a1c19e70eace8543ca5ab02acfc9",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "c745cf06fd7708bbef8dea72225b6f429bce2054e1e5ee6c1df33882b282bc0a",
+              "bytes": 1040
+            },
+            "attempts": {
+              "sha256": "c745cf06fd7708bbef8dea72225b6f429bce2054e1e5ee6c1df33882b282bc0a",
+              "bytes": 1040
+            },
+            "monthly": {
+              "sha256": "34d5fe7772a51571f96b0aa02a521f327046013aac8ca512e32ca5214305ab44",
+              "bytes": 4596
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 63,
+            "bytes": 7660435,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "42aed0ce1835ada63f4be765c0d41754a79911c6f57de57966dd048ed1a8bffa"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-21": {
+          "pivots_sha256": "993715f9dc518fe7eb47c0fedb595b03f4706edc92fec67e4636adf0c094da29",
+          "policy_sha256": "fe84ed07ba310e0bbabbdee1202dab3b22056c72d9f7a16ce83f82c27f4f7fdc",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "2b052505fc5100c17ad93a2ddaeea24e24d4b7a26f00f77022d161ca858075f6",
+              "bytes": 1040
+            },
+            "attempts": {
+              "sha256": "2b052505fc5100c17ad93a2ddaeea24e24d4b7a26f00f77022d161ca858075f6",
+              "bytes": 1040
+            },
+            "monthly": {
+              "sha256": "a163adcc952cf093291835f98ecc6f9c0820df744dbc9312a853e734a445c9f8",
+              "bytes": 4598
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 40,
+            "bytes": 4645779,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "8010a9112e2a500833f356766380bca577bf7c56136f2a83c0d9000634d608cb"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-22": {
+          "pivots_sha256": "a631d33753a672ffa649fe1abd5e349117a6e47d212fe75d5d5b9a321d27adab",
+          "policy_sha256": "aee82ddcaca69762b60be52a9ed7c5e0d0ae3882733cbaa49f10affbbbeac145",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "1e89ec995ae3b3ae07b12546e2fdfc7f23995014a3b4ce804639204347b23f83",
+              "bytes": 1043
+            },
+            "attempts": {
+              "sha256": "1e89ec995ae3b3ae07b12546e2fdfc7f23995014a3b4ce804639204347b23f83",
+              "bytes": 1043
+            },
+            "monthly": {
+              "sha256": "2c989c8b1496e2d078808f27da46f536f3035b7e1fe148bc8978da98b79d1c0a",
+              "bytes": 4599
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4121491,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "8f1331d9afd24e4531280e1da993208c48f83499e7055fe764a7804a251a6154"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-23": {
+          "pivots_sha256": "3e08339065f976572f1127191a01e8a1aa34aa1cb0ca2fd007900ba3b087053a",
+          "policy_sha256": "59fcd926f0225595a18031a5cbc3d422530707996694195a7534695640687e19",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "975be51ae5e743bfea26cfcadaef5a466895ddaf5bb4797a5bebbb90c243e810",
+              "bytes": 1040
+            },
+            "attempts": {
+              "sha256": "975be51ae5e743bfea26cfcadaef5a466895ddaf5bb4797a5bebbb90c243e810",
+              "bytes": 1040
+            },
+            "monthly": {
+              "sha256": "783314a3207f9cb555e57639dbf80d7fba7d15a2b316f22c4a745b4adeccaa2f",
+              "bytes": 4585
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4252563,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "cef9ef9010bdfef64f2e4ded3e3d9a55c742f4452bddbc99f08cbb3141c55266"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-24": {
+          "pivots_sha256": "7126877df2a3c4f2d6c849e0c76c7c701b4c4ae9089876b231abb2893d037429",
+          "policy_sha256": "45f1303be071dc8fe4872907aa03ce3d2e58fb28af0332623da0aeef0e9d8a9e",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "c2e58c80711a41ed98c3e3fb1a3e6b57ec7634eaa2b8941bf8f0992fb706133e",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "c2e58c80711a41ed98c3e3fb1a3e6b57ec7634eaa2b8941bf8f0992fb706133e",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "ec587334bde4b0d791e1ff0a5cff65ae66c9c6ea5adfe75d9729a0da05d667b7",
+              "bytes": 4611
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4121491,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "504a05b3604b13c77ce8b63e755889a29c920a22d103994973f248cba6ff271c"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-25": {
+          "pivots_sha256": "5194f71a0b050d3ecb312792e11623b758d3e6abf50ca2fedaa0b06792a95fce",
+          "policy_sha256": "4400f79a1b610ef0a75cd1a91d5a6f348f2aefc25901e6a886c8b0ce72ac2c1f",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "7dab9443d8ee3c29ed868b13b0744a8ef3b8d31b23544364a23bed6b0c75ece9",
+              "bytes": 1039
+            },
+            "attempts": {
+              "sha256": "7dab9443d8ee3c29ed868b13b0744a8ef3b8d31b23544364a23bed6b0c75ece9",
+              "bytes": 1039
+            },
+            "monthly": {
+              "sha256": "f6fc84ec7c2d7f4cc12d32d0e3f2dceb6e40673682a62a521887643370649e2f",
+              "bytes": 4584
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 38,
+            "bytes": 4383635,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "cfcfcc3c6b315de738f78b44e40a10f26d752af0acb7e134a6441d50ad0f5c16"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-26": {
+          "pivots_sha256": "63823635db5d153be00dfb8c42f5684b55efe0c985ce950b883724066cc39452",
+          "policy_sha256": "93b471d40d4bd3018478a64e8052604045833f814440a552279f7567ba63e1df",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "e2d46f42bef39e9fed5b4f5085c0d19030feda95df3ca12097088ef5d4dd6c90",
+              "bytes": 1039
+            },
+            "attempts": {
+              "sha256": "e2d46f42bef39e9fed5b4f5085c0d19030feda95df3ca12097088ef5d4dd6c90",
+              "bytes": 1039
+            },
+            "monthly": {
+              "sha256": "3ac93f6cc7ac86256e719de39787d096f8ac20e6b0c5848fcada70457a7d66e9",
+              "bytes": 4584
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4121491,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2C_T23KKA_20250702T132518_L2A"
+              ],
+              "batch_sha256": "7169f8ca66a4dfd3c48878de4517cb3cbac428ba697508414cb2003b1411fc46"
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        }
+      }
+    },
+    "common-date-30-2025-11": {
+      "scene": {
+        "catalog_sha256": "5de3ee0dfd6eed43ce3f2dbbab0a936cffe36ceefbc60ba861ca08f7300c1e58",
+        "scene_id": "S2B_T23KKA_20251114T132456_L2A",
+        "date": "2025-11-14"
+      },
+      "groups": {
+        "sao-marcos-grupo-01": {
+          "pivots_sha256": "b7da39ab1b08f1ee7280b6fefe976685b699b9e09b43c0364852679f50991878",
+          "policy_sha256": "4215700baf86304d9b470eff47430635704b5f58ee0fb4ba9a2ac91cfdda1939",
+          "pivot_count": 5,
+          "accepted_observations": 5,
+          "attempts": 5,
+          "pivot_months": 60,
+          "observed_pivot_months": 5,
+          "files": {
+            "observations": {
+              "sha256": "fbdab12b5f01fa9a5fc05b7b045c1d9c5de8837f55c4b65eaaa3edf33d8f387c",
+              "bytes": 3627
+            },
+            "attempts": {
+              "sha256": "fbdab12b5f01fa9a5fc05b7b045c1d9c5de8837f55c4b65eaaa3edf33d8f387c",
+              "bytes": 3627
+            },
+            "monthly": {
+              "sha256": "6c1362b083123070f818b255499d2eaae80a458d58717a75ec0aadca55048765",
+              "bytes": 21002
+            }
+          },
+          "attempt_statuses": {
+            "ok": 5
+          },
+          "cache": {
+            "requests": 0,
+            "bytes": 0,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 5,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "ce2eda17ab3c96b554e7290f185581b39563422133d51a9525be3026d6971d1a"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-02": {
+          "pivots_sha256": "2d58b9127d7100f1a45df235794446db5fb65931856121c4c0937d846c5a41fa",
+          "policy_sha256": "d71bba328edde09fde7c9b3e0abd5c576225c38a8cf923a004d39c468f9b8ffe",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "7ce2b60cff498241d0eee6fb7c5468e301c3f3f619a54002cd893c2ea3ecdb3d",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "7ce2b60cff498241d0eee6fb7c5468e301c3f3f619a54002cd893c2ea3ecdb3d",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "2b1a1f364f699aae12f8e3567fa9a3321c9274f0b1902401dbb834757caf6ada",
+              "bytes": 4598
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 35,
+            "bytes": 3986811,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "31b4e0bcc900e3dceafcdc77e1f79d603a236cd7b546cd28b1b6056dfef75396"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-03": {
+          "pivots_sha256": "63f05d0d89d5f4667a26a79880df90bc09656ed7c47b3444ea92aa61aa165d8a",
+          "policy_sha256": "accbea12e8d5dba48a9ddb7e525c16b130ed334f456f1394b55ee1ffdc6152f5",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "74df082e4c76caba6a8b266d0ccb443c1981bb268a8116db0e8740a8d20fc764",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "74df082e4c76caba6a8b266d0ccb443c1981bb268a8116db0e8740a8d20fc764",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "deb2502d3aa69d86cfc8000e7e48bf7865ca057d90efdbd7e8de17ab6ef10398",
+              "bytes": 4586
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4117883,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "fdc7ccddb6d5dbedeeb73fe9e28fc844006ce9bc85cadf34d740cfd40a26e1e2"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-04": {
+          "pivots_sha256": "e050c2179d0300ba0dece1e8d69798d56bb6c02f13376a1f3fae333598cf42b6",
+          "policy_sha256": "80643eed90faeb628600999152a5ed0de727df90efee4288887ce5cdc6df9105",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "a1574eca679eb5beb99a70abcbc550f23d199be812091283b9a2ea148a6c588c",
+              "bytes": 1040
+            },
+            "attempts": {
+              "sha256": "a1574eca679eb5beb99a70abcbc550f23d199be812091283b9a2ea148a6c588c",
+              "bytes": 1040
+            },
+            "monthly": {
+              "sha256": "863a2b4174fb63499467fb0744b9acb7beb13dbfa0a7968025714eb7f918a555",
+              "bytes": 4585
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4117883,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "e9225a24be05d57fd649888e9454e8c261fb02c2c8795921671f16ccf2db18f0"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-05": {
+          "pivots_sha256": "3003c07f5881e9499ba921d624f086c8bc084cc2d0cabdaa9fb203ab1fc80202",
+          "policy_sha256": "ebc519c0a6b00f039022e2188d43744ffda86b2380ee1a7e4991773f145632d1",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "792b31ee558ed360250206455f5c3ede4a57f5e2653c6dc37a11a417c27b73c4",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "792b31ee558ed360250206455f5c3ede4a57f5e2653c6dc37a11a417c27b73c4",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "bef79e07eff857a066e67d5a288920aa48e15e8308a458ff99d37bcb02a65b64",
+              "bytes": 4587
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 38,
+            "bytes": 4380027,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "6d391abd8c160f72287ee074d64cc2295e82d54bccaa22c63393b7eb6be25ce4"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-06": {
+          "pivots_sha256": "b39b33247c78a29cde07f22aed6270a651fde4d7df17aa4d045bcf4361660732",
+          "policy_sha256": "53db355a8ad2cefb366cd0bbb7a9c8224541f70f3c606264661d90f839253eb7",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "19ff0f04396c72ad166477ea87c2882073c86cbcb0fb85fae0159cbffb53510e",
+              "bytes": 1043
+            },
+            "attempts": {
+              "sha256": "19ff0f04396c72ad166477ea87c2882073c86cbcb0fb85fae0159cbffb53510e",
+              "bytes": 1043
+            },
+            "monthly": {
+              "sha256": "478b81af3fd0d1372f16b5730339b997461113af09a23460b8f2e8f7956fb20c",
+              "bytes": 4610
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4117883,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "3a4f6934b767082dde189763abfb3a7c6027b454998beec5a8e99f6d5897db66"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-07": {
+          "pivots_sha256": "f7fe70b6e4140bf3823f9e63501f67fc10b38e84ad0407ba52715e8f5b11c628",
+          "policy_sha256": "5139020d9ad5f13cc7e122dc574e77c1ccb257287b23ac6d78cbc64a5568b7ff",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "8163d5fc17c701c4b8031f8f3819862a89d8fbadc8e74ae52dd6ac2a75552173",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "8163d5fc17c701c4b8031f8f3819862a89d8fbadc8e74ae52dd6ac2a75552173",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "e498eaedc701f06a659a9369aa4e7420e5115bd07428abec4455eeea9550ceab",
+              "bytes": 4598
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4117883,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "94979e8145e8f02b089232763cb564c4299b8b58de8405702ea8c81c4a7d9578"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-08": {
+          "pivots_sha256": "57de6a9a8232d369e207020cf14297be679b8e29c549098692dea3969aa96c5c",
+          "policy_sha256": "7b6efc851c4431776780b41f96de965cb0754114f299b3c956f11fc81feaa82b",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "8b77f8134ab17c428dd45f357437179c6afd920d18a3abd719b3c22c888ad218",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "8b77f8134ab17c428dd45f357437179c6afd920d18a3abd719b3c22c888ad218",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "e7ad9bccacf053ea12d7877473b10f3c729b10f7ab25bcf4668015e8c7ea6c47",
+              "bytes": 4608
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 59,
+            "bytes": 7132539,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "d811d6520a27497b6d9f8626f9aa0ef74c68490ff7a0d2f3c4fde28b6c436368"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-09": {
+          "pivots_sha256": "2624d79ce4f9e5b4bafbe3c974708de2cc9b77c653539071a8f46cfbcfdba9d3",
+          "policy_sha256": "394db4d9b5fea3f6335217d5d8788cfbc6983086cf8f5680621e7b750381c3d3",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "a3c8ecf84b91e9422b16f2d779cfed8e3dda8c0176e42fba49b07610b925aaa2",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "a3c8ecf84b91e9422b16f2d779cfed8e3dda8c0176e42fba49b07610b925aaa2",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "575da77222d7bbe045c872b3461bf061aa885aee96b1d75f8c0faa47af03ae5c",
+              "bytes": 4610
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 38,
+            "bytes": 4380027,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "f5cd36e515008b3e346cf5839f7368243f4ba4e75f8e3f7a0903d8cbefe4db13"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-10": {
+          "pivots_sha256": "f9d057e82b6df4476689884a22f9c89b072cb06bf1a30e507d0f8d7244ceaf21",
+          "policy_sha256": "680240185aad48fd1f5e9015447e1d9812b00b9665bd6d46fd2fef7d650c726e",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "5e19b305897162f850653fa3f33a45f87e4293df4d9ff4837963af1e66b3cf28",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "5e19b305897162f850653fa3f33a45f87e4293df4d9ff4837963af1e66b3cf28",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "b80e6df3c5d44f6371bfb5e1e3bb0241e86fe35866798ab1cf583ef6de919411",
+              "bytes": 4586
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4248955,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "aad954dc906573eb03d073ccf7bc9b3681c9e65b331ff692d80f3ec337b8155f"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-11": {
+          "pivots_sha256": "72c64cd65cfa3a9afab7ea47940b8c764110e419fdbdace7a2b21d4c77f027ca",
+          "policy_sha256": "1dd21a88df0e2d253cce3b26cee5ee10ae4de35a4343fb40937bb2a7aa510660",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "26c3673beecbf8611cc96de9eeefaf091d50db2d6cdf53ea91d912cfbb9868f0",
+              "bytes": 1038
+            },
+            "attempts": {
+              "sha256": "26c3673beecbf8611cc96de9eeefaf091d50db2d6cdf53ea91d912cfbb9868f0",
+              "bytes": 1038
+            },
+            "monthly": {
+              "sha256": "8e4334b8521cf5ce0ec6d3c6ecc68db40db2fde7245b2449a4465de0cda3f915",
+              "bytes": 4585
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4248955,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "705902eb5da921e2609a5f0f61f23530892fda7853f9a4ac0e00c7262dde9742"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-12": {
+          "pivots_sha256": "5b38df5ba5cb1407f3f0f46e1ba3ad59ac282dffed66bba5dfe25bd2b49213d9",
+          "policy_sha256": "6e536de27d1d674a8f26d4bfc63be1674d78608965b384a94e9337ab1bdbcde9",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "0eb08582e55d2565d03f47be906d5a9da69baca9d1987de641edeb39d1e5d73d",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "0eb08582e55d2565d03f47be906d5a9da69baca9d1987de641edeb39d1e5d73d",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "5707a6bcd6702775e5fbab3531854879a4e09581214890e59318f417cfda8532",
+              "bytes": 4587
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4248955,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "c49f6a0d58f435a678cbc9e8e1b38395f6a2ee38684a38f5646d4127f719f477"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-13": {
+          "pivots_sha256": "1fc6e2c6a1c037e0bcbc98e1929b6261de4a9b8b2255b33157208224da582feb",
+          "policy_sha256": "5a3ba9c22dfb0da25ba571b88e12fe40f6944934de204803959fbf502b9ceeac",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "6ea1159ec2b1581e148235c7e755aa1d7d536bc33f5cc4c886e5de520ebe38ff",
+              "bytes": 1040
+            },
+            "attempts": {
+              "sha256": "6ea1159ec2b1581e148235c7e755aa1d7d536bc33f5cc4c886e5de520ebe38ff",
+              "bytes": 1040
+            },
+            "monthly": {
+              "sha256": "1bd7b3239ceae3b8bedfa6d29995030b122b26498070ee493261e775afc85431",
+              "bytes": 4585
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4248955,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "180104392c36700bc130a0480fdb08a21439f36297ac5b53a14ccd5c45a676b3"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-14": {
+          "pivots_sha256": "f5fd2122cd68755e530885df0900f774313abedbafd0834e88dbedcd2c6deac8",
+          "policy_sha256": "8d768e179c28f18a50027a4eb615c8ca60d7dddac03cc2ceef3ab486fe1d468b",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "fd2db23d70ebff4a2bf20e7ee84fb883886b7554278e2402f1169b02433ba4b8",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "fd2db23d70ebff4a2bf20e7ee84fb883886b7554278e2402f1169b02433ba4b8",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "ce8935e77d4a3f54ba5d0dd24ce6c71e2c23d8599d489d1b052c2ea625799545",
+              "bytes": 4598
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 58,
+            "bytes": 7001467,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "c653fe8b0c904d57083f4ac43c9656044602018ead1bab1a8aae9cff6c7b44dd"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-15": {
+          "pivots_sha256": "146cd001c5656a820cbf68b28210bb0b230aebf9953d253e33667821a394b626",
+          "policy_sha256": "2709dcc6b15aac1b066722edf37bb359546db1e36ceeb7e55095edb247f1cbf6",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "63519f9fb68b39224ffbd25d2904a2109a980ce5e6276fe53555df82f60c597f",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "63519f9fb68b39224ffbd25d2904a2109a980ce5e6276fe53555df82f60c597f",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "385a686f702558cd8a5aa67e14b404981e9228d610f1b9a2563537868805600f",
+              "bytes": 4598
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4248955,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "177bf643da28999a6c0b3f9e3a052af758cb77c97b428eb09413e5043a9c3d8d"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-16": {
+          "pivots_sha256": "5bfff0daf50a7e8f31063ad52d20cec11222d6ef61649851b6aa338c19f5d312",
+          "policy_sha256": "f03cd776bdbbed06242e22af325e41029a4515baa41167dae18eeec3372c61d1",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "f292dcbeb474a7e388ed7ae2bc4924dd6002a6d87530e9a6e073a7a1ed403836",
+              "bytes": 1044
+            },
+            "attempts": {
+              "sha256": "f292dcbeb474a7e388ed7ae2bc4924dd6002a6d87530e9a6e073a7a1ed403836",
+              "bytes": 1044
+            },
+            "monthly": {
+              "sha256": "ab68ade3bdd26557151a53109ebb204af9c1ca21c8f3d5d0bfd44610dcec3aab",
+              "bytes": 4611
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 35,
+            "bytes": 3986811,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "09cf44358044189f2feab9c5719c0f768e5c5500a3cb97b5f8a9550bc73e79ff"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-17": {
+          "pivots_sha256": "5c15837cf24608e8f62ee3a671f8ed34eabff0e0dd9ef3a5f78a0950fc7d0208",
+          "policy_sha256": "12016d02c868c138249bb70b31d3df2616ec72948129b0ec02caa61e83c4aef7",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "c9074f7950dac2d5d424ccc571c3d937a15fc411e779c1572421f8f6a65c0b28",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "c9074f7950dac2d5d424ccc571c3d937a15fc411e779c1572421f8f6a65c0b28",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "72813c7f9b8c39b385858c828905b0318f90e566decb072dacddc93d27b0eb8a",
+              "bytes": 4608
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 38,
+            "bytes": 4380027,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "3ff8e50d4470e5ae3f08ccc77e3446b7ec0f669a9dca002821458364dfb8c4d9"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-18": {
+          "pivots_sha256": "9c540fe05d5f68c689df0ef90e9e13c937fa3334500a0a800b646b9ceca28bca",
+          "policy_sha256": "fd1a1f4e793c1b0cad77d96ab480d61782cbc72bc25ee998089018a433c4d51a",
+          "pivot_count": 1,
+          "accepted_observations": 0,
+          "attempts": 0,
+          "pivot_months": 12,
+          "observed_pivot_months": 0,
+          "files": {
+            "observations": {
+              "sha256": "00c14cc3df98a54ec0631f82c5bfafd7af106f3612cf8203d0abccf4aa3db465",
+              "bytes": 286
+            },
+            "attempts": {
+              "sha256": "00c14cc3df98a54ec0631f82c5bfafd7af106f3612cf8203d0abccf4aa3db465",
+              "bytes": 286
+            },
+            "monthly": {
+              "sha256": "9a8e660f6ac387a26ee1430f9d654dfaf810f1b24a2a86f188b8073cf7c7b8a9",
+              "bytes": 4465
+            }
+          },
+          "attempt_statuses": {},
+          "cache": {
+            "requests": 4,
+            "bytes": 316795,
+            "errors": 0,
+            "verified_files": 16
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 0,
+              "selected_scenes": [],
+              "batch_sha256": "362286fc2c97ae35e0b7541323b4c0e36a338df5110acc4839838e693d53e941"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-19": {
+          "pivots_sha256": "5cd5a4ae09f2ffdda2de105a9a313807250dffe279f60a9f4178ff227cc4bd3e",
+          "policy_sha256": "bb0efd6fed4f1a87dbe63207c80f64d18114fdf2a953f1ab7fc467b964d18ff8",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "4fc4dc10b82fb13ac5804951bb87c33e0c3a4925ba1f6057cf9e63253b714773",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "4fc4dc10b82fb13ac5804951bb87c33e0c3a4925ba1f6057cf9e63253b714773",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "dda94ee602dc3e3e3bb69cd19eb69b55c2cab71ca933149b5ce7852c66d3716b",
+              "bytes": 4575
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4117883,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "a021c34b0bc995cef345d28acd4f9fd65fa2ff945349417ea3e493a5d05817e1"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-20": {
+          "pivots_sha256": "5e51cd5d70f5fa303dc41a5c9815fa77b919f30a6ceb95362f76f69c588dd1b7",
+          "policy_sha256": "76dbe5167c178b61f8efe8a9830e5ed2b547c767462041d57faa85eb120566b4",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "ad7441bf547dcb84c1988d7a5fb419a48650e3059d543dd766fe478986f3e9e0",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "ad7441bf547dcb84c1988d7a5fb419a48650e3059d543dd766fe478986f3e9e0",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "e79c96c8eb86494f62e095729583685882d87009f883398d95875b6daafec51c",
+              "bytes": 4598
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 61,
+            "bytes": 7394683,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "edc8711c4cb0fc536e24f5b6f7a83ce01e0cb237d576d57fff630d4c576dcc1b"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-21": {
+          "pivots_sha256": "993715f9dc518fe7eb47c0fedb595b03f4706edc92fec67e4636adf0c094da29",
+          "policy_sha256": "1a2c3a4419a69ff086d68d7a31382d056983f73adf3e5eaf08482743cedbe915",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "bd46ebdbe4993d49a581a7573b1dff1d21f3cb01253049fc0871cb8edf925af1",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "bd46ebdbe4993d49a581a7573b1dff1d21f3cb01253049fc0871cb8edf925af1",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "3d978bb9ebb2a1fd6c6144fb9f53056f14755e4de40dc61daaa0ac00f2bc65a5",
+              "bytes": 4599
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 38,
+            "bytes": 4380027,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "c1d4ec27ebb8a2e6a3f49f5a98ca3886ef71d94fddabf9aa9a45c391b1376f44"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-22": {
+          "pivots_sha256": "a631d33753a672ffa649fe1abd5e349117a6e47d212fe75d5d5b9a321d27adab",
+          "policy_sha256": "47cdde0a84636a5d9cf6a2c464a1ea93bce27a04f76cc3132461b94ee0bf647e",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "a6d0489d9af3ce49025a6c9ff196dd4a6fc0b63b83403e848d244bd22c415401",
+              "bytes": 1042
+            },
+            "attempts": {
+              "sha256": "a6d0489d9af3ce49025a6c9ff196dd4a6fc0b63b83403e848d244bd22c415401",
+              "bytes": 1042
+            },
+            "monthly": {
+              "sha256": "f71fc8cdb36a25801fa440e2a12eb1145c2419832fa776a1b4d1c353da819d2a",
+              "bytes": 4598
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 38,
+            "bytes": 4380027,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "a909444ea20db5d10171e6f6a97222247a5c1d0e347a0a2c0414902c81d23efa"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-23": {
+          "pivots_sha256": "3e08339065f976572f1127191a01e8a1aa34aa1cb0ca2fd007900ba3b087053a",
+          "policy_sha256": "bf79d31815222d842ac6e89554fe08ce99a39714421c4e4ec8e96b0537e16715",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "85c3ab83edc1584e332ce58903dea1e5227b0491d48ca1763f266d78f1ed9bb2",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "85c3ab83edc1584e332ce58903dea1e5227b0491d48ca1763f266d78f1ed9bb2",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "9b9b369ad17cf0005f8212317e9a323fa58d9f05a4b2fbb50031b94dfb55d6e4",
+              "bytes": 4586
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 37,
+            "bytes": 4248955,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "2a0458a9509a51630d2abf48bb131db80edbc0503f30a91e004abee1b2efdbb5"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-24": {
+          "pivots_sha256": "7126877df2a3c4f2d6c849e0c76c7c701b4c4ae9089876b231abb2893d037429",
+          "policy_sha256": "ffffee3da28cbd2d3aa2f5cb40b50ece6a3d56d496e263f206b624ff6ad0bf80",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "f1502bf6b3e20c8343b6c126bc4f7780d025b103dbf768313dedb0aa562379ee",
+              "bytes": 1040
+            },
+            "attempts": {
+              "sha256": "f1502bf6b3e20c8343b6c126bc4f7780d025b103dbf768313dedb0aa562379ee",
+              "bytes": 1040
+            },
+            "monthly": {
+              "sha256": "0f2811ac435522ddfd6fc8be22a898543334d8c54949d89d052237c1981b8700",
+              "bytes": 4609
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4117883,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "41a73d41bc4327c67f02e431ef205107ef846b647dcf00cac500e0bfd2d01d16"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-25": {
+          "pivots_sha256": "5194f71a0b050d3ecb312792e11623b758d3e6abf50ca2fedaa0b06792a95fce",
+          "policy_sha256": "4b55cedff8f4986336e508d8e2ae7f8136f2688677f4b9ea2e4cf0a0f02d7156",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "a409824b535d8414a6067dcff15a6513cbcb77e41166839d899c3dcd542aa5d7",
+              "bytes": 1037
+            },
+            "attempts": {
+              "sha256": "a409824b535d8414a6067dcff15a6513cbcb77e41166839d899c3dcd542aa5d7",
+              "bytes": 1037
+            },
+            "monthly": {
+              "sha256": "89aa2c05a6a481e0fd1e34535b13ac3cddce7f0442e046dddc040d3444b7ff55",
+              "bytes": 4582
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 36,
+            "bytes": 4117883,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "67a8c7462df8fa53366ea1a009e50032aff13b9a082eae140196252863242591"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        },
+        "sao-marcos-grupo-26": {
+          "pivots_sha256": "63823635db5d153be00dfb8c42f5684b55efe0c985ce950b883724066cc39452",
+          "policy_sha256": "83331038e0a00d3097317da5cde690215690d0d4827d300caa822a47b9f79296",
+          "pivot_count": 1,
+          "accepted_observations": 1,
+          "attempts": 1,
+          "pivot_months": 12,
+          "observed_pivot_months": 1,
+          "files": {
+            "observations": {
+              "sha256": "031329dd4839531f39c0dc6d845b8af4be733c88144ad8c9b0ca65a912632026",
+              "bytes": 1041
+            },
+            "attempts": {
+              "sha256": "031329dd4839531f39c0dc6d845b8af4be733c88144ad8c9b0ca65a912632026",
+              "bytes": 1041
+            },
+            "monthly": {
+              "sha256": "fa1bd1fa894233908f2266e1358b89a79b32ada741b8124c49c9410cb88781ed",
+              "bytes": 4586
+            }
+          },
+          "attempt_statuses": {
+            "ok": 1
+          },
+          "cache": {
+            "requests": 34,
+            "bytes": 3855739,
+            "errors": 0,
+            "verified_files": 22
+          },
+          "offline_match": true,
+          "monthly": {
+            "2025-01": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-02": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-03": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-04": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-05": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-06": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-07": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-08": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-09": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-10": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            },
+            "2025-11": {
+              "state": "complete",
+              "observed_pivots": 1,
+              "selected_scenes": [
+                "S2B_T23KKA_20251114T132456_L2A"
+              ],
+              "batch_sha256": "88e46fe021ac3dbe68cad73160af6f0fac452553c4d675e72774a5831f8d4166"
+            },
+            "2025-12": {
+              "state": "not_queried",
+              "observed_pivots": 0
+            }
+          }
+        }
+      }
+    },
+    "guadalupe-10": {
+      "pivots_sha256": "51c9e8d52acf71318ad3aa4d53f7aac51ad629f84c5c83ae6f584bca83433ed1",
+      "policy_sha256": "a7c7ab20a375d3c6e575f6927c18a9eb1d62ad4fc660520e1431593fb33dee10",
+      "pivot_count": 10,
+      "accepted_observations": 10,
+      "attempts": 10,
+      "pivot_months": 120,
+      "observed_pivot_months": 10,
+      "files": {
+        "observations": {
+          "sha256": "c1c69bb151ffd6ed231ebab3e8ee79b9e2f7d5b5a29ce9fa2a1b5cca02907633",
+          "bytes": 6853
+        },
+        "attempts": {
+          "sha256": "c1c69bb151ffd6ed231ebab3e8ee79b9e2f7d5b5a29ce9fa2a1b5cca02907633",
+          "bytes": 6853
+        },
+        "monthly": {
+          "sha256": "a97818f54d9a132b9cae217508afd2b86cda670da859adc6f2c0f93cf29a4df5",
+          "bytes": 41681
+        }
+      },
+      "attempt_statuses": {
+        "ok": 10
+      },
+      "cache": {
+        "requests": 210,
+        "bytes": 27000832,
+        "errors": 0,
+        "verified_files": 22
+      },
+      "offline_match": true,
+      "monthly": {
+        "2024-01": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-02": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-03": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-04": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-05": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-06": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-07": {
+          "state": "complete",
+          "observed_pivots": 10,
+          "selected_scenes": [
+            "S2B_T23MPN_20240722T132235_L2A"
+          ],
+          "batch_sha256": "f03c5fa093461b5197cc5ef4b089345dfe7ce96660849ea48bdac01b3ed764a4"
+        },
+        "2024-08": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-09": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-10": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-11": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        },
+        "2024-12": {
+          "state": "not_queried",
+          "observed_pivots": 0
+        }
+      }
+    },
+    "experimental-2026": {
+      "pivots_sha256": "b7da39ab1b08f1ee7280b6fefe976685b699b9e09b43c0364852679f50991878",
+      "policy_sha256": "bf2f929f8ed9c0d34a79d0469b85aeb19bb8a083dc064ec87253eb8cb17a51fe",
+      "pivot_count": 5,
+      "accepted_observations": 97,
+      "attempts": 100,
+      "pivot_months": 55,
+      "observed_pivot_months": 49,
+      "files": {
+        "observations": {
+          "sha256": "9d9dcc6943b1c638d8751b86765a56089502729cbeb971c008ba7049bb415aa6",
+          "bytes": 66837
+        },
+        "attempts": {
+          "sha256": "08dddb91801f9a087d4402e109d9aa8ce088138495c7f57d3540c1044d155216",
+          "bytes": 68901
+        },
+        "monthly": {
+          "sha256": "512a60f1abce41b433a2181991e250f9263e931403c43d4ec773e8584ea0fc22",
+          "bytes": 40184
+        }
+      },
+      "attempt_statuses": {
+        "ok": 97,
+        "insufficient_valid_pixels": 3
+      },
+      "cache": {
+        "requests": 830,
+        "bytes": 91032672,
+        "errors": 0,
+        "verified_files": 401
+      },
+      "offline_match": true,
+      "monthly": {
+        "2026-01": {
+          "state": "complete",
+          "observed_pivots": 0,
+          "selected_scenes": [],
+          "batch_sha256": "230a5a4998196dd560dc13f9b27d3e3843830ad2c5ed32a5aa4583b52f0ea444"
+        },
+        "2026-02": {
+          "state": "complete",
+          "observed_pivots": 5,
+          "selected_scenes": [
+            "S2B_T23KKA_20260212T132226_L2A",
+            "S2C_T23KKA_20260217T132621_L2A"
+          ],
+          "batch_sha256": "6a4d57043d41b9cca050bac0bc96606619529b4c4ef70b7d9a0cae8cb30e604c"
+        },
+        "2026-03": {
+          "state": "complete",
+          "observed_pivots": 5,
+          "selected_scenes": [
+            "S2B_T23KKA_20260324T132348_L2A",
+            "S2A_T23KKA_20260331T132252_L2A"
+          ],
+          "batch_sha256": "bafe71927676284e2db5afb0abeaa9a5cbd3b7b473a2359907ff3f3ae2248bb3"
+        },
+        "2026-04": {
+          "state": "complete",
+          "observed_pivots": 5,
+          "selected_scenes": [
+            "S2A_T23KKA_20260420T132250_L2A",
+            "S2C_T23KKA_20260428T132316_L2A"
+          ],
+          "batch_sha256": "9c3142ebbc5cb58e2c7d115888baf475cc531c7ee71b24e6540b8b3801c23e32"
+        },
+        "2026-05": {
+          "state": "complete",
+          "observed_pivots": 5,
+          "selected_scenes": [
+            "S2C_T23KKA_20260508T132233_L2A",
+            "S2B_T23KKA_20260513T132652_L2A"
+          ],
+          "batch_sha256": "d7495bc1c9d1aa767666f3143980b35c6bc7a54d1a3d33ce9b3947555f9abe22"
+        },
+        "2026-06": {
+          "state": "complete",
+          "observed_pivots": 5,
+          "selected_scenes": [
+            "S2C_T23KKA_20260607T132340_L2A",
+            "S2A_T23KKA_20260619T132248_L2A"
+          ],
+          "batch_sha256": "d113c05ed0775fae700868fb7272dca54b01a351f4fa9fe002bc7b15a56467a8"
+        },
+        "2026-07": {
+          "state": "complete",
+          "observed_pivots": 5,
+          "selected_scenes": [
+            "S2C_T23KKA_20260707T132435_L2A",
+            "S2C_T23KKA_20260727T132534_L2A"
+          ],
+          "batch_sha256": "d91a103f7078a452d8907a9ce8b8150e14c83a821a8d35112a3e6fd38d0553cc"
+        },
+        "2026-08": {
+          "state": "complete",
+          "observed_pivots": 5,
+          "selected_scenes": [
+            "S2A_T23KKA_20260808T132249_L2A",
+            "S2C_T23KKA_20260816T132259_L2A"
+          ],
+          "batch_sha256": "58b95af90ebec0f571f0e39fe240de9d51e270359ee438d96b758e5eda8b51c4"
+        },
+        "2026-09": {
+          "state": "complete",
+          "observed_pivots": 5,
+          "selected_scenes": [
+            "S2B_T23KKA_20260920T132231_L2A",
+            "S2C_T23KKA_20260925T132233_L2A"
+          ],
+          "batch_sha256": "869a85e98d3d95ccb4c83b310f805cbcb0c4ced73793e383c84454899150193d"
+        },
+        "2026-10": {
+          "state": "complete",
+          "observed_pivots": 5,
+          "selected_scenes": [
+            "S2B_T23KKA_20261010T132231_L2A",
+            "S2B_T23KKA_20261020T132612_L2A"
+          ],
+          "batch_sha256": "f90eaecd1dc6e2401a50e7934a47a0c8593f0481b12400dda0d881cf18556b2e"
+        },
+        "2026-11": {
+          "state": "complete",
+          "observed_pivots": 4,
+          "selected_scenes": [
+            "S2B_T23KKA_20261109T132406_L2A",
+            "S2C_T23KKA_20261114T132230_L2A"
+          ],
+          "batch_sha256": "3f0a57c083d56174ffeefde53aecc2d2f68b16e9e50b0e82fcc8ccd72bce6ccb"
+        }
+      }
+    }
+  },
+  "climate": {
+    "CHIRPS-2025-complement": {
+      "requests": 18,
+      "bytes": 37783104,
+      "errors": 0,
+      "verified_files": 9
+    },
+    "CHIRPS-2026-final": {
+      "requests": 20,
+      "bytes": 42134964,
+      "errors": 0,
+      "verified_files": 10
+    },
+    "POWER-T2M": {
+      "requests": 5,
+      "bytes": 6288,
+      "errors": 0,
+      "verified_files": 5
+    }
+  }
+}

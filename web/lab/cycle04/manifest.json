@@ -1,0 +1,114 @@
+{
+  "contract": "aqua4-lab-v1",
+  "history_sha256": "b9366ac7496115467ffd59d798dfd886b12f33d4edd0520a817a01547badbb1b",
+  "files": {
+    "anomalies.csv": {
+      "bytes": 387657,
+      "sha256": "502cdc95ca9bbddf5a99a8130f4e8610338d8afc8d8d331220f9d723dbafaa1d"
+    },
+    "anomalies.json": {
+      "bytes": 687107,
+      "sha256": "cec678b88380a2971b6942354eef9a4b3ff39147291d9dc9ab40fdbd4919dc96"
+    },
+    "cycle03-support-audit.csv": {
+      "bytes": 303140,
+      "sha256": "89b6d4c944b4088ae98350bb2d07bda23663958966a81acd4e0c57c16c685608"
+    },
+    "history.csv": {
+      "bytes": 720772,
+      "sha256": "b9366ac7496115467ffd59d798dfd886b12f33d4edd0520a817a01547badbb1b"
+    },
+    "history.json": {
+      "bytes": 532863,
+      "sha256": "01a6b253b51c604aa40a3e65af1e23d1cd4e91026f26c66ecd355906853f3349"
+    },
+    "models-development-B_unseen_pivot.json": {
+      "bytes": 1156537,
+      "sha256": "c2fc5b53c3a70b90270a684aa4fe4ea02d15516c9364df3265736017bbe6a275"
+    },
+    "models-development-C_unseen_cell.json": {
+      "bytes": 1122360,
+      "sha256": "4119ca79c1ec9d59d95953007e1be4e5a0e6826e3043fbf7525ca47de8d3bcf6"
+    },
+    "models-development-D_unseen_cell_and_year.json": {
+      "bytes": 1209756,
+      "sha256": "5215f21b7c6a13fb623fab859eef7f3786b6aace1da9ee0a080b5bee6369873c"
+    },
+    "models-development.json": {
+      "bytes": 1394728,
+      "sha256": "75f98e044b80c32c030b8b04e77cd54169bbbdc0d7a3dfae26d11c449e7426e0"
+    },
+    "models-replay.json": {
+      "bytes": 1535301,
+      "sha256": "bbbaeb73717333c5c5b3a68ec59b29b4a57c2bfc3f918ef6635c56dabcfd2715"
+    },
+    "observatory-inventory.json": {
+      "bytes": 411029,
+      "sha256": "f94271d0527b4fe5acc0c00cfba8184cb0c4b9a08595a54523ebbcbbc86053f8"
+    },
+    "observatory.csv": {
+      "bytes": 228766,
+      "sha256": "f75fa6d6c8da607d532f639277659079005ee919905e8a8d1a265580a114c739"
+    },
+    "observatory.json": {
+      "bytes": 465110,
+      "sha256": "d30b28fd25aa5ec068ddc25d7a19e8d9df75085083713c5075b6c275a7f1395e"
+    },
+    "orbital/8087-2026-07-07-false_colour.png": {
+      "bytes": 2574,
+      "sha256": "cc27d35c282d0f4a77f64d613344c7b01e1e0eb18a15a79e0a892a451ffe58e3"
+    },
+    "orbital/8087-2026-07-07-ndmi.png": {
+      "bytes": 2272,
+      "sha256": "68840742522ec27b7acf10d9216c0662bd64a205c1e35914cb45f3e85b96572c"
+    },
+    "orbital/8087-2026-07-07-ndvi.png": {
+      "bytes": 2598,
+      "sha256": "3875a8c6441db157ad21ca79d2107a31f16e1c7aabb8da3e9a35dedc55d1f627"
+    },
+    "orbital/8087-2026-07-07-rgb.png": {
+      "bytes": 2497,
+      "sha256": "4e5faebc4ba7b90be1865c756f4ffd232571c962e2a59433c5dec856fa4a389c"
+    },
+    "orbital/8087-2026-10-10-false_colour.png": {
+      "bytes": 2231,
+      "sha256": "eb661e13a40892a0c19d3ecb9d0d816100dea7e86e4a85ba1bff9ba813a85f6e"
+    },
+    "orbital/8087-2026-10-10-ndmi.png": {
+      "bytes": 1332,
+      "sha256": "967758b57f65b9e61f39cdf14c0e49907f7d4624e8a343d9ab1e2796642f9890"
+    },
+    "orbital/8087-2026-10-10-ndvi.png": {
+      "bytes": 1097,
+      "sha256": "6483499bd0822e10c1308a83dad26146dadb9c479d1fa867193b38392c1f45ae"
+    },
+    "orbital/8087-2026-10-10-rgb.png": {
+      "bytes": 2163,
+      "sha256": "854f1d5d7e90f2c18932747219b458c2bef843c0e505757eb7c759bbb0551a34"
+    },
+    "orbital/8087-delta-ndmi.png": {
+      "bytes": 3073,
+      "sha256": "b818de650b4c2aac839cc0b550948f3909ad2ef037d835388137d26e3ed82548"
+    },
+    "orbital/8087-delta-ndvi.png": {
+      "bytes": 610,
+      "sha256": "a8244a210c73f9245815716a7f437e9663c5f05dd27109993d5739712eb9e7f7"
+    },
+    "radar.csv": {
+      "bytes": 7479,
+      "sha256": "245712429276cb400f8a90d92f5fa8d38054408ed2b1bc6e1dc56368d8d6735b"
+    },
+    "radar.json": {
+      "bytes": 14576,
+      "sha256": "50385e7e68ca0174c8c88177fde68683443a9cf73bfbf86e85e58f81d3894e4e"
+    },
+    "regional.csv": {
+      "bytes": 28511,
+      "sha256": "af92bb7d45d8663b82d8c1e55c792b8c2cc92fb2b37c10662ee6d7eff6064d42"
+    },
+    "summary.json": {
+      "bytes": 49340,
+      "sha256": "dbba5abc04c76365f9665acfebc96c8ac21df6ea0352dd3b060726cb1adc373e"
+    }
+  }
+}

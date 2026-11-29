@@ -87,7 +87,12 @@ export function mountInvestigation(container, { studies, search = location.searc
   $('investigation-current-package').addEventListener('click', () => setSelection({ package: studies.find(study => study.id === selection.region).packageHash }));
   for (const key of ['a', 'b', 'index']) $(`investigation-${key}`).addEventListener('change', event => setSelection({ [key]: event.target.value }));
   $('generate-evidence').addEventListener('click', async () => {
-    try { await openEvidenceReport(snapshot); }
+    try {
+      const url = new URL(location.href);
+      url.search = serializeInvestigationURL(snapshot.selection, url.search);
+      url.hash = 'investigacao';
+      await openEvidenceReport({...snapshot, reopenHref:url.href});
+    }
     catch (error) { $('investigation-warning').hidden = false; $('investigation-warning').textContent = `Ficha indisponível: ${error.message}`; }
   });
   $('share-investigation').addEventListener('click', async () => {

@@ -1,0 +1,14 @@
+{
+  "version": "sao-marcos-antecedent-temperature-v1",
+  "reference_protocol": "sao-marcos-monthly-v1",
+  "source_protocol": "power-merra2-t2m-native-cells-v1",
+  "lag_months": 6,
+  "feature": "temperature_lag6_c",
+  "decision_date": "first day of the target calendar month",
+  "training": "same complete spectral, rain and temperature rows for all three Ridge variants; train-only standardization; no imputation",
+  "comparison": "harmonics only, harmonics plus CHIRPS, and harmonics plus CHIRPS and T2M on the same training and evaluation rows",
+  "comparison_reference": "harmonics plus CHIRPS",
+  "scope": "retrospective sensitivity in 2024 and already examined 2025; parameters and eligibility inherited from the chronological reference",
+  "source_availability": "nominal archive lag without original vintages",
+  "reference_url": "https://power.larc.nasa.gov/resources/power-one-pager.pdf"
+}
