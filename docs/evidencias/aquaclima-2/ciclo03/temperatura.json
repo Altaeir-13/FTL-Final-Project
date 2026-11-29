@@ -1,0 +1,120 @@
+{
+  "protocol": "power-merra2-monthly-extremes-v1",
+  "parameter": [
+    "T2M",
+    "T2M_MAX",
+    "T2M_MIN"
+  ],
+  "units": "degree Celsius",
+  "native_grid": {
+    "lat_deg": 0.5,
+    "lon_deg": 0.625
+  },
+  "first_month": "2022-01",
+  "last_month": "2025-12",
+  "pivots_sha256": "8b570e6b46cbc46dbbdc2532ae7804c8d6e0c3c459d9dec70b240510e36582de",
+  "cell_count": 5,
+  "cell_month_count": 240,
+  "valid_cell_months": 240,
+  "cells": {
+    "-48.125,-17.500": {
+      "sha256": "a44e7f1425273b3d0abbc76cb8461928a90ca13af34560fddfbe0b026292ead1",
+      "bytes": 2967,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MIN%2CT2M_MAX&community=AG&longitude=-48.125&latitude=-17.5&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "12910"
+      ]
+    },
+    "-47.500,-18.000": {
+      "sha256": "41c078cb776ca8b3d015e3c01a1a70905cd23e6faa717dfb9412d7b94701a111",
+      "bytes": 2957,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MIN%2CT2M_MAX&community=AG&longitude=-47.5&latitude=-18.0&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "7036",
+        "8167"
+      ]
+    },
+    "-47.500,-17.500": {
+      "sha256": "6ae4af67714be4bb43707e7f2ae7acf744650374aab3e39620fffcfd2d6d155f",
+      "bytes": 2965,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MIN%2CT2M_MAX&community=AG&longitude=-47.5&latitude=-17.5&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "7199",
+        "12950",
+        "8255",
+        "19913",
+        "12913",
+        "19822",
+        "8192",
+        "8257",
+        "12957",
+        "10507",
+        "13562",
+        "7033",
+        "8174",
+        "12969",
+        "19836",
+        "9955",
+        "8138"
+      ]
+    },
+    "-47.500,-17.000": {
+      "sha256": "cef4be8b99cae7223deedacabd0d5cd79a761235704be90003c62a505b7af0ce",
+      "bytes": 2973,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MIN%2CT2M_MAX&community=AG&longitude=-47.5&latitude=-17.0&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "8031",
+        "19842",
+        "19861",
+        "7972"
+      ]
+    },
+    "-46.875,-17.500": {
+      "sha256": "e9fc8deb03512195172d3debe4ebd3593068f1a538c5fb3814180c76cc9081dc",
+      "bytes": 2974,
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point?parameters=T2M%2CT2M_MIN%2CT2M_MAX&community=AG&longitude=-46.875&latitude=-17.5&format=JSON&start=2022&end=2025",
+      "source_version": "v2.10.1",
+      "pivots": [
+        "8087",
+        "16708",
+        "17373",
+        "17382",
+        "19997",
+        "17377"
+      ]
+    }
+  },
+  "outputs": {
+    "temperature.csv": {
+      "sha256": "be207147d6ae0e650dcfdbd1ebb41a9cd74e431e0d9014e8c476962347a4ea62",
+      "bytes": 17188
+    },
+    "pivot_cells.csv": {
+      "sha256": "ce0f9ea89293bec485c497d282d506f74773dd6bec957107fa20f24b35a5b204",
+      "bytes": 730
+    }
+  },
+  "parameter_descriptions": {
+    "T2M": {
+      "units": "C",
+      "longname": "Temperature at 2 Meters"
+    },
+    "T2M_MAX": {
+      "units": "C",
+      "longname": "Temperature at 2 Meters Maximum"
+    },
+    "T2M_MIN": {
+      "units": "C",
+      "longname": "Temperature at 2 Meters Minimum"
+    }
+  },
+  "sources": [
+    "MERRA2",
+    "POWER"
+  ],
+  "time_standard": "LST"
+}

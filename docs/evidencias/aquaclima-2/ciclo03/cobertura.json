@@ -1,0 +1,3401 @@
+{
+  "10": {
+    "plan_sha256": "19943be35db34280900d0c50e62a774d9ccc2e8b8ad0f83583b43564df094612",
+    "rainfall_sha256": "456015075bd30eb1c758ddb6b0f7d0f45fba27d6fe8b7e334ff09b6f27130f61",
+    "baseline_monthly_sha256": "ddffa80c402fc089f20d7c3cab52f678b3239335487ee9cdaea0c2c061832fb4",
+    "totals": {
+      "potential": 480,
+      "processed": 480,
+      "gaps": 97,
+      "observed": 383,
+      "eligible": 383,
+      "accepted_pivot_scene_pairs": 705,
+      "accepted_scene_ids": 178,
+      "states": {
+        "complete": 300,
+        "frozen": 180
+      }
+    },
+    "coverage": {
+      "year": {
+        "2022": {
+          "potential": 120,
+          "processed": 120,
+          "gaps": 77,
+          "observed": 43,
+          "eligible": 43,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 16,
+          "states": {
+            "complete": 60,
+            "frozen": 60
+          }
+        },
+        "2023": {
+          "potential": 120,
+          "processed": 120,
+          "gaps": 4,
+          "observed": 116,
+          "eligible": 116,
+          "accepted_pivot_scene_pairs": 222,
+          "accepted_scene_ids": 50,
+          "states": {
+            "complete": 60,
+            "frozen": 60
+          }
+        },
+        "2024": {
+          "potential": 120,
+          "processed": 120,
+          "gaps": 15,
+          "observed": 105,
+          "eligible": 105,
+          "accepted_pivot_scene_pairs": 188,
+          "accepted_scene_ids": 51,
+          "states": {
+            "complete": 60,
+            "frozen": 60
+          }
+        },
+        "2025": {
+          "potential": 120,
+          "processed": 120,
+          "gaps": 1,
+          "observed": 119,
+          "eligible": 119,
+          "accepted_pivot_scene_pairs": 228,
+          "accepted_scene_ids": 61,
+          "states": {
+            "complete": 120
+          }
+        }
+      },
+      "month": {
+        "2022-01": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 10,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-02": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 10,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-03": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 1,
+          "observed": 9,
+          "eligible": 9,
+          "accepted_pivot_scene_pairs": 9,
+          "accepted_scene_ids": 1,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-04": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 5,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 6,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-05": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 5,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-06": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 10,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-07": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 5,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-08": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 5,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-09": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 5,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-10": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 5,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 7,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-11": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 10,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2022-12": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 6,
+          "observed": 4,
+          "eligible": 4,
+          "accepted_pivot_scene_pairs": 5,
+          "accepted_scene_ids": 3,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-01": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 4,
+          "observed": 6,
+          "eligible": 6,
+          "accepted_pivot_scene_pairs": 7,
+          "accepted_scene_ids": 3,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-02": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-03": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-04": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 16,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-05": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 3,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-06": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-07": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-08": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-09": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-10": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-11": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 19,
+          "accepted_scene_ids": 3,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2023-12": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-01": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 6,
+          "observed": 4,
+          "eligible": 4,
+          "accepted_pivot_scene_pairs": 6,
+          "accepted_scene_ids": 3,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-02": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 15,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-03": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 1,
+          "observed": 9,
+          "eligible": 9,
+          "accepted_pivot_scene_pairs": 16,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-04": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-05": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-06": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-07": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-08": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-09": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-10": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 12,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-11": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 6,
+          "observed": 4,
+          "eligible": 4,
+          "accepted_pivot_scene_pairs": 5,
+          "accepted_scene_ids": 3,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2024-12": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 2,
+          "observed": 8,
+          "eligible": 8,
+          "accepted_pivot_scene_pairs": 14,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 5,
+            "frozen": 5
+          }
+        },
+        "2025-01": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 1,
+          "observed": 9,
+          "eligible": 9,
+          "accepted_pivot_scene_pairs": 12,
+          "accepted_scene_ids": 3,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-02": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 18,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-03": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 18,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-04": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-05": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-06": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-07": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-08": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-09": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-10": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-11": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 10
+          }
+        },
+        "2025-12": {
+          "potential": 10,
+          "processed": 10,
+          "gaps": 0,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 20,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 10
+          }
+        }
+      },
+      "pivot_id": {
+        "12910": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12950": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "16708": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 7,
+          "observed": 41,
+          "eligible": 41,
+          "accepted_pivot_scene_pairs": 76,
+          "accepted_scene_ids": 76,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "17373": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 8,
+          "observed": 40,
+          "eligible": 40,
+          "accepted_pivot_scene_pairs": 75,
+          "accepted_scene_ids": 75,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "17382": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 9,
+          "observed": 39,
+          "eligible": 39,
+          "accepted_pivot_scene_pairs": 71,
+          "accepted_scene_ids": 71,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "19997": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 8,
+          "observed": 40,
+          "eligible": 40,
+          "accepted_pivot_scene_pairs": 76,
+          "accepted_scene_ids": 76,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "7036": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "7199": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8031": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8087": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 7,
+          "observed": 41,
+          "eligible": 41,
+          "accepted_pivot_scene_pairs": 75,
+          "accepted_scene_ids": 75,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        }
+      },
+      "chirps_cell_id": {
+        "-47.1250,-17.5250": {
+          "potential": 240,
+          "processed": 240,
+          "gaps": 39,
+          "observed": 201,
+          "eligible": 201,
+          "accepted_pivot_scene_pairs": 373,
+          "accepted_scene_ids": 81,
+          "states": {
+            "frozen": 180,
+            "complete": 60
+          }
+        },
+        "-47.3750,-17.1750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3750,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.4750,-17.9750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.5750,-17.5750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.8250,-17.2750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        }
+      }
+    },
+    "monthly": {
+      "sha256": "1517bdf864927911a8f9e76395cbc1bfa4715028d5f79c8939ce738c5bb4851a",
+      "bytes": 239124
+    }
+  },
+  "20": {
+    "plan_sha256": "412f6de711151bd3d28245e69d5df2a9a1209a0d26d2b3889a1555f52da54138",
+    "rainfall_sha256": "f6ec5bb0235fbf176a53ecb865b2d3fce82db139263876806207c53c7e3e4d2d",
+    "baseline_monthly_sha256": "ddffa80c402fc089f20d7c3cab52f678b3239335487ee9cdaea0c2c061832fb4",
+    "totals": {
+      "potential": 960,
+      "processed": 960,
+      "gaps": 223,
+      "observed": 737,
+      "eligible": 737,
+      "accepted_pivot_scene_pairs": 1359,
+      "accepted_scene_ids": 206,
+      "states": {
+        "complete": 780,
+        "frozen": 180
+      }
+    },
+    "coverage": {
+      "year": {
+        "2022": {
+          "potential": 240,
+          "processed": 240,
+          "gaps": 183,
+          "observed": 57,
+          "eligible": 57,
+          "accepted_pivot_scene_pairs": 83,
+          "accepted_scene_ids": 17,
+          "states": {
+            "complete": 180,
+            "frozen": 60
+          }
+        },
+        "2023": {
+          "potential": 240,
+          "processed": 240,
+          "gaps": 9,
+          "observed": 231,
+          "eligible": 231,
+          "accepted_pivot_scene_pairs": 444,
+          "accepted_scene_ids": 57,
+          "states": {
+            "complete": 180,
+            "frozen": 60
+          }
+        },
+        "2024": {
+          "potential": 240,
+          "processed": 240,
+          "gaps": 28,
+          "observed": 212,
+          "eligible": 212,
+          "accepted_pivot_scene_pairs": 381,
+          "accepted_scene_ids": 60,
+          "states": {
+            "complete": 180,
+            "frozen": 60
+          }
+        },
+        "2025": {
+          "potential": 240,
+          "processed": 240,
+          "gaps": 3,
+          "observed": 237,
+          "eligible": 237,
+          "accepted_pivot_scene_pairs": 451,
+          "accepted_scene_ids": 72,
+          "states": {
+            "complete": 240
+          }
+        }
+      },
+      "month": {
+        "2022-01": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 20,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-02": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 20,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-03": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 3,
+          "observed": 17,
+          "eligible": 17,
+          "accepted_pivot_scene_pairs": 17,
+          "accepted_scene_ids": 1,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-04": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 15,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 6,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-05": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 15,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-06": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 20,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-07": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 15,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-08": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 15,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-09": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 15,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-10": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 15,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 7,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-11": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 20,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2022-12": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 10,
+          "observed": 10,
+          "eligible": 10,
+          "accepted_pivot_scene_pairs": 13,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-01": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 9,
+          "observed": 11,
+          "eligible": 11,
+          "accepted_pivot_scene_pairs": 13,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-02": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 39,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-03": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-04": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 34,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-05": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 3,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-06": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-07": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-08": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-09": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-10": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 39,
+          "accepted_scene_ids": 9,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-11": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 39,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2023-12": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-01": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 12,
+          "observed": 8,
+          "eligible": 8,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-02": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 1,
+          "observed": 19,
+          "eligible": 19,
+          "accepted_pivot_scene_pairs": 30,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-03": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 1,
+          "observed": 19,
+          "eligible": 19,
+          "accepted_pivot_scene_pairs": 34,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-04": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-05": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-06": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-07": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-08": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-09": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-10": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 23,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-11": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 11,
+          "observed": 9,
+          "eligible": 9,
+          "accepted_pivot_scene_pairs": 13,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2024-12": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 3,
+          "observed": 17,
+          "eligible": 17,
+          "accepted_pivot_scene_pairs": 31,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 15,
+            "frozen": 5
+          }
+        },
+        "2025-01": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 3,
+          "observed": 17,
+          "eligible": 17,
+          "accepted_pivot_scene_pairs": 21,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-02": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 34,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-03": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 38,
+          "accepted_scene_ids": 8,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-04": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-05": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-06": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-07": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-08": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-09": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-10": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 8,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-11": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 40,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 20
+          }
+        },
+        "2025-12": {
+          "potential": 20,
+          "processed": 20,
+          "gaps": 0,
+          "observed": 20,
+          "eligible": 20,
+          "accepted_pivot_scene_pairs": 38,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 20
+          }
+        }
+      },
+      "pivot_id": {
+        "10507": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12910": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12913": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12950": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12957": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "13562": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "16708": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 7,
+          "observed": 41,
+          "eligible": 41,
+          "accepted_pivot_scene_pairs": 76,
+          "accepted_scene_ids": 76,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "17373": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 8,
+          "observed": 40,
+          "eligible": 40,
+          "accepted_pivot_scene_pairs": 75,
+          "accepted_scene_ids": 75,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "17382": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 9,
+          "observed": 39,
+          "eligible": 39,
+          "accepted_pivot_scene_pairs": 71,
+          "accepted_scene_ids": 71,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "19822": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "19842": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "19913": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 10,
+          "observed": 38,
+          "eligible": 38,
+          "accepted_pivot_scene_pairs": 70,
+          "accepted_scene_ids": 70,
+          "states": {
+            "complete": 48
+          }
+        },
+        "19997": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 8,
+          "observed": 40,
+          "eligible": 40,
+          "accepted_pivot_scene_pairs": 76,
+          "accepted_scene_ids": 76,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "7036": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "7199": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8031": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8087": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 7,
+          "observed": 41,
+          "eligible": 41,
+          "accepted_pivot_scene_pairs": 75,
+          "accepted_scene_ids": 75,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "8192": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 64,
+          "accepted_scene_ids": 64,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8255": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 65,
+          "accepted_scene_ids": 65,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8257": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 15,
+          "observed": 33,
+          "eligible": 33,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        }
+      },
+      "chirps_cell_id": {
+        "-47.1250,-17.5250": {
+          "potential": 240,
+          "processed": 240,
+          "gaps": 39,
+          "observed": 201,
+          "eligible": 201,
+          "accepted_pivot_scene_pairs": 373,
+          "accepted_scene_ids": 81,
+          "states": {
+            "frozen": 180,
+            "complete": 60
+          }
+        },
+        "-47.2250,-17.2750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.2250,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3250,-17.5250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3750,-17.1750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3750,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3750,-17.6750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 65,
+          "accepted_scene_ids": 65,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.4750,-17.9750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.5250,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.5250,-17.7250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 15,
+          "observed": 33,
+          "eligible": 33,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.5750,-17.5750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.6250,-17.1750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.6250,-17.3250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 64,
+          "accepted_scene_ids": 64,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.7250,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.8250,-17.2750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.8250,-17.5750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 10,
+          "observed": 38,
+          "eligible": 38,
+          "accepted_pivot_scene_pairs": 70,
+          "accepted_scene_ids": 70,
+          "states": {
+            "complete": 48
+          }
+        }
+      }
+    },
+    "monthly": {
+      "sha256": "06dda92bac11ae331e3eda1dd825e18c300bc00b1577506d5760df4822a22c0d",
+      "bytes": 468194
+    }
+  },
+  "30": {
+    "plan_sha256": "bfd095054f81e1452f14dad03acf9a744da1e9e7a2b6513bfb164c47f398f1bc",
+    "rainfall_sha256": "c01e1b19d931c752567c7edf001a1579177f40e30f82c892322f229c634f4865",
+    "baseline_monthly_sha256": "ddffa80c402fc089f20d7c3cab52f678b3239335487ee9cdaea0c2c061832fb4",
+    "totals": {
+      "potential": 1440,
+      "processed": 1440,
+      "gaps": 350,
+      "observed": 1090,
+      "eligible": 1090,
+      "accepted_pivot_scene_pairs": 2011,
+      "accepted_scene_ids": 218,
+      "states": {
+        "complete": 1260,
+        "frozen": 180
+      }
+    },
+    "coverage": {
+      "year": {
+        "2022": {
+          "potential": 360,
+          "processed": 360,
+          "gaps": 289,
+          "observed": 71,
+          "eligible": 71,
+          "accepted_pivot_scene_pairs": 99,
+          "accepted_scene_ids": 18,
+          "states": {
+            "complete": 300,
+            "frozen": 60
+          }
+        },
+        "2023": {
+          "potential": 360,
+          "processed": 360,
+          "gaps": 14,
+          "observed": 346,
+          "eligible": 346,
+          "accepted_pivot_scene_pairs": 665,
+          "accepted_scene_ids": 60,
+          "states": {
+            "complete": 300,
+            "frozen": 60
+          }
+        },
+        "2024": {
+          "potential": 360,
+          "processed": 360,
+          "gaps": 39,
+          "observed": 321,
+          "eligible": 321,
+          "accepted_pivot_scene_pairs": 574,
+          "accepted_scene_ids": 64,
+          "states": {
+            "complete": 300,
+            "frozen": 60
+          }
+        },
+        "2025": {
+          "potential": 360,
+          "processed": 360,
+          "gaps": 8,
+          "observed": 352,
+          "eligible": 352,
+          "accepted_pivot_scene_pairs": 673,
+          "accepted_scene_ids": 76,
+          "states": {
+            "complete": 360
+          }
+        }
+      },
+      "month": {
+        "2022-01": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 30,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-02": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 30,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-03": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 5,
+          "observed": 25,
+          "eligible": 25,
+          "accepted_pivot_scene_pairs": 25,
+          "accepted_scene_ids": 1,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-04": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 25,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 6,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-05": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 25,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-06": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 30,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-07": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 25,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-08": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 25,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-09": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 25,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 10,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-10": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 25,
+          "observed": 5,
+          "eligible": 5,
+          "accepted_pivot_scene_pairs": 7,
+          "accepted_scene_ids": 2,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-11": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 30,
+          "observed": 0,
+          "eligible": 0,
+          "accepted_pivot_scene_pairs": 0,
+          "accepted_scene_ids": 0,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2022-12": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 14,
+          "observed": 16,
+          "eligible": 16,
+          "accepted_pivot_scene_pairs": 21,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-01": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 12,
+          "observed": 18,
+          "eligible": 18,
+          "accepted_pivot_scene_pairs": 22,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-02": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 59,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-03": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-04": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 2,
+          "observed": 28,
+          "eligible": 28,
+          "accepted_pivot_scene_pairs": 48,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-05": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 3,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-06": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-07": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-08": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-09": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-10": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 57,
+          "accepted_scene_ids": 9,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-11": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 59,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2023-12": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-01": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 19,
+          "observed": 11,
+          "eligible": 11,
+          "accepted_pivot_scene_pairs": 13,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-02": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 1,
+          "observed": 29,
+          "eligible": 29,
+          "accepted_pivot_scene_pairs": 47,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-03": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 1,
+          "observed": 29,
+          "eligible": 29,
+          "accepted_pivot_scene_pairs": 52,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-04": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 8,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-05": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-06": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-07": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-08": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-09": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-10": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 2,
+          "observed": 28,
+          "eligible": 28,
+          "accepted_pivot_scene_pairs": 32,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-11": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 13,
+          "observed": 17,
+          "eligible": 17,
+          "accepted_pivot_scene_pairs": 23,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2024-12": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 3,
+          "observed": 27,
+          "eligible": 27,
+          "accepted_pivot_scene_pairs": 47,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 25,
+            "frozen": 5
+          }
+        },
+        "2025-01": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 7,
+          "observed": 23,
+          "eligible": 23,
+          "accepted_pivot_scene_pairs": 29,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-02": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 1,
+          "observed": 29,
+          "eligible": 29,
+          "accepted_pivot_scene_pairs": 50,
+          "accepted_scene_ids": 8,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-03": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 58,
+          "accepted_scene_ids": 10,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-04": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 59,
+          "accepted_scene_ids": 8,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-05": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 4,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-06": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-07": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-08": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-09": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 5,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-10": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 8,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-11": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 60,
+          "accepted_scene_ids": 6,
+          "states": {
+            "complete": 30
+          }
+        },
+        "2025-12": {
+          "potential": 30,
+          "processed": 30,
+          "gaps": 0,
+          "observed": 30,
+          "eligible": 30,
+          "accepted_pivot_scene_pairs": 57,
+          "accepted_scene_ids": 7,
+          "states": {
+            "complete": 30
+          }
+        }
+      },
+      "pivot_id": {
+        "10507": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12910": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12913": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12950": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12957": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "12969": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 65,
+          "accepted_scene_ids": 65,
+          "states": {
+            "complete": 48
+          }
+        },
+        "13562": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "16708": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 7,
+          "observed": 41,
+          "eligible": 41,
+          "accepted_pivot_scene_pairs": 76,
+          "accepted_scene_ids": 76,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "17373": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 8,
+          "observed": 40,
+          "eligible": 40,
+          "accepted_pivot_scene_pairs": 75,
+          "accepted_scene_ids": 75,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "17377": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "17382": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 9,
+          "observed": 39,
+          "eligible": 39,
+          "accepted_pivot_scene_pairs": 71,
+          "accepted_scene_ids": 71,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "19822": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "19836": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 70,
+          "accepted_scene_ids": 70,
+          "states": {
+            "complete": 48
+          }
+        },
+        "19842": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "19861": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 69,
+          "accepted_scene_ids": 69,
+          "states": {
+            "complete": 48
+          }
+        },
+        "19913": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 10,
+          "observed": 38,
+          "eligible": 38,
+          "accepted_pivot_scene_pairs": 70,
+          "accepted_scene_ids": 70,
+          "states": {
+            "complete": 48
+          }
+        },
+        "19997": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 8,
+          "observed": 40,
+          "eligible": 40,
+          "accepted_pivot_scene_pairs": 76,
+          "accepted_scene_ids": 76,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "7033": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 16,
+          "observed": 32,
+          "eligible": 32,
+          "accepted_pivot_scene_pairs": 61,
+          "accepted_scene_ids": 61,
+          "states": {
+            "complete": 48
+          }
+        },
+        "7036": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "7199": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "7972": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8031": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8087": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 7,
+          "observed": 41,
+          "eligible": 41,
+          "accepted_pivot_scene_pairs": 75,
+          "accepted_scene_ids": 75,
+          "states": {
+            "frozen": 36,
+            "complete": 12
+          }
+        },
+        "8138": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8167": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 62,
+          "accepted_scene_ids": 62,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8174": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 65,
+          "accepted_scene_ids": 65,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8192": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 64,
+          "accepted_scene_ids": 64,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8255": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 65,
+          "accepted_scene_ids": 65,
+          "states": {
+            "complete": 48
+          }
+        },
+        "8257": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 15,
+          "observed": 33,
+          "eligible": 33,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "9955": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        }
+      },
+      "chirps_cell_id": {
+        "-47.1250,-17.5250": {
+          "potential": 240,
+          "processed": 240,
+          "gaps": 39,
+          "observed": 201,
+          "eligible": 201,
+          "accepted_pivot_scene_pairs": 373,
+          "accepted_scene_ids": 81,
+          "states": {
+            "frozen": 180,
+            "complete": 60
+          }
+        },
+        "-47.1750,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.2250,-17.2750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.2250,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.2250,-17.5250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 65,
+          "accepted_scene_ids": 65,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3250,-17.5250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3750,-17.1750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3750,-17.3250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3750,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.3750,-17.6750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 65,
+          "accepted_scene_ids": 65,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.4250,-17.5750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.4750,-17.6250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 65,
+          "accepted_scene_ids": 65,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.4750,-17.8750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 14,
+          "observed": 34,
+          "eligible": 34,
+          "accepted_pivot_scene_pairs": 62,
+          "accepted_scene_ids": 62,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.4750,-17.9750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.5250,-17.2250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 69,
+          "accepted_scene_ids": 69,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.5250,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.5250,-17.7250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 15,
+          "observed": 33,
+          "eligible": 33,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.5750,-17.5750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 63,
+          "accepted_scene_ids": 63,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.6250,-17.1750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.6250,-17.3250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 13,
+          "observed": 35,
+          "eligible": 35,
+          "accepted_pivot_scene_pairs": 64,
+          "accepted_scene_ids": 64,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.6250,-17.4750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 16,
+          "observed": 32,
+          "eligible": 32,
+          "accepted_pivot_scene_pairs": 61,
+          "accepted_scene_ids": 61,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.7250,-17.1750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 68,
+          "accepted_scene_ids": 68,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.7250,-17.3250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 11,
+          "observed": 37,
+          "eligible": 37,
+          "accepted_pivot_scene_pairs": 70,
+          "accepted_scene_ids": 70,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.7250,-17.4250": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 66,
+          "accepted_scene_ids": 66,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.8250,-17.2750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 12,
+          "observed": 36,
+          "eligible": 36,
+          "accepted_pivot_scene_pairs": 67,
+          "accepted_scene_ids": 67,
+          "states": {
+            "complete": 48
+          }
+        },
+        "-47.8250,-17.5750": {
+          "potential": 48,
+          "processed": 48,
+          "gaps": 10,
+          "observed": 38,
+          "eligible": 38,
+          "accepted_pivot_scene_pairs": 70,
+          "accepted_scene_ids": 70,
+          "states": {
+            "complete": 48
+          }
+        }
+      }
+    },
+    "monthly": {
+      "sha256": "207c073b20c55e3243be947f5965e2b2ca155534ad6b5f549471165ac1040773",
+      "bytes": 696930
+    }
+  }
+}

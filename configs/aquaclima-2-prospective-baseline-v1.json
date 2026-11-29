@@ -1,0 +1,10 @@
+{
+  "version": "sao-marcos-prospective-december-2026-v1",
+  "development_protocol_sha256": "402c20b1fe66b7f6bd648b9dbd13e718c1e2bd8982965deed2e41523a7636b0a",
+  "target_month": "2026-12",
+  "issue_before": "2026-12-01T00:00:00-03:00",
+  "training_years": [2022, 2023, 2024],
+  "cohort_size": 30,
+  "method": "shared harmonic Ridge with cell-month weights and no environmental inputs at issuance",
+  "evaluation": "compare against only verified eligible aggregates for December 2026 after the month closes using the fixed C1 policy including declared PB 05.13 saturation where applicable; report comparable pivot-months, MAE, RMSE and signed bias"
+}

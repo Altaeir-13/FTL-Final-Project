@@ -1,0 +1,138 @@
+{
+  "contract_version": "1.0.0",
+  "study_id": "paracatu_pilot_2025",
+  "scope": "Identidades examinadas no piloto original. Valores de NDVI, NDMI e precipitação foram omitidos.",
+  "source_csv": {
+    "path": "data/curated/observacoes.csv",
+    "sha256": "663e37b8e5eda40922d199bb478ff153516779bba92bb20b57f0fd994de963c5",
+    "bytes": 8298
+  },
+  "source_documentation": "docs/resultado-piloto.md",
+  "requested_months": [
+    "2025-06",
+    "2025-07",
+    "2025-08"
+  ],
+  "observations": [
+    {
+      "pivot_id": "16708",
+      "date": "2025-06-27",
+      "scene_id": "S2B_T23KKA_20250627T132241_L2A",
+      "month": "2025-06",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "16708",
+      "date": "2025-07-02",
+      "scene_id": "S2C_T23KKA_20250702T132518_L2A",
+      "month": "2025-07",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "16708",
+      "date": "2025-08-26",
+      "scene_id": "S2B_T23KKA_20250826T132234_L2A",
+      "month": "2025-08",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "17373",
+      "date": "2025-06-27",
+      "scene_id": "S2B_T23KKA_20250627T132241_L2A",
+      "month": "2025-06",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "17373",
+      "date": "2025-07-02",
+      "scene_id": "S2C_T23KKA_20250702T132518_L2A",
+      "month": "2025-07",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "17373",
+      "date": "2025-08-26",
+      "scene_id": "S2B_T23KKA_20250826T132234_L2A",
+      "month": "2025-08",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "17382",
+      "date": "2025-06-27",
+      "scene_id": "S2B_T23KKA_20250627T132241_L2A",
+      "month": "2025-06",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "17382",
+      "date": "2025-07-02",
+      "scene_id": "S2C_T23KKA_20250702T132518_L2A",
+      "month": "2025-07",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "17382",
+      "date": "2025-08-26",
+      "scene_id": "S2B_T23KKA_20250826T132234_L2A",
+      "month": "2025-08",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "19997",
+      "date": "2025-06-27",
+      "scene_id": "S2B_T23KKA_20250627T132241_L2A",
+      "month": "2025-06",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "19997",
+      "date": "2025-07-02",
+      "scene_id": "S2C_T23KKA_20250702T132518_L2A",
+      "month": "2025-07",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "19997",
+      "date": "2025-08-26",
+      "scene_id": "S2B_T23KKA_20250826T132234_L2A",
+      "month": "2025-08",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "8087",
+      "date": "2025-06-27",
+      "scene_id": "S2B_T23KKA_20250627T132241_L2A",
+      "month": "2025-06",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "8087",
+      "date": "2025-07-02",
+      "scene_id": "S2C_T23KKA_20250702T132518_L2A",
+      "month": "2025-07",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    },
+    {
+      "pivot_id": "8087",
+      "date": "2025-08-26",
+      "scene_id": "S2B_T23KKA_20250826T132234_L2A",
+      "month": "2025-08",
+      "status": "ok",
+      "processing_baseline": "5.11"
+    }
+  ]
+}

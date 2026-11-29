@@ -1,0 +1,41 @@
+{
+  "acquisition": {
+    "recuperacao": {
+      "requests": 7878,
+      "bytes": 850937283,
+      "ledger_count": 10,
+      "first_utc": "2026-11-28T03:03:44.924527+00:00",
+      "last_utc": "2026-11-28T03:47:05.516817+00:00"
+    },
+    "guadalupe": {
+      "requests": 5449,
+      "bytes": 688838571,
+      "ledger_count": 1,
+      "first_utc": "2026-11-28T03:00:18.542406+00:00",
+      "last_utc": "2026-11-28T03:25:56.476887+00:00"
+    },
+    "observatorio": {
+      "requests": 20206,
+      "bytes": 2221108454,
+      "ledger_count": 25,
+      "first_utc": "2026-11-28T03:04:47.938806+00:00",
+      "last_utc": "2026-11-28T03:52:31.148394+00:00"
+    },
+    "radar": {
+      "requests": 172,
+      "bytes": 21002990,
+      "ledger_count": 1,
+      "first_utc": "2026-11-28T03:08:23.589787+00:00",
+      "last_utc": "2026-11-28T03:11:20.325664+00:00"
+    },
+    "orbital": {
+      "requests": 52,
+      "bytes": 6291456,
+      "ledger_count": 1,
+      "first_utc": "2026-11-28T03:19:23.564031+00:00",
+      "last_utc": "2026-11-28T03:19:40.537168+00:00"
+    }
+  },
+  "cycle04_working_cache_bytes": 621740012,
+  "free_bytes_at_report": 19705675776
+}

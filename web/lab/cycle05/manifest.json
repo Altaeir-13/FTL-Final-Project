@@ -1,0 +1,34 @@
+{
+  "contract": "aqua5-product-v1",
+  "science_inventory_sha256": "487517f974e5131760b698007e04c5b3469b7f5b2186c9a8718321f2fee4910e",
+  "files": {
+    "8087-delta-ndmi-extended.png": {
+      "sha256": "6f694aa6da721f305c5c66efcbdc3c260826bbea6f03ade00d72286babe9088d",
+      "bytes": 3066
+    },
+    "8087-delta-ndvi-extended.png": {
+      "sha256": "9d58fb793f0376a2af317654e822516b4f933e41928c75ef13dee0fee4de02a0",
+      "bytes": 2835
+    },
+    "climate.json": {
+      "sha256": "5b9c85c2b0b380d3d199ace8bb30f9819882b6eddbc9c0319b5d1cef7227832b",
+      "bytes": 139655
+    },
+    "guadalupe-2025.json": {
+      "sha256": "dcf159b8fa37f061573b41ec9c093e90455814e50c7315ba005207bddf376ae7",
+      "bytes": 98644
+    },
+    "guadalupe.geojson": {
+      "sha256": "19c1fcaf3973a15ec498c4dccfb8687171ec62cbd7f9d4d3847551a5f82dd86f",
+      "bytes": 32519
+    },
+    "orbital-display.json": {
+      "sha256": "cc508a9fc76f4f4495e0f46e745e98dbc9fc8f2c567470ba74a5087bbce8bcd0",
+      "bytes": 413
+    },
+    "sao-marcos.geojson": {
+      "sha256": "c19ccd04ce07d521674b28349849352c3e8f0d5d0f7ccdfea6a05466f5212726",
+      "bytes": 179927
+    }
+  }
+}

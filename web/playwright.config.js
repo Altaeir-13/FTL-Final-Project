@@ -2,6 +2,8 @@ import { defineConfig, devices } from '@playwright/test';
 import { fileURLToPath } from 'node:url';
 
 const port = Number(process.env.PORT || 4173);
+const blockExternalNetwork = process.env.PLAYWRIGHT_OFFLINE_NETWORK === '1';
+if (blockExternalNetwork) process.env.PLAYWRIGHT_DISABLE_FORCED_CHROMIUM_PROXIED_LOOPBACK = '1';
 const publicBaseURL = process.env.PLAYWRIGHT_BASE_URL?.trim();
 let baseURL = `http://127.0.0.1:${port}/FTL-Final-Project/`;
 if (publicBaseURL) {
@@ -27,6 +29,10 @@ export default defineConfig({
     ...devices['Desktop Chrome'],
     viewport: { width: 1440, height: 1000 },
     ...(process.env.PLAYWRIGHT_CHANNEL ? { channel: process.env.PLAYWRIGHT_CHANNEL } : {}),
+    ...(blockExternalNetwork ? {
+      proxy: {server:'http://127.0.0.1:9', bypass:'127.0.0.1,localhost'},
+      launchOptions: {args:['--disable-background-networking']},
+    } : {}),
     screenshot: 'only-on-failure',
     trace: 'retain-on-failure',
   },

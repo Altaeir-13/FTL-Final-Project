@@ -1,0 +1,103 @@
+{
+  "version": "cycle03-development-residual-sensitivity-v1",
+  "calibration": "2024_out_of_sample",
+  "assessment": "2025_retrospective",
+  "preserved_flags": 15,
+  "frozen_flags_sha256": "0b8cc6ba1aac1d65b13752517f6aefb87b8417132e8d288246ef24ac49dd3761",
+  "policy_sha256": "cad0ee1bb8d4608af3971ed835f47358beae75096c962edd9ef9a54c65f3faaf",
+  "priority_components": [
+    "same-direction previous month",
+    "same-direction other index",
+    "robust z beyond multiplier + 1"
+  ],
+  "scenarios": [
+    {
+      "model": "harmonic_ridge",
+      "mad_multiplier": 2.5,
+      "absolute_floor": 0.1,
+      "frozen_flags_overlap": 0,
+      "counts": {
+        "model_unavailable": 72,
+        "within_limits": 44,
+        "quality_review": 4
+      },
+      "directions": {}
+    },
+    {
+      "model": "harmonic_ridge",
+      "mad_multiplier": 3.0,
+      "absolute_floor": 0.15,
+      "frozen_flags_overlap": 0,
+      "counts": {
+        "model_unavailable": 72,
+        "within_limits": 44,
+        "quality_review": 4
+      },
+      "directions": {}
+    },
+    {
+      "model": "harmonic_ridge",
+      "mad_multiplier": 3.5,
+      "absolute_floor": 0.2,
+      "frozen_flags_overlap": 0,
+      "counts": {
+        "model_unavailable": 72,
+        "within_limits": 44,
+        "quality_review": 4
+      },
+      "directions": {}
+    },
+    {
+      "model": "harmonic_ridge_with_antecedent_precipitation",
+      "mad_multiplier": 2.5,
+      "absolute_floor": 0.1,
+      "frozen_flags_overlap": 15,
+      "counts": {
+        "within_limits": 73,
+        "abstain_calibration": 24,
+        "experimental_outlier": 19,
+        "quality_review": 4
+      },
+      "directions": {
+        "below": 13,
+        "above": 6
+      }
+    },
+    {
+      "model": "harmonic_ridge_with_antecedent_precipitation",
+      "mad_multiplier": 3.0,
+      "absolute_floor": 0.15,
+      "frozen_flags_overlap": 15,
+      "counts": {
+        "within_limits": 75,
+        "abstain_calibration": 24,
+        "experimental_outlier": 17,
+        "quality_review": 4
+      },
+      "directions": {
+        "below": 11,
+        "above": 6
+      }
+    },
+    {
+      "model": "harmonic_ridge_with_antecedent_precipitation",
+      "mad_multiplier": 3.5,
+      "absolute_floor": 0.2,
+      "frozen_flags_overlap": 15,
+      "counts": {
+        "within_limits": 77,
+        "abstain_calibration": 24,
+        "experimental_outlier": 15,
+        "quality_review": 4
+      },
+      "directions": {
+        "below": 10,
+        "above": 5
+      }
+    }
+  ],
+  "file": {
+    "sha256": "44e484644033cd8ce7f91d61f7f6ca265c2d45322577da90895a34bffc773256",
+    "bytes": 232265
+  }
+}

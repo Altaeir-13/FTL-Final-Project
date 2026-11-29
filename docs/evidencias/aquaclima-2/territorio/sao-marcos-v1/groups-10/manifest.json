@@ -1,0 +1,141 @@
+{
+  "version": "sao-marcos-raster-groups-v1",
+  "size": 10,
+  "source_sha256": "2f98f0dba6ed61e25a72f24f64c3c3c117a3bcb7b0b7f46c4b9149e72b5347fd",
+  "baseline_geojson_sha256": "b7da39ab1b08f1ee7280b6fefe976685b699b9e09b43c0364852679f50991878",
+  "bounds_crs": "EPSG:32723",
+  "max_side_m": 10000,
+  "budget_scope": "decoded band payload estimate; the acquisition client applies separate HTTP limits",
+  "groups": [
+    {
+      "id": "sao-marcos-grupo-01",
+      "path": "pivots-01.geojson",
+      "historic_cache_identity_retained": true,
+      "added_at_size": 5,
+      "pivot_ids": [
+        "8087",
+        "16708",
+        "17373",
+        "17382",
+        "19997"
+      ],
+      "bounds": [
+        272651.177,
+        8060955.278,
+        274568.61,
+        8062654.771
+      ],
+      "sha256": "b7da39ab1b08f1ee7280b6fefe976685b699b9e09b43c0364852679f50991878",
+      "width_m": 1917.433,
+      "height_m": 1699.494,
+      "max_pixels_per_10m_band": 34848,
+      "max_pixels_per_20m_band": 9282,
+      "uncompressed_band_bytes_per_scene_upper_bound": 167238
+    },
+    {
+      "id": "sao-marcos-grupo-02",
+      "path": "pivots-02.geojson",
+      "historic_cache_identity_retained": false,
+      "added_at_size": 10,
+      "pivot_ids": [
+        "12910"
+      ],
+      "bounds": [
+        200421.871,
+        8087051.435,
+        201386.935,
+        8088055.91
+      ],
+      "sha256": "2d58b9127d7100f1a45df235794446db5fb65931856121c4c0937d846c5a41fa",
+      "width_m": 965.063,
+      "height_m": 1004.475,
+      "max_pixels_per_10m_band": 11021,
+      "max_pixels_per_20m_band": 3135,
+      "uncompressed_band_bytes_per_scene_upper_bound": 53489
+    },
+    {
+      "id": "sao-marcos-grupo-03",
+      "path": "pivots-03.geojson",
+      "historic_cache_identity_retained": false,
+      "added_at_size": 10,
+      "pivot_ids": [
+        "7036"
+      ],
+      "bounds": [
+        236848.862,
+        8012246.085,
+        237664.259,
+        8013058.811
+      ],
+      "sha256": "63f05d0d89d5f4667a26a79880df90bc09656ed7c47b3444ea92aa61aa165d8a",
+      "width_m": 815.397,
+      "height_m": 812.727,
+      "max_pixels_per_10m_band": 7744,
+      "max_pixels_per_20m_band": 2209,
+      "uncompressed_band_bytes_per_scene_upper_bound": 37603
+    },
+    {
+      "id": "sao-marcos-grupo-04",
+      "path": "pivots-04.geojson",
+      "historic_cache_identity_retained": false,
+      "added_at_size": 10,
+      "pivot_ids": [
+        "8031"
+      ],
+      "bounds": [
+        244949.103,
+        8097351.981,
+        245974.813,
+        8098371.377
+      ],
+      "sha256": "e050c2179d0300ba0dece1e8d69798d56bb6c02f13376a1f3fae333598cf42b6",
+      "width_m": 1025.71,
+      "height_m": 1019.396,
+      "max_pixels_per_10m_band": 11772,
+      "max_pixels_per_20m_band": 3306,
+      "uncompressed_band_bytes_per_scene_upper_bound": 57006
+    },
+    {
+      "id": "sao-marcos-grupo-05",
+      "path": "pivots-05.geojson",
+      "historic_cache_identity_retained": false,
+      "added_at_size": 10,
+      "pivot_ids": [
+        "7199"
+      ],
+      "bounds": [
+        223824.585,
+        8053203.312,
+        224700.798,
+        8054057.122
+      ],
+      "sha256": "3003c07f5881e9499ba921d624f086c8bc084cc2d0cabdaa9fb203ab1fc80202",
+      "width_m": 876.213,
+      "height_m": 853.81,
+      "max_pixels_per_10m_band": 8648,
+      "max_pixels_per_20m_band": 2450,
+      "uncompressed_band_bytes_per_scene_upper_bound": 41942
+    },
+    {
+      "id": "sao-marcos-grupo-06",
+      "path": "pivots-06.geojson",
+      "historic_cache_identity_retained": false,
+      "added_at_size": 10,
+      "pivot_ids": [
+        "12950"
+      ],
+      "bounds": [
+        244971.402,
+        8070830.734,
+        245789.938,
+        8071644.282
+      ],
+      "sha256": "b39b33247c78a29cde07f22aed6270a651fde4d7df17aa4d045bcf4361660732",
+      "width_m": 818.535,
+      "height_m": 813.547,
+      "max_pixels_per_10m_band": 7744,
+      "max_pixels_per_20m_band": 2209,
+      "uncompressed_band_bytes_per_scene_upper_bound": 37603
+    }
+  ]
+}

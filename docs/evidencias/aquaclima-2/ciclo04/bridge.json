@@ -1,0 +1,110 @@
+{
+  "safe": "S2A_MSIL2A_20220320T132241_N0510_R038_T23KKA_20240601T152534.SAFE",
+  "baseline": "05.10",
+  "tile": "23KKA",
+  "matches": true,
+  "product_calibration": {
+    "contract": "pc-safe-boa-v1",
+    "product_uri": "S2A_MSIL2A_20220320T132241_N0510_R038_T23KKA_20240601T152534.SAFE",
+    "processing_baseline": "05.10",
+    "formula": "reflectance=(DN+BOA_ADD_OFFSET)/BOA_QUANTIFICATION_VALUE",
+    "quantification_value": 10000.0,
+    "special_values": {
+      "NODATA": 0,
+      "SATURATED": 65535
+    },
+    "offset_policy": "explicit_safe_band_offsets",
+    "bands": {
+      "red": {
+        "band_id": "3",
+        "scale": 0.0001,
+        "offset_dn": -1000.0,
+        "offset": -0.1
+      },
+      "nir": {
+        "band_id": "7",
+        "scale": 0.0001,
+        "offset_dn": -1000.0,
+        "offset": -0.1
+      },
+      "swir16": {
+        "band_id": "11",
+        "scale": 0.0001,
+        "offset_dn": -1000.0,
+        "offset": -0.1
+      }
+    },
+    "xml_source": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/23/K/KA/2022/03/20/S2A_MSIL2A_20220320T132241_N0510_R038_T23KKA_20240601T152534.SAFE/MTD_MSIL2A.xml",
+    "xml_path": "recovery/metadata/planetary/S2A_MSIL2A_20220320T132241_N0510_R038_T23KKA_20240601T152534.xml",
+    "xml_sha256": "4cc8ba950a968bfe892812dc5426454ead6c39b3e6822bdfe2432e0fd7325565",
+    "native_stac_item_id": "S2A_MSIL2A_20220320T132241_R038_T23KKA_20240601T152534",
+    "provider": "Microsoft Planetary Computer",
+    "dn_semantics": "native_SAFE_DN_preserved_in_PC_COG"
+  },
+  "comparisons": [
+    {
+      "pivot_id": "7036",
+      "group": "sao-marcos-grupo-03",
+      "pivots_sha256": "63f05d0d89d5f4667a26a79880df90bc09656ed7c47b3444ea92aa61aa165d8a",
+      "c1_batch_sha256": "238f0d50671e2d22d71c8599417124f6ae7fce89a72b916602c125ac8a19a435",
+      "bands": {
+        "red": {
+          "pixels": 7482,
+          "different_dn": 0,
+          "c1_sha256": "d2aa3c6c4727477f6ae82fd0eee4e41e8b099009d4f4a7d6b0a865aa6f9adebe",
+          "pc_sha256": "702a2a84a38583f5333a23b287a750dcd39818967fe6dcff335c93ac84d77fcf"
+        },
+        "nir": {
+          "pixels": 7482,
+          "different_dn": 0,
+          "c1_sha256": "b39d29c761ce567ba6373ffd355f4710fef0e85b50edfc4647ab85d52112b58e",
+          "pc_sha256": "74e184703d87d4e6c6259dc74e6883a9a2e3068d9f07b80f53e312891346dc12"
+        },
+        "swir16": {
+          "pixels": 2070,
+          "different_dn": 0,
+          "c1_sha256": "442c69cd32b1824bf4fa7c3dc6fd112fe8cbd702620a7fa2288ef0a9d38fe6c3",
+          "pc_sha256": "59b0fb1c0f23e80f9ce989b667a7373d01385cb0994f192eed8beea4745a3505"
+        },
+        "scl": {
+          "pixels": 2070,
+          "different_dn": 0,
+          "c1_sha256": "724153b50b42c48a5c543c74a15f9b1ecc615453fe007dfc6200ff200842df09",
+          "pc_sha256": "2749d9e40d920233c6f9c827a5eb93d0b10d4f765d5c89e96e69df55264cd877"
+        }
+      }
+    },
+    {
+      "pivot_id": "9955",
+      "group": "sao-marcos-grupo-22",
+      "pivots_sha256": "a631d33753a672ffa649fe1abd5e349117a6e47d212fe75d5d5b9a321d27adab",
+      "c1_batch_sha256": "dae7166a9321ab0823a253b500331ef4777fe703dee4bc9ef0bd682155459725",
+      "bands": {
+        "red": {
+          "pixels": 14520,
+          "different_dn": 0,
+          "c1_sha256": "f4528f917fc85183f7b0278e63c63b68d11fc915de59431aeef7bbdd95f92828",
+          "pc_sha256": "4f52eda19c03cb764ce48b6efeaa2d8eee67ea3b7bf5c008339f8ffe6e7f1368"
+        },
+        "nir": {
+          "pixels": 14520,
+          "different_dn": 0,
+          "c1_sha256": "73ddab737c006349535c8021c2494bad8b919e9cc1362d8da4b06a0a35de8219",
+          "pc_sha256": "e9c71d0f2eef5fd85ed05f043ac763f1f306aefede0a08dc51a3b144def550f1"
+        },
+        "swir16": {
+          "pixels": 3969,
+          "different_dn": 0,
+          "c1_sha256": "3a3e6a08087547eb39eca2f545a93f2ebd78758720a2be35afaf1103388a7fd6",
+          "pc_sha256": "e02372c70210abae6e500b8cc74c1cc0999c56fbb54ef90956e4fe113ae2a032"
+        },
+        "scl": {
+          "pixels": 3969,
+          "different_dn": 0,
+          "c1_sha256": "5b85854546d93c9967ec338d4b064ecccf4804774f68cff2cd477e6f2432dc4d",
+          "pc_sha256": "bac3d0c9797d991feb909e042ab3541fefa99dcabf88e1e675f6e509f1779fcb"
+        }
+      }
+    }
+  ]
+}

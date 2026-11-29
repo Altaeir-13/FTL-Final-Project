@@ -1,0 +1,169 @@
+{
+  "through": "2026-11-26",
+  "scope": "footprint overlap only",
+  "new_observations": 0,
+  "months": {
+    "2026-01": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 28,
+      "catalog_sha256": "af2754348bd4fa9d4edf9f3bead0bdb8708fc8d3920f291d8e0fe6cb23658a47",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.11": 28
+      }
+    },
+    "2026-02": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 24,
+      "catalog_sha256": "86910cd9ed7f9fea0a91dbf9da84c94ae1c674bb49429281b1f41a65d9386ba2",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.12": 20,
+        "05.11": 4
+      }
+    },
+    "2026-03": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 37,
+      "catalog_sha256": "625d8275b592a02fa05f89ac06d9173bc8357a06d4b556369c8ff99b39a6247f",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.12": 37
+      }
+    },
+    "2026-04": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 36,
+      "catalog_sha256": "9f0d9cd9140bd8876c9a11bd4a57e2429acab28148db92d8938cd0334f75ec94",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.12": 36
+      }
+    },
+    "2026-05": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 38,
+      "catalog_sha256": "15608f027e41e44ff676459b6cc2f895e1c0d3d96c46ee540d7b0062be52306c",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.12": 38
+      }
+    },
+    "2026-06": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 36,
+      "catalog_sha256": "6c553ad7ffe837c873328e8ea2e6466c1d3e77c0105582c72dbaac773d23a77f",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.12": 36
+      }
+    },
+    "2026-07": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 36,
+      "catalog_sha256": "22c516444dfd5795eefd8704248df037e66e34ac9d92da3504440b35e7028757",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.12": 36
+      }
+    },
+    "2026-08": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 42,
+      "catalog_sha256": "945e5972204bda007cb9561a1ae9e71da2b8f8b80b7a6519ca5a4af0030292db",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.12": 42
+      }
+    },
+    "2026-09": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 36,
+      "catalog_sha256": "37c780555a7407c37f843f9a30cf12b98baaade5908d89e98f19fa8690907713",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.13": 12,
+        "05.12": 24
+      }
+    },
+    "2026-10": {
+      "state": "catalogued",
+      "month_complete": true,
+      "candidates": 36,
+      "catalog_sha256": "2046d6885ca655b73bf26544fcfd9baae1777786dde7860e338a7b697f1f0159",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.13": 36
+      }
+    },
+    "2026-11": {
+      "state": "catalogued",
+      "month_complete": false,
+      "candidates": 32,
+      "catalog_sha256": "dd44c17f53db2fca780aa880d07ba766d7008040af0f25412a03c44353be436c",
+      "potential_overlap_by_cohort": {
+        "10": 10,
+        "20": 20,
+        "30": 30
+      },
+      "processing_baselines": {
+        "05.13": 32
+      }
+    }
+  },
+  "resources": {
+    "http_requests": 22,
+    "http_payload_bytes": 8642978,
+    "http_errors": 0,
+    "reused_window_count": 0
+  }
+}

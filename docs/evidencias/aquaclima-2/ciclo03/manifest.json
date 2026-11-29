@@ -1,0 +1,134 @@
+{
+  "aquisicao.json": {
+    "sha256": "3bea170c3914a858917c9e6511f34a3347c1e630f8d787c76d81ca6cd37bf7c4",
+    "bytes": 818219
+  },
+  "catalogo-pc-2022.json": {
+    "sha256": "1a845402b646fc6fd60ec482817c9b6a743df0c0f7c25771bb35ba3506c5a026",
+    "bytes": 347
+  },
+  "cobertura-por-ano.png": {
+    "sha256": "27aa20dbb602b9f86e960b7d8e04cdcc6aae1d0ac173af2eff3bc01a1c380059",
+    "bytes": 52591
+  },
+  "cobertura-territorial.png": {
+    "sha256": "ff81abf5098401b1d311fa3eb6306fa100301b67c453da4c41ea4a9b0b42ed50",
+    "bytes": 108598
+  },
+  "cobertura.json": {
+    "sha256": "749d86eb4bd3587749fccdb05fab326153060870bbb1711a331704421c9f06b6",
+    "bytes": 85357
+  },
+  "diagnostico-climatico.json": {
+    "sha256": "6d3942f5a1ea1424e58bc47b9b4bd03bb1568f33d7a9cc5b97f15ec971948017",
+    "bytes": 8866
+  },
+  "disponibilidade-2026.json": {
+    "sha256": "8ce57689b1c38062a7f1ac474da3cd5dce053faecbf48d38cf496344c8a743e5",
+    "bytes": 4245
+  },
+  "elastic-net-20.json": {
+    "sha256": "2d2ff3da8d6cfe8f9cbfcf52eedb9b42ed5d813576bd28d6af552b84ae098305",
+    "bytes": 21406
+  },
+  "elastic-net-30.json": {
+    "sha256": "6e11067bcc2e804823ba715de5ad61c45c09de1c4794357c9d2252cdea2738e7",
+    "bytes": 21424
+  },
+  "estimativas-prospectivas-2026-12.csv": {
+    "sha256": "3a9832c4c6016b14563f8292383b6e05d8620aed6e66e291ce335da67b08854f",
+    "bytes": 2736
+  },
+  "lacunas-2022.json": {
+    "sha256": "ad213ca92c53e3e6b15db804cf7d34eede9edde90f2c9a533411b5c35f0fa4bf",
+    "bytes": 112198
+  },
+  "modelos-30.json": {
+    "sha256": "4b604c919ab7de25302a35d164c8c1c538cb7196d7baee9ca9172a5a60f31c02",
+    "bytes": 45971
+  },
+  "modelos.json": {
+    "sha256": "b669e055cfb15165c40bc6634c5953ade70047a5d72acda6ab9c4114d45f66a8",
+    "bytes": 45971
+  },
+  "orbital.json": {
+    "sha256": "071cb99258a8e1df87d16bad8bfdbd6dc812073fcaff8564407139de45462298",
+    "bytes": 77124
+  },
+  "posicoes-experimentais-2026.csv": {
+    "sha256": "95c844d97df37eca8aa70b8ed72c7c2a0ebf9fbc38f4b770898216893191ddc2",
+    "bytes": 8978
+  },
+  "radiometria-pc-12910.json": {
+    "sha256": "961fda65b5e84d550e816b5b578d4abfaab91aeafb006603f49984ee2a08f9eb",
+    "bytes": 6304
+  },
+  "reavaliacao-2025-30.json": {
+    "sha256": "6ec2f50769b7cd85ab20ba851936ca45b39b9a7cf257ed8883ea6376a6163925",
+    "bytes": 15864
+  },
+  "reavaliacao-2025.json": {
+    "sha256": "3e9daf5e8691ee603c8b001cf68b95b3dfb362d3365bd51ff21a02fce12c6034",
+    "bytes": 15845
+  },
+  "recortes-processados-2026.json": {
+    "sha256": "b1c2e1126274503a09efea80310f8c955a8d8ae5fd85d9a95cc623516312a1ab",
+    "bytes": 25251
+  },
+  "referencia-prospectiva-2026-12.json": {
+    "sha256": "55e1622c67efdbc3ad0e383a175055e8eef87b67b8128c13bef60d27f1c99b6d",
+    "bytes": 1481
+  },
+  "residuals-20.csv": {
+    "sha256": "bb205c3b2f895050828911a798393bb5de9d0a3353a1f5f2e8b1f770c7dd2c63",
+    "bytes": 331499
+  },
+  "residuals-30.csv": {
+    "sha256": "46048d573c8428ee07031df36e795d5acc9a22181ead4e5065d9c94d767c8eb3",
+    "bytes": 494961
+  },
+  "residuos-20.json": {
+    "sha256": "9076be3b2be1b100aa01be92379abfb3f4d870c0ac473b42907dcdd9da325bfc",
+    "bytes": 1976
+  },
+  "residuos-30.json": {
+    "sha256": "a1168b0c3c53260f9e462e13415e9aef5fb9715a06806557ce653357d54c2111",
+    "bytes": 2013
+  },
+  "sen2-rgb-ana-12910.png": {
+    "sha256": "817e576bdb90cf0aaa0077a2a3a769c4d2bed658fd6ddc2f3ca04eb7d91822b2",
+    "bytes": 21712
+  },
+  "sen2-rgb-ana-17373.png": {
+    "sha256": "81b6864069e25b1c334ff0035561a83e5861fd380f2499d8504e5b47d4eb7393",
+    "bytes": 13921
+  },
+  "sensibilidade-chuva.csv": {
+    "sha256": "e0f58024f48f3286bf69a3e473871190875526bd12d10eb78dbafd382bc9da17",
+    "bytes": 2885
+  },
+  "sensibilidade-residuos.json": {
+    "sha256": "b6fc2985d92c56b24ceb17c11b86145a2e9def50b15649593a3710bb3441dd25",
+    "bytes": 2637
+  },
+  "suporte-climatico-20.json": {
+    "sha256": "1d46dbfeaed0a6bc024296a9c288e35a176497b465e2fedef26ad3bf3a2bd623",
+    "bytes": 28819
+  },
+  "suporte-climatico-30.json": {
+    "sha256": "3f290d8ba1e020157cb6771b310bafe6aaedc4c6f13bc16547109b3b085095f9",
+    "bytes": 41698
+  },
+  "temperatura.json": {
+    "sha256": "c4321b4434d9eec733ad7ef3c38446d69a5877d5f65ca748e172e2fe4b45e234",
+    "bytes": 3511
+  },
+  "thresholds-20.json": {
+    "sha256": "cb0f7161944d0f029a9ce650156a4124bebd3669a08e5a8aee4a539f6c18270f",
+    "bytes": 48121
+  },
+  "thresholds-30.json": {
+    "sha256": "fb7e33fb8a2794a31bb3b6a2aab7a40259001befac0baf03353c5f57fd7ef457",
+    "bytes": 72099
+  }
+}

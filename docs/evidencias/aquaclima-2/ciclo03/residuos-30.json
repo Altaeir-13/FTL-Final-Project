@@ -1,0 +1,67 @@
+{
+  "protocol": "sao-marcos-expanded-residuals-v1",
+  "scope": "local calibration per pivot and index using 2024 outside its training window; 2025 retrospective assessment; jackknife envelope is not a predictive confidence interval",
+  "policy_sha256": "9ef6be4a54f96407dba2320930ca6412e427765544e1a4309c74d3eff72f4913",
+  "size": 30,
+  "calibration_year": 2024,
+  "assessment_year": 2025,
+  "monthly_sha256": "207c073b20c55e3243be947f5965e2b2ca155534ad6b5f549471165ac1040773",
+  "calibration_sha256": "cf3c7c16221ed1c2cbfb1d67afb5c1a3d39af6fd37583dadf66e7083621d8b8e",
+  "assessment_sha256": "cd04f79330917f717d499f0e50874f551cb2c3905ece96b58dac0ef612e33c28",
+  "frozen_count": 15,
+  "frozen_sha256": "0b8cc6ba1aac1d65b13752517f6aefb87b8417132e8d288246ef24ac49dd3761",
+  "methods": [
+    {
+      "model": "harmonic",
+      "states": {
+        "within_limits": 672,
+        "missing_observation": 16,
+        "quality_review": 14,
+        "abstain_calibration": 12,
+        "experimental_outlier": 6
+      },
+      "directions": {
+        "below": 5,
+        "above": 1
+      },
+      "persistent": 1,
+      "cross_index_agreement": 2,
+      "frozen_eligible": 15,
+      "frozen_overlap": 0
+    },
+    {
+      "model": "rain",
+      "states": {
+        "within_limits": 683,
+        "missing_observation": 16,
+        "quality_review": 14,
+        "experimental_outlier": 7
+      },
+      "directions": {
+        "below": 6,
+        "above": 1
+      },
+      "persistent": 1,
+      "cross_index_agreement": 0,
+      "frozen_eligible": 15,
+      "frozen_overlap": 0
+    }
+  ],
+  "paired_support": 678,
+  "paired_flags": {
+    "harmonic": 6,
+    "rain": 7
+  },
+  "paired_flags_in_common": 3,
+  "agronomic_confirmations": 0,
+  "files": {
+    "residuals.csv": {
+      "sha256": "46048d573c8428ee07031df36e795d5acc9a22181ead4e5065d9c94d767c8eb3",
+      "bytes": 494961
+    },
+    "thresholds.json": {
+      "sha256": "fb7e33fb8a2794a31bb3b6a2aab7a40259001befac0baf03353c5f57fd7ef457",
+      "bytes": 72099
+    }
+  }
+}

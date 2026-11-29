@@ -1,0 +1,19 @@
+# Revisão crítica da candidata AquaClima 2.0
+
+Em 28/11/2026, três agentes executaram cinco frentes independentes de revisão. A análise cobriu ciência e metodologia, arquitetura, segurança e integridade, UX e acessibilidade e comunicação científica. A equipe de revisão trabalhou em leitura. Os patches foram aplicados na branch local após o exame dos achados.
+
+| Severidade | Frente e achado | Correção e evidência |
+|---|---|---|
+| Alta | Arquitetura. Durante a troca de região, as ações ainda podiam usar o acervo anterior com parte da seleção nova. | Publicação conjunta de dados, seleção e identidade após verificação. Exportações e ficha aguardam a troca. O teste retém o recurso de Guadalupe, responde HTTP 503 e confirma recuperação do recorte pedido. |
+| Alta | Arquitetura. O pivô local de anomalias podia divergir do filtro superior do laboratório. O centro orbital podia abrir com a camada espectral anterior. | Seleção de pivô por um único fluxo no laboratório e sincronização da camada com o índice ao abrir o centro orbital pelo recorte integrado. |
+| Alta | Integridade. A ausência de mês ou de identificadores nos links antigos podia abrir outro recorte. | Validação de parâmetros por área, edição e inventários. Um link incompleto exige escolha explícita. Testes de link divergente e parâmetros ausentes no Edge. |
+| Alta | UX e integridade. A ficha orbital exportava RGB sem o mapa de diferenças nem as contagens de saturação. | A ficha incorpora camada, datas, mapa de diferenças, escala ativa e saturação em ambas. A exportação é conferida por teste e inspeção A4. |
+| Alta | Arquitetura. A segunda abertura da demonstração podia disparar o listener anterior. Busca e posição de leitura podiam se perder. | Um acionador, captura da busca e do enquadramento e restauração da rolagem após a tour. O teste abre a demonstração duas vezes. |
+| Alta | Segurança da homologação. Um processo já na porta podia ser confundido com o servidor do pacote. Configuração herdada podia mudar a origem de testes. | O servidor extraído usa porta atribuída pelo sistema e informa prontidão. O runner confere SHA-256 dos recursos servidos, usa o endereço local, descarta o override público e recusa falhas, instabilidades e ignorados no recibo. |
+| Média | Ciência. O relatório associava as 748 posições dos protocolos B e C somente a 2024. | A janela foi corrigida para 2022–2024, com 748 posições por protocolo e índice. A recontagem encontrou 126, 322 e 300 posições NDVI em B e C por ano. |
+| Média | Acessibilidade. A seleção por Enter reposicionava o polígono e perdia foco. | O foco retorna ao polígono depois do redesenho e ao controle de origem ao fechar a ficha. Testes Edge com teclado e Escape. |
+| Média | UX. Em outubro de 2026, a célula CHIRPS aparecia como ausente apesar da chuva válida. | As coordenadas identificam a célula quando falta o identificador textual. Série e ficha usam a mesma regra. |
+| Média | Comunicação. O texto do passo de radar podia sugerir coincidência com o par de 2026. | O roteiro e a interface anunciam a passagem de 2026 ao piloto de 2025 no mesmo ANA 8087. |
+| Baixa | UX e comunicação. A legenda cinza dificultava distinguir lacuna e abstenção. O roteiro propunha abrir o laboratório antes da demo. | Legenda enumera os estados cobertos pela cor. O slide 13 serve de apoio ao explicar protocolos. |
+
+As recontagens independentes conferiram 27 arquivos científicos e sete derivados. As máscaras alfa fixas e complementares são iguais à interseção das duas datas, com 1.327 pixels. Os snapshots de referência, o pacote homologado do Ciclo 04 e a emissão de dezembro permaneceram idênticos à referência. As revisões incluíram seis viewports, os 15 slides, as páginas do relatório e as fichas entregues em renderização digital. A verificação do projetor, do ensaio oral e de dispositivos físicos fica fora da evidência local.

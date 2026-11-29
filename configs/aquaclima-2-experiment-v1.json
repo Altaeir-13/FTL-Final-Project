@@ -1,0 +1,20 @@
+{
+  "version": "sao-marcos-monthly-v1",
+  "cohort": ["8087", "16708", "17373", "17382", "19997"],
+  "development_fit_years": [2022, 2023],
+  "development_validation_year": 2024,
+  "refit_years": [2022, 2023, 2024],
+  "evaluation_year": 2025,
+  "previously_sampled_months": ["2025-06", "2025-07", "2025-08"],
+  "alpha": 1.0,
+  "harmonics": 2,
+  "minimum_seasonal_years": 2,
+  "minimum_harmonic_observations": 18,
+  "minimum_harmonic_calendar_months": 12,
+  "minimum_climate_observations": 15,
+  "minimum_climate_calendar_months": 10,
+  "minimum_scored_months_per_pivot": 6,
+  "climate_features": ["precip_lag2_mm", "precip_lag2_4_total_mm"],
+  "comparison": "same complete observed pivot-months per target and comparison; macro averages across eligible pivots",
+  "scope": "retrospective monthly spectral prediction; previously examined 2025 months reported separately; no random splits or fitting after 2024"
+}

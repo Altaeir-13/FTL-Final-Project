@@ -29,6 +29,7 @@ from aquaclima.storage.http import AcquisitionError, BudgetError, HttpClient, ch
 STAC_ROOT = "https://earth-search.aws.element84.com/v1"
 COLLECTION = "sentinel-2-c1-l2a"
 ASSETS = {"red": ("B04", 10), "nir": ("B08", 10), "swir16": ("B11", 20), "scl": ("SCL", 20)}
+RASTER_BANDS = ASSETS | {"green": ("B03", 10), "blue": ("B02", 10)}
 MAX_STAC_ITEMS = 500
 MAX_CROP_PIXELS = 4_000_000
 VALID_SCL = (4, 5)
@@ -235,6 +236,7 @@ class _RangeAsset:
         self.cache: OrderedDict[int, bytes] = OrderedDict()
         self.error: Exception | None = None
         self.transferred = 0
+        self.reused = 0
 
     def open(self, path: str, mode: str = "rb") -> _RangeFile:
         if Path(path).name != "source.tif" or mode not in {"r", "rb"}:
@@ -244,10 +246,13 @@ class _RangeAsset:
     def block(self, start: int) -> bytes:
         if start not in self.cache:
             end = min(self.size, start + self.block_size)
+            reused_before = getattr(self.http, "range_cache_bytes", 0)
             block = self.http.range_bytes(self.url, start, end, etag=self.etag)
             if len(block) != end - start:
                 raise OSError("Segmento do COG incompleto.")
-            self.transferred += len(block)
+            reused = getattr(self.http, "range_cache_bytes", 0) - reused_before
+            self.reused += reused
+            self.transferred += len(block) - reused
             self.cache[start] = block
             if len(self.cache) > self.max_blocks:
                 self.cache.popitem(last=False)
@@ -307,14 +312,14 @@ def _asset_band(item: dict, name: str) -> dict:
     if len(bands) != 1:
         raise ValueError(f"Metadados raster:bands ausentes ou ambíguos em {item['id']}/{name}.")
     band = bands[0]
-    if band.get("nodata") != 0 or band.get("spatial_resolution") != ASSETS[name][1]:
+    if band.get("nodata") != 0 or band.get("spatial_resolution") != RASTER_BANDS[name][1]:
         raise ValueError(f"NoData ou resolução não esperados em {item['id']}/{name}.")
     expected_type = "uint8" if name == "scl" else "uint16"
     if band.get("data_type") != expected_type or not asset.get("href"):
         raise ValueError(f"Tipo de pixel ou endereço ausente/inválido em {item['id']}/{name}.")
     if name != "scl":
         eo_names = [value.get("name") for value in asset.get("eo:bands", [])]
-        if eo_names != [ASSETS[name][0]]:
+        if eo_names != [RASTER_BANDS[name][0]]:
             raise ValueError(f"Identificação espectral incompatível em {item['id']}/{name}: {eo_names}.")
         if not (math.isfinite(band.get("scale", math.nan)) and band["scale"] > 0
                 and math.isfinite(band.get("offset", math.nan))):
@@ -337,7 +342,7 @@ def _crop_asset(http: HttpClient, item: dict, name: str, geometry: BaseGeometry,
     remote = _RangeAsset(http, url, size, headers.get("etag"))
     try:
         with rasterio.open("source.tif", driver="GTiff", opener=remote.open) as source:
-            resolution = ASSETS[name][1]
+            resolution = RASTER_BANDS[name][1]
             if (source.crs is None or not source.crs.is_projected or source.crs.linear_units_factor[1] != 1
                     or source.count != 1 or not all(math.isclose(value, resolution) for value in source.res)):
                 raise ValueError(f"Grade, CRS ou número de bandas inesperado em {item['id']}/{name}.")
@@ -387,7 +392,7 @@ def _crop_asset(http: HttpClient, item: dict, name: str, geometry: BaseGeometry,
             if name != "scl":
                 crop.scales = (band["scale"],)
                 crop.offsets = (band["offset"],)
-            crop.update_tags(source=url, sentinel_band=ASSETS[name][0], sentinel_scene=item["id"])
+            crop.update_tags(source=url, sentinel_band=RASTER_BANDS[name][0], sentinel_scene=item["id"])
         data = buffer.read()
     http.ensure_storage(len(data))
     write_atomic(path, data)
@@ -401,7 +406,7 @@ def _crop_asset(http: HttpClient, item: dict, name: str, geometry: BaseGeometry,
             "crs": str(crop.crs), "shape": list(crop.shape), "resolution": source_resolution,
             "bounds": list(crop.bounds), "window": list(window.flatten()), "raster_band": band,
             "acquired_at": datetime.now(timezone.utc).isoformat(),
-        }
+        } | ({"cached_range_bytes": remote.reused} if remote.reused else {})
 
 
 def _crop_path(data_dir: Path, pivots_hash: str, scene_id: str, name: str) -> Path:

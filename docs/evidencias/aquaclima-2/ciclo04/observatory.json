@@ -1,0 +1,139 @@
+{
+  "contract": "aqua4-observatory-v1",
+  "cutoff": "2026-11-26",
+  "pivots": 30,
+  "positions": 330,
+  "processed": 330,
+  "observed": 316,
+  "accepted_pivot_scene_pairs": 610,
+  "coverage": [
+    {
+      "month": "2026-01",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 19,
+      "accepted_pivot_scene_pairs": 29,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-02",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 30,
+      "accepted_pivot_scene_pairs": 54,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-03",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 30,
+      "accepted_pivot_scene_pairs": 60,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-04",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 30,
+      "accepted_pivot_scene_pairs": 60,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-05",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 30,
+      "accepted_pivot_scene_pairs": 59,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-06",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 30,
+      "accepted_pivot_scene_pairs": 60,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-07",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 30,
+      "accepted_pivot_scene_pairs": 60,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-08",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 30,
+      "accepted_pivot_scene_pairs": 60,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-09",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 30,
+      "accepted_pivot_scene_pairs": 60,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-10",
+      "calendar_month_complete": true,
+      "potential": 30,
+      "processed": 30,
+      "observed": 30,
+      "accepted_pivot_scene_pairs": 60,
+      "chirps_final": 30
+    },
+    {
+      "month": "2026-11",
+      "calendar_month_complete": false,
+      "potential": 30,
+      "processed": 30,
+      "observed": 27,
+      "accepted_pivot_scene_pairs": 48,
+      "chirps_final": 0
+    }
+  ],
+  "last_observation": "2026-11-16",
+  "last_catalog_check": "2026-11-28T03:52:00.072755+00:00",
+  "last_processing_receipt": "2026-11-28T03:52:31.282596+00:00",
+  "history_sha256": "b9366ac7496115467ffd59d798dfd886b12f33d4edd0520a817a01547badbb1b",
+  "chirps_manifest_sha256": "a895857d53fb2e830df49cfae45821b7252636a859400f1db2971b380a1b678c",
+  "december_reference_sha256": {
+    "report.json": "55e1622c67efdbc3ad0e383a175055e8eef87b67b8128c13bef60d27f1c99b6d",
+    "predictions.csv": "3a9832c4c6016b14563f8292383b6e05d8620aed6e66e291ce335da67b08854f"
+  },
+  "preserved_months": [
+    "2026-07",
+    "2026-10"
+  ],
+  "reference": "Mediana descritiva do mês em 2022–2025 para o mesmo pivô, com pelo menos dois anos observados.",
+  "availability": "Horário informado pelo STAC e horário da consulta são registrados separadamente. O relógio de consulta documenta disponibilidade constatada.",
+  "files": {
+    "series.csv": {
+      "bytes": 228766,
+      "sha256": "f75fa6d6c8da607d532f639277659079005ee919905e8a8d1a265580a114c739"
+    },
+    "precipitation.csv": {
+      "bytes": 62798,
+      "sha256": "75e8d8081042235f841be83a1a7cda0ca9fb3b0182bf741e62582222de1d8655"
+    },
+    "inventory.json": {
+      "bytes": 411029,
+      "sha256": "f94271d0527b4fe5acc0c00cfba8184cb0c4b9a08595a54523ebbcbbc86053f8"
+    }
+  }
+}

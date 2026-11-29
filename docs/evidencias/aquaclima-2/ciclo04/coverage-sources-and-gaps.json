@@ -1,0 +1,1910 @@
+{
+  "remaining_2022_by_original_reason": {
+    "empty_c1_catalog": 100,
+    "local_screening_no_eligible_scene": 9,
+    "frozen_acquisition_gap": 25
+  },
+  "remaining_2022": [
+    {
+      "pivot_id": "10507",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "7e3c2d0125e2d813203ce9c62a73b0ab6635f11e68cf9b911eadbe997ae0304c",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "10507",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "76043dc3677e33f57a8a3b274009e3b73a0c9e6c6197a0c353fc8098a42409bd",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "10507",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "2f9dc3063d987c63682e1671a8e826d4a35f6954a66f5e8081220789a7bac099",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "10507",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "0a5fcd3329388dbff3401965af507f2554adff9b4b2866a6b0cce8aad7299eb0",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12910",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "9a6df7d12a36254b85cd2e35eaa42a77786ff1f27a6d82f7e431f05fddac4f55",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "12910",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "471163127832f9175e69b735a4dadeb76b6b9d3f8c7853e0dbe0e81f80bbcf71",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "12910",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "28d14bfc8e1f711b82a4d82012ce04152744b24b74d2f7278f3610ac3eb05398",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12910",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "352840a4665f2cf9106377e4a58135f6cc8617bf0497c5d45df4bb2b3d71de6b",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12913",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "d156a0907c4cc8da958ad36bcfa6ca465cdcb6956d5bd7132c80a24e8e2a0b52",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "12913",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "7380e9b93eebf81a8b7090c47c42fe438544911bea118717a63ad9a8b8f628d3",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "12913",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "41194b7b0c21f950009b72ae89c3641cc396d69d831129e9714158e9ca669b86",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12913",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "e591cf536ff24e8136f9b41d17ea200801b7dd127dda06db423cf564447c2602",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12913",
+      "month": "2022-12",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 12,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "aa9c85e38852d004e4b403377abe16bf6235dcc8108203c92e35359f15fcefb2",
+      "screening": {
+        "no_pivot_above_scl_threshold": 5
+      },
+      "reason": "local_screening_no_eligible_scene",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 14
+      }
+    },
+    {
+      "pivot_id": "12950",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "db3be735e0a79d1e903ddea16bff56f691e265235ae33a60aca0d69e52ffa837",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "12950",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "c9036073991d7975265c9334c35964b58e8b896b7c67e5f1c26dd56a9ff6ad1c",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "12950",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "545dfc8c7adb6ac9316ed78b3e545eddd3ce14e9a6299d596f03a9aae5230094",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12950",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "0095ef3799a9cfc5e1af70d904655c681e3cacd449306e0d9fe010ff45dc600a",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12957",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "32e9ab73db67c0c3752d2089f208eff79778b73d49a0d676847579a8de858b9a",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "12957",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "acb81e3d45a90b7c3632c502efe848d8dc251d10a3f0452d9c1fc35aa95ca727",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "12957",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "0e16875ec3cf17bbcd9de057fb531d7df8af0e9245507780fa53ee610ac1e006",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12957",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "bf534d25e22fe4e8cfa7bdcc8c979a448b1107fa0a2a3ea31f0fc67da6c17984",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12957",
+      "month": "2022-12",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 12,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "39346386a0103e5fb3af35dddc5eb3bf5bd0b5091b5640f45c59491f47ded1a7",
+      "screening": {
+        "no_pivot_above_scl_threshold": 5
+      },
+      "reason": "local_screening_no_eligible_scene",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 14
+      }
+    },
+    {
+      "pivot_id": "12969",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "96a0161ed44962b126eca04fbbddae708cd6dd8521658a3a9fed33f2409eab7f",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "12969",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "ed38286a30d0182a6c9e0ccfb483f5c0f356292a559813aace4475c706696825",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "12969",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "1811b63b87840bc7309ae26ede41874bac8055ec7df8f970a8eefbda29faacb8",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "12969",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "b476b7421a525946a319f6f3b10b59caca4db6675c4a69531de9e7f48b9f3414",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "13562",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "436b900420a7e162c3e4a36677b3d668979d13f30e180f1127e00ead473180d9",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "13562",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "fabaf8cb860c78b6b1a822d013d1f9314cddc14e934720093755be1869e359a5",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "13562",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "39d57936cbfa6935983fc0442929ea449cbec929497e816c1795d4e41043c050",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "13562",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "9fe1bbe566e3e4f9b0834c6d08f85db0af2be05ef4e2ab62c1cb65f763cfd03d",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "16708",
+      "month": "2022-01",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 1,
+        "03.00": 5
+      }
+    },
+    {
+      "pivot_id": "16708",
+      "month": "2022-02",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 5
+      }
+    },
+    {
+      "pivot_id": "16708",
+      "month": "2022-06",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "16708",
+      "month": "2022-11",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "16708",
+      "month": "2022-12",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 7
+      }
+    },
+    {
+      "pivot_id": "17373",
+      "month": "2022-01",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 1,
+        "03.00": 5
+      }
+    },
+    {
+      "pivot_id": "17373",
+      "month": "2022-02",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 5
+      }
+    },
+    {
+      "pivot_id": "17373",
+      "month": "2022-06",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "17373",
+      "month": "2022-11",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "17373",
+      "month": "2022-12",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 7
+      }
+    },
+    {
+      "pivot_id": "17377",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "00258b7c71507281fe70dd664649ed30fd2aa0db3f223707e2fbf8af58cc84b6",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "17377",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "83c99fa3f1c84559b9cb13977e57aad978cca1e8d0d5dccf5f56591843ff950b",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "17377",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "f09f975ebb5df61d4ad49b51d14b20e08978bc68fda6cf13e0ae3d73632f2e23",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "17377",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "d99428c1dc111d842c4ae89734b04231d3a94cf5b0165f2a0cc8462870c51309",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "17377",
+      "month": "2022-12",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 12,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "e946b512f9067181d05919e354360bdb892848f4d0787208f574cd8e1109cce6",
+      "screening": {
+        "no_pivot_above_scl_threshold": 5
+      },
+      "reason": "local_screening_no_eligible_scene",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 14
+      }
+    },
+    {
+      "pivot_id": "17382",
+      "month": "2022-01",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 1,
+        "03.00": 5
+      }
+    },
+    {
+      "pivot_id": "17382",
+      "month": "2022-02",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 5
+      }
+    },
+    {
+      "pivot_id": "17382",
+      "month": "2022-06",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "17382",
+      "month": "2022-11",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "17382",
+      "month": "2022-12",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 7
+      }
+    },
+    {
+      "pivot_id": "19822",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "abc42be97591df780931565aa29092c17615ca10cd3ad07e660d77aa48e9a9ac",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "19822",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "8fd5e7c063a24580331e12a309d9ad52b7c8b56ef3df4b0638d3128f93b089c7",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "19822",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "3ca4a2c68554032ff1111b5bc75ce9c85a5686e604e53caa3663131f01fb5c15",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "19822",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "27297cfb7b6a6c61d7b4fb639fff5a334fa895ebeabbc024edbfce6418f40fa5",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "19822",
+      "month": "2022-12",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 10,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "1b98acc9e109b85f3cfefddad65f8c790055cedf1f933f8ba99f33e38d232ce6",
+      "screening": {
+        "no_pivot_above_scl_threshold": 5
+      },
+      "reason": "local_screening_no_eligible_scene",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "19836",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "ce053bc1ad038f472b61631cad5d90ff77efe92ea2d6062612ef9e4f2f359be8",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "19836",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "612176a7241b1e553e50271a0f060f160212d82af4d3418f35b8e51af0126de0",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "19836",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "54897ce8b8b1fd2a5180fda0985f89df883deedf3ab728e5811f2744e4c42d5c",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "19836",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "2606785220b976c0b15998398f98b2fe8a469bd7dc57614ea394298b3d9e145b",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "19842",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "97e09fc16611dbd3323a4d459d6473f88f699d1486fc97f349c497232d05e9de",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 4,
+        "03.00": 20
+      }
+    },
+    {
+      "pivot_id": "19842",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "a479270a00cb16cbfb3750a801502a567f34ab7e68fef4a8b05f5c44f6b19a07",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 20
+      }
+    },
+    {
+      "pivot_id": "19842",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "9a0f0813ec763e6d77cefe2d1f5c655eeffe9b077615fd91344d81c9dccae52a",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 24
+      }
+    },
+    {
+      "pivot_id": "19842",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "f2e5e680f13e993d01cb9348b1c18108c74803e866392ef6b0eb580316c6e982",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 24
+      }
+    },
+    {
+      "pivot_id": "19861",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "a136a47a72a1071427a82d7299a2c703abda516ff101fa93753f52eddd50b1b5",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 4,
+        "03.00": 20
+      }
+    },
+    {
+      "pivot_id": "19861",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "33c6b7aa0ec38d7015e34f09ad5166761ca08d68b568d1df566053726fa2556c",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 20
+      }
+    },
+    {
+      "pivot_id": "19861",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "11080429adcf28f8c498d6e6193739fcbf8c5ee0b88bb5ab6319124e7608990c",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 24
+      }
+    },
+    {
+      "pivot_id": "19861",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "966f7800609e788be3a6824719f922cc4c23ae7e0fd1bedd73e8a38ace3732f5",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 24
+      }
+    },
+    {
+      "pivot_id": "19913",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "615de7ba6631c1af40e85eb25f7f03254e2aab1b0dd44c749caac61800d429cd",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "19913",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "81df1052c66babce3327d82a683d612cae3f2c75c4be15bbe0a858e838a08704",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "19913",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "bd97f0878005ac95b5c6e74ddcfb2568972c20862b74b66fe67ecf5eea29fb20",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "19913",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "67b32fcd197a0055fa67822c71e30481ec0e1f01395ff58875029a39e3a431e9",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "19997",
+      "month": "2022-01",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 1,
+        "03.00": 5
+      }
+    },
+    {
+      "pivot_id": "19997",
+      "month": "2022-02",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 5
+      }
+    },
+    {
+      "pivot_id": "19997",
+      "month": "2022-06",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "19997",
+      "month": "2022-11",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "19997",
+      "month": "2022-12",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 7
+      }
+    },
+    {
+      "pivot_id": "7033",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "2a8997f6c58978160ad5564af54c26c6fabfc4d24b79d0eb53921a01b71242aa",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "7033",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "f42e0ab37333b3347320a1da056b84ab5d29e00bbf0073c0844675bd72c75713",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "7033",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "136688ce723b374cf31e1628535313df9caeedaf1171084b0704bd6371aa6ff5",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "7033",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "89d890ab32875d09b167f09e0668eb6837a5aa1c7629a92cfba709f08be859ea",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "7033",
+      "month": "2022-12",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 10,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "b8308cfc3ff9b115eeed85bf5bae7f37a73c992a53c8e17f7b6329223dacebed",
+      "screening": {
+        "no_pivot_above_scl_threshold": 5
+      },
+      "reason": "local_screening_no_eligible_scene",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "7036",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "8577f3b6d0335e05d0cf60e1ca2896926e3e2b309ae9302191e5ec7d374b24a1",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "7036",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "8a68f514186acb3d0f632da97fc4fa2dea3706b5618212cf16018eceaabdabfe",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "7036",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "1aa9b1932e31b7d99826df94903ad8d119cdbd86da0c1beb09b9caa6aa7dde82",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "7036",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "461e241838c102c2ca469d4d65d7ed127ed277d3d01c88dfbb7fae01a237de2f",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "7199",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "c5db53eb707fdf8a9f87d86ec8475064a48fa5e8d4fc8ac8e33f542b1271cad7",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "7199",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "15b96e897217a181ce723c563c056342fe14e2f49545ec510b4446bc4a67be0e",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "7199",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "d72cc79f2279522df073e5f1c7a45fbe2b5b90d1eb0ae30873013c6750825375",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "7199",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "597c2a6fbdacf4978614030a63d03016522930d22ffd8fcf4beeb9bb7b598a5b",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "7972",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "743a37bad5cd9b6d7e2eb3a5ba5da1f2bbd009300a83d32b20ef865ee4f4aa73",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 4,
+        "03.00": 20
+      }
+    },
+    {
+      "pivot_id": "7972",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "c9629d68dfe958a731227ac07b3c493a376d17baf07c61b7d9ab4ed127fbfa4c",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 20
+      }
+    },
+    {
+      "pivot_id": "7972",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "4fd883488deab29087bad9fafa5d8bff8ac6b79dda0b613d1bee4e46fac264a3",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 24
+      }
+    },
+    {
+      "pivot_id": "7972",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "6eabe75bbad33db92f89b37263a1ca3c290c77d423a86ad053577293d80dc8a4",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 24
+      }
+    },
+    {
+      "pivot_id": "7972",
+      "month": "2022-12",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 24,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "ab72731749d4e6cce2985a372b955a3506d5e12670b672add585cc1d4633b83d",
+      "screening": {
+        "no_pivot_above_scl_threshold": 5
+      },
+      "reason": "local_screening_no_eligible_scene",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 27
+      }
+    },
+    {
+      "pivot_id": "8031",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "23b6c12457a5228340acdfc6057f50cc7bd1ec1cc5f6c55d2caf42120bad0842",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 4,
+        "03.00": 20
+      }
+    },
+    {
+      "pivot_id": "8031",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "ae925daa23708651274bc33187822ff64fe9ecae48e2160d6f1e75efb010d96d",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 20
+      }
+    },
+    {
+      "pivot_id": "8031",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "833a60d81a4bebd4072d4b603cbc71e8bb67b5be78bf6404edea2ddb246ef2a0",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 24
+      }
+    },
+    {
+      "pivot_id": "8031",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "f596e378ed3f2affe20c7ab73571a5e8b9af1f6a9ada726fff63929311d20b1f",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 24
+      }
+    },
+    {
+      "pivot_id": "8031",
+      "month": "2022-12",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 24,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "737d030d960f1d2e03baf3056ac3ba42431e277c4bcb06126752f330aac4ebb0",
+      "screening": {
+        "no_pivot_above_scl_threshold": 5
+      },
+      "reason": "local_screening_no_eligible_scene",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 27
+      }
+    },
+    {
+      "pivot_id": "8087",
+      "month": "2022-01",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 1,
+        "03.00": 5
+      }
+    },
+    {
+      "pivot_id": "8087",
+      "month": "2022-02",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 5
+      }
+    },
+    {
+      "pivot_id": "8087",
+      "month": "2022-06",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "8087",
+      "month": "2022-11",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 6
+      }
+    },
+    {
+      "pivot_id": "8087",
+      "month": "2022-12",
+      "source": "frozen_2022_2024_recovery_v1",
+      "reason": "frozen_acquisition_gap",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 7
+      }
+    },
+    {
+      "pivot_id": "8138",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "1ad2f2a2db3b2a10a44180db9c2e45223fae641dd47a22e71a339961abb586d7",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "8138",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "1400e09b3aec5c92590a99436ca9ab93ec56403fdcb89f0529efb1d845a508e5",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "8138",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "d77fad70782ba97dae0cfed61b51df1c5af871afb34262a5e0b06737aa34df7b",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8138",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "930903853fa0ed4d119cd8e1270da9f137eb0ba763a22c52428c15edc742f392",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8167",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "80468d39a3498d463323c1f6b26e06cc81ef4da0da4833c533c2ec1cc3833351",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "8167",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "2489cd1b6906a41156668bb52f9e877452dabd434d1484b9f6fc1d8a8dcec293",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "8167",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "cbcfb40aaa136d92e15f129b21e71817406e04a8357f1d04e7d3a303acc9fbce",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8167",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "2c0a0ad0c7cabbafc6dd90496a074f9189bb80bccdc643a7c28327d71dc6e58a",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8174",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "b744f88bb66a38b5971ef3f99397b321890567c42141ec68c5b3258b49a0c561",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "8174",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "6ef7ff46d964e6ef3a5c8f5000315518e712d4197df5615d0552ad89352993fc",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "8174",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "1ee4a683979db6d201d8a3249d3717c9a39b7ee5dc3323d485f604485d5fd93e",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8174",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "ab77075ef76b56bdf3f26b5a11188051864ae088bde62667b8e79e46a43cad03",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8192",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "da24d5a28237d026a2f5b2c305f701149565f89167aa8e6486d6a7de057156ce",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "8192",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "dce2227a88e45d4bd08cbb85f82717ca353adc97b7c3ba5dfbc6fa1eccf04f13",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "8192",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "095a944fb906d05f78e48ea4996f54e9963dbf79b70aed832689d79c83cebae7",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8192",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "3d5a516710960b8daf265b683f7d47634adcf0309e024f56c3e9f07c9ac13e14",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8255",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "9ffa686d2db619a9d674d0417fa84a3d42e33437a7ff4afbf6efd58ed6c919ba",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "8255",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "08e3a386c5f65d0d34aed203d523880cc31648e7964015d260db94622545c712",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "8255",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "df1ab29462c70ca4550849ee94925fbe5fdbafa1dfd7e47a13cf011b915df072",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8255",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "94b2440dc5b68914ee0b9594fac9209f20a44119cc26e3d86f6c20aaa49a13d2",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8257",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "e8c6c46c5258265b2b793b984b7c546a075d4f674aebb9e59881980c75305eaa",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "8257",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "ed927d39021b3b4d261a228d261a20033d3188dd3deef37d5ede9d788ba14e04",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "8257",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "c518a164f9286f3326be01d6b7bd0a837a411d7a033ee6264655c8f1b92d9818",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8257",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "852b83eafe79bc24dbf9c22b3125f53f4aaa88f44db0554b35eaedfcb86195db",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "8257",
+      "month": "2022-12",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 10,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "58732fec252a841ad1132fd0993ffc3f47daf3ca38ee99bdfaa1c99a0ebd4448",
+      "screening": {
+        "no_pivot_above_scl_threshold": 5
+      },
+      "reason": "local_screening_no_eligible_scene",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "9955",
+      "month": "2022-01",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "64b345bfab9bfd464881b86f4c962cea0d55cc5a4556a2945457ad744cc0ff58",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 2,
+        "03.00": 10
+      }
+    },
+    {
+      "pivot_id": "9955",
+      "month": "2022-02",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "8bc66f7ee8b90d7cd9efc88d4780a2a3dba4178baac3a0f4ea9e5f3c82c1455b",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 10
+      }
+    },
+    {
+      "pivot_id": "9955",
+      "month": "2022-06",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "30e5dd7c958d6c47523b606c161cfdf706afd75896b119f6cebb7cfe84eeb10d",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "9955",
+      "month": "2022-11",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 0,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "02ac5ef67a9579226ce6531590a5aeaab4df1745ed6b79b5876514d0de641fc2",
+      "reason": "empty_c1_catalog",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 12
+      }
+    },
+    {
+      "pivot_id": "9955",
+      "month": "2022-12",
+      "source": "sentinel_c1_monthly_v1",
+      "candidate_count": 12,
+      "selected_count": 0,
+      "radiometry_rejections": 0,
+      "batch_sha256": "5d1e0a7adca49c812e4f0b49c376655e63bb478614bc7af6385790903698a2bb",
+      "screening": {
+        "no_pivot_above_scl_threshold": 5
+      },
+      "reason": "local_screening_no_eligible_scene",
+      "cycle04_disposition": "no_confirmed_pc_candidate_in_audited_scope",
+      "pc_intersections_by_baseline": {
+        "04.00": 14
+      }
+    }
+  ],
+  "remaining_with_pc_footprint_in_archived_catalog": 134,
+  "remaining_positions_with_footprint_by_baseline": {
+    "04.00": 134,
+    "03.00": 30
+  },
+  "by_spectral_protocol": [
+    {
+      "year": 2022,
+      "spectral_protocol": "cycle04_pc_t23kka_pb0510_gap_recovery",
+      "potential": 155,
+      "observed": 155,
+      "accepted_pairs": 286
+    },
+    {
+      "year": 2022,
+      "spectral_protocol": "frozen_2022_2024_recovery_v1",
+      "potential": 60,
+      "observed": 35,
+      "accepted_pairs": 58
+    },
+    {
+      "year": 2022,
+      "spectral_protocol": "sentinel_c1_monthly_v1",
+      "potential": 145,
+      "observed": 36,
+      "accepted_pairs": 41
+    },
+    {
+      "year": 2023,
+      "spectral_protocol": "frozen_2022_2024_recovery_v1",
+      "potential": 60,
+      "observed": 57,
+      "accepted_pairs": 108
+    },
+    {
+      "year": 2023,
+      "spectral_protocol": "sentinel_c1_monthly_v1",
+      "potential": 300,
+      "observed": 289,
+      "accepted_pairs": 557
+    },
+    {
+      "year": 2024,
+      "spectral_protocol": "frozen_2022_2024_recovery_v1",
+      "potential": 60,
+      "observed": 49,
+      "accepted_pairs": 90
+    },
+    {
+      "year": 2024,
+      "spectral_protocol": "sentinel_c1_monthly_v1",
+      "potential": 300,
+      "observed": 272,
+      "accepted_pairs": 484
+    },
+    {
+      "year": 2025,
+      "spectral_protocol": "sentinel_c1_monthly_v1",
+      "potential": 360,
+      "observed": 352,
+      "accepted_pairs": 673
+    }
+  ],
+  "providers": {
+    "cycle04_pc_t23kka_pb0510_gap_recovery": "Microsoft Planetary Computer",
+    "sentinel_c1_monthly_v1": "Element 84 Earth Search C1",
+    "frozen_2022_2024_recovery_v1": "Acervo homologado, proveniência por cena"
+  }
+}

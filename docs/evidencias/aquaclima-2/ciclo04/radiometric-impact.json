@@ -1,0 +1,167 @@
+{
+  "contract": "aqua4-same-event-edition-impact-v1",
+  "pivot_id": "7036",
+  "utc_acquisition": "2023-12-15T13:27:12.412000Z",
+  "acquisition_key": "S2B_20231215T132229_R038_T23KKA",
+  "bridge_sha256": "34cfc5662aac7c745c42b27b46b7fa78d16c05e3f68e9bc832e6577137893963",
+  "pivots_sha256": "63f05d0d89d5f4667a26a79880df90bc09656ed7c47b3444ea92aa61aa165d8a",
+  "products": [
+    {
+      "provider": "Earth Search C1",
+      "sha256_xml": "4b48522e23e4752fba406fa2b8eb4a70305869d12f432ac0077ebb2a49a86ccd",
+      "generation": "2023-12-15T14:22:36.000000Z",
+      "contract": "pc-safe-boa-v1",
+      "product_uri": "S2B_MSIL2A_20231215T132229_N0510_R038_T23KKA_20231215T142236.SAFE",
+      "processing_baseline": "05.10",
+      "formula": "reflectance=(DN+BOA_ADD_OFFSET)/BOA_QUANTIFICATION_VALUE",
+      "quantification_value": 10000.0,
+      "special_values": {
+        "NODATA": 0,
+        "SATURATED": 65535
+      },
+      "offset_policy": "explicit_safe_band_offsets",
+      "bands": {
+        "red": {
+          "band_id": "3",
+          "scale": 0.0001,
+          "offset_dn": -1000.0,
+          "offset": -0.1
+        },
+        "nir": {
+          "band_id": "7",
+          "scale": 0.0001,
+          "offset_dn": -1000.0,
+          "offset": -0.1
+        },
+        "swir16": {
+          "band_id": "11",
+          "scale": 0.0001,
+          "offset_dn": -1000.0,
+          "offset": -0.1
+        }
+      }
+    },
+    {
+      "generation": "2023-12-20T00:29:06.816045Z",
+      "contract": "pc-safe-boa-v1",
+      "product_uri": "S2B_MSIL2A_20231215T132229_N0510_R038_T23KKA_20231220T002906.SAFE",
+      "processing_baseline": "05.10",
+      "formula": "reflectance=(DN+BOA_ADD_OFFSET)/BOA_QUANTIFICATION_VALUE",
+      "quantification_value": 10000.0,
+      "special_values": {
+        "NODATA": 0,
+        "SATURATED": 65535
+      },
+      "offset_policy": "explicit_safe_band_offsets",
+      "bands": {
+        "red": {
+          "band_id": "3",
+          "scale": 0.0001,
+          "offset_dn": -1000.0,
+          "offset": -0.1
+        },
+        "nir": {
+          "band_id": "7",
+          "scale": 0.0001,
+          "offset_dn": -1000.0,
+          "offset": -0.1
+        },
+        "swir16": {
+          "band_id": "11",
+          "scale": 0.0001,
+          "offset_dn": -1000.0,
+          "offset": -0.1
+        }
+      },
+      "xml_source": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/23/K/KA/2023/12/15/S2B_MSIL2A_20231215T132229_N0510_R038_T23KKA_20231220T002906.SAFE/MTD_MSIL2A.xml",
+      "xml_path": "recovery/metadata/planetary/S2B_MSIL2A_20231215T132229_N0510_R038_T23KKA_20231220T002906.xml",
+      "xml_sha256": "67660de842bac8cf20f60adecb5597a91009a628e58f3c90c329a334926d263e",
+      "native_stac_item_id": "S2B_MSIL2A_20231215T132229_R038_T23KKA_20231220T002906",
+      "provider": "Microsoft Planetary Computer",
+      "dn_semantics": "native_SAFE_DN_preserved_in_PC_COG"
+    }
+  ],
+  "comparison_grid": {
+    "crs": "EPSG:32723",
+    "affine": [
+      20.0,
+      0.0,
+      236840.0,
+      0.0,
+      -20.0,
+      8013060.0
+    ],
+    "shape": [
+      41,
+      42
+    ],
+    "pixels_in_pivot": 1307,
+    "pixel_size_m": 20
+  },
+  "same_native_scl_raster": true,
+  "joint_valid_each_edition": [
+    1307,
+    1307
+  ],
+  "joint_valid_both": 1307,
+  "joint_valid_pct_both": 100.0,
+  "mask_different_pixels": 0,
+  "physical_variables": {
+    "red": {
+      "median_c1": 0.12919999659061432,
+      "median_pc": 0.12970000505447388,
+      "difference_of_medians_pc_minus_c1": 0.0005000084638595581,
+      "delta_median": 0.00017499923706054688,
+      "delta_mean_abs": 0.001034621499883554,
+      "delta_p10_p90": [
+        -0.0012499988079071045,
+        0.0020000040531158447
+      ]
+    },
+    "nir": {
+      "median_c1": 0.2649500072002411,
+      "median_pc": 0.26489999890327454,
+      "difference_of_medians_pc_minus_c1": -5.0008296966552734e-05,
+      "delta_median": 9.998679161071777e-05,
+      "delta_mean_abs": 0.002104934883555476,
+      "delta_p10_p90": [
+        -0.002770000696182251,
+        0.0038500040769577025
+      ]
+    },
+    "swir16": {
+      "median_c1": 0.39480000734329224,
+      "median_pc": 0.39649999141693115,
+      "difference_of_medians_pc_minus_c1": 0.001699984073638916,
+      "delta_median": 0.00010001659393310547,
+      "delta_mean_abs": 0.0027398621434005237,
+      "delta_p10_p90": [
+        -0.0031999945640563965,
+        0.005300015211105347
+      ]
+    },
+    "ndvi": {
+      "median_c1": 0.3464299142360687,
+      "median_pc": 0.34599626064300537,
+      "difference_of_medians_pc_minus_c1": -0.0004336535930633545,
+      "delta_median": -0.00026854872703552246,
+      "delta_mean_abs": 0.00043801056946518775,
+      "delta_p10_p90": [
+        -0.000897979736328125,
+        0.0003362178802490237
+      ]
+    },
+    "ndmi": {
+      "median_c1": -0.1940205693244934,
+      "median_pc": -0.19434073567390442,
+      "difference_of_medians_pc_minus_c1": -0.00032016634941101074,
+      "delta_median": -0.00041535496711730957,
+      "delta_mean_abs": 0.0010926102821778594,
+      "delta_p10_p90": [
+        -0.0022228389978408815,
+        0.0011960297822952272
+      ]
+    }
+  },
+  "basis": "Mesma aquisição, dois SAFEs com momentos de geração distintos. Aplicada a calibração BOA de cada SAFE. A data e o PB comuns não identificam a mesma edição. Os metadados não isolam a etapa interna que originou a diferença."
+}

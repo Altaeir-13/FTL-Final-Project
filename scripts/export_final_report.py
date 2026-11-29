@@ -16,8 +16,10 @@ import json
 import os
 import re
 import shutil
+from datetime import date
 import subprocess
 import unicodedata
+from functools import partial
 from pathlib import Path
 from urllib.parse import quote, urljoin, urlparse
 
@@ -44,6 +46,10 @@ CONTENT_WIDTH = PAGE_WIDTH - 2 * MARGIN
 INK = colors.HexColor("#173d34")
 RULE = colors.HexColor("#b8c8bb")
 NORMAL = colors.HexColor("#243a2f")
+FTL_CHROME = ("AQUACLIMA | RELATÓRIO FINAL FTL", "Ciência aberta - versão pública 17/11/2026",
+              "Paracatu: estudo concluído | Guadalupe: prova exploratória")
+RESEARCH_CHROME = ("AQUACLIMA 2.0 | RELATÓRIO CIENTÍFICO", "Ciclo de desenvolvimento | 27/11/2026",
+                   "Bacia do São Marcos | Experimentos de 2025 e 2026")
 
 
 def digest(path: Path) -> str:
@@ -129,8 +135,10 @@ class Report(SimpleDocTemplate):
 
 
 class Exporter:
-    def __init__(self, source: Path, ast: dict):
+    def __init__(self, source: Path, ast: dict, *, research: bool = False, relative_link_prefix: str = ""):
         self.source, self.ast = source, ast
+        self.research = research
+        self.relative_link_prefix = relative_link_prefix
         self.s = styles()
         self.figures: list[dict] = []
         self.expected: list[dict] = []
@@ -143,6 +151,9 @@ class Exporter:
             if parsed.scheme not in {"http", "https", "mailto"}:
                 raise ValueError(f"Unsupported link scheme: {value}")
             target = value
+        elif self.research:
+            href = value if value.startswith("#") else self.relative_link_prefix + value
+            target = quote(href, safe="/#?=&%")
         elif value.startswith("#"):
             target = f"{REPOSITORY}/blob/{PUBLIC_COMMIT}/docs/{self.source.name}{value}"
         else:
@@ -293,26 +304,26 @@ class Exporter:
         return result
 
 
-def page_chrome(canvas, document):
+def page_chrome(canvas, document, *, labels=FTL_CHROME):
     canvas.saveState()
     canvas.setStrokeColor(RULE); canvas.setLineWidth(.5)
     canvas.line(MARGIN, PAGE_HEIGHT - 14 * mm, PAGE_WIDTH - MARGIN, PAGE_HEIGHT - 14 * mm)
     canvas.setFillColor(INK); canvas.setFont("Aqua-Bold", 8)
-    canvas.drawString(MARGIN, PAGE_HEIGHT - 11 * mm, "AQUACLIMA | RELATÓRIO FINAL FTL")
+    canvas.drawString(MARGIN, PAGE_HEIGHT - 11 * mm, labels[0])
     canvas.setFont("Aqua", 7.5); canvas.setFillColor(colors.HexColor("#435a4a"))
-    canvas.drawRightString(PAGE_WIDTH - MARGIN, PAGE_HEIGHT - 11 * mm, "Ciência aberta - versão pública 17/11/2026")
+    canvas.drawRightString(PAGE_WIDTH - MARGIN, PAGE_HEIGHT - 11 * mm, labels[1])
     canvas.line(MARGIN, 14 * mm, PAGE_WIDTH - MARGIN, 14 * mm)
-    canvas.drawString(MARGIN, 10 * mm, "Paracatu: estudo concluído | Guadalupe: prova exploratória")
+    canvas.drawString(MARGIN, 10 * mm, labels[2])
     canvas.drawRightString(PAGE_WIDTH - MARGIN, 10 * mm, f"Página {document.page}")
     canvas.restoreState()
 
 
-def audit_pdf(output: Path, exporter: Exporter, font_name: str, build_dir: Path) -> dict:
+def audit_pdf(output: Path, exporter: Exporter, font_name: str, build_dir: Path, labels=None) -> dict:
     reader = PdfReader(output)
     page_texts = [page.extract_text(extraction_mode="plain") or "" for page in reader.pages]
     cleaned = []
     for text in page_texts:
-        for label in ["AQUACLIMA | RELATÓRIO FINAL FTL", "Ciência aberta - versão pública 17/11/2026", "Paracatu: estudo concluído | Guadalupe: prova exploratória"]:
+        for label in labels or (RESEARCH_CHROME if exporter.research else FTL_CHROME):
             text = text.replace(label, "")
         text = re.sub(r"Página \d+", "", text)
         cleaned.append(text)
@@ -325,12 +336,14 @@ def audit_pdf(output: Path, exporter: Exporter, font_name: str, build_dir: Path)
         raise AssertionError(f"{len(missing)} source text blocks absent from PDF; see fidelity-missing.json")
     for page in reader.pages:
         assert abs(float(page.mediabox.width) - PAGE_WIDTH) < 1 and abs(float(page.mediabox.height) - PAGE_HEIGHT) < 1
-    assert len(exporter.figures) == 6, "Expected four scientific plots and the two real Guadalupe scenes."
-    assert len(exporter.tables) == 6, "Expected every Markdown table, including the real-image comparison."
-    assert len(reader.outline) == 22, "Every numbered report section must be bookmarked."
     image_objects = {name for page in reader.pages for name in page.images.keys()}
     annotations = sum(len(page.get("/Annots", [])) for page in reader.pages)
-    assert len(image_objects) == 6 and annotations >= len(exporter.links), "Expected all six embedded figures and clickable references."
+    if not exporter.research:
+        assert len(exporter.figures) == len(exporter.tables) == len(image_objects) == 6
+        assert len(reader.outline) == 22, "Every numbered report section must be bookmarked."
+    else:
+        assert len(image_objects) >= len(exporter.figures) and len(reader.outline) >= 5
+    assert annotations >= len(exporter.links), "Expected clickable references."
     report = {
         "source": exporter.source.as_posix(), "source_sha256": digest(exporter.source),
         "output": output.as_posix(), "pdf_sha256": digest(output), "pages": len(reader.pages),
@@ -338,7 +351,7 @@ def audit_pdf(output: Path, exporter: Exporter, font_name: str, build_dir: Path)
         "text_blocks_checked": len(exporter.expected), "missing_text_blocks": 0,
         "tables": exporter.tables, "figures": exporter.figures,
         "links": sorted(exporter.links), "link_annotations": annotations,
-        "public_commit": PUBLIC_COMMIT,
+        "public_commit": None if exporter.research else PUBLIC_COMMIT,
         "visual_review": "Required separately: render and inspect every page after final generation.",
     }
     (build_dir / "fidelity.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -353,6 +366,10 @@ def main():
     parser.add_argument("--build-dir", type=Path, default=Path("build/release-report"))
     parser.add_argument("--pandoc", default=os.environ.get("AQUACLIMA_PANDOC") or shutil.which("pandoc") or "pandoc")
     parser.add_argument("--font-dir", default=None)
+    parser.add_argument("--research-2", action="store_true", help="AquaClima 2.0 research report, with independent headings and local references")
+    parser.add_argument("--research-scope", help="Short scope displayed in the research PDF footer")
+    parser.add_argument("--research-date", type=date.fromisoformat, help="Date printed on the research edition")
+    parser.add_argument("--relative-link-prefix", default="", help="Prefix for relative references in a packaged research PDF")
     args = parser.parse_args()
     args.source = args.source.resolve(); args.output = args.output.resolve(); args.build_dir = args.build_dir.resolve()
     args.build_dir.mkdir(parents=True, exist_ok=True); args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -360,11 +377,18 @@ def main():
     process = subprocess.run([args.pandoc, "--from=gfm", "--to=json", str(args.source)], check=True, capture_output=True, text=True, encoding="utf-8")
     ast = json.loads(process.stdout)
     (args.build_dir / "report-ast.json").write_text(json.dumps(ast, ensure_ascii=False, indent=2), encoding="utf-8")
-    exporter = Exporter(args.source, ast)
+    exporter = Exporter(args.source, ast, research=args.research_2, relative_link_prefix=args.relative_link_prefix)
+    labels = FTL_CHROME
+    if args.research_2:
+        stamp = f"Ciclo de desenvolvimento | {args.research_date:%d/%m/%Y}" if args.research_date else RESEARCH_CHROME[1]
+        labels = (RESEARCH_CHROME[0], stamp, args.research_scope or RESEARCH_CHROME[-1])
+    chrome = partial(page_chrome, labels=labels)
+    title = "AquaClima 2.0 - relatório científico" if args.research_2 else "AquaClima: monitoramento espectral reproduzível de áreas agrícolas irrigadas"
+    subject = "Ciclo experimental 2.0 - edição de desenvolvimento" if args.research_2 else f"Relatório final FTL - main {PUBLIC_COMMIT}"
     document = Report(str(args.output), pagesize=A4, rightMargin=MARGIN, leftMargin=MARGIN, topMargin=21 * mm, bottomMargin=21 * mm,
-                      title="AquaClima: monitoramento espectral reproduzível de áreas agrícolas irrigadas", author="Randerson Sousa de Sá Nunes", subject=f"Relatório final FTL - main {PUBLIC_COMMIT}")
-    document.build(exporter.blocks(ast["blocks"]), onFirstPage=page_chrome, onLaterPages=page_chrome)
-    report = audit_pdf(args.output, exporter, font_name, args.build_dir)
+                      title=title, author="Randerson Sousa de Sá Nunes", subject=subject)
+    document.build(exporter.blocks(ast["blocks"]), onFirstPage=chrome, onLaterPages=chrome)
+    report = audit_pdf(args.output, exporter, font_name, args.build_dir, labels)
     print(json.dumps({"pages": report["pages"], "text_blocks": report["text_blocks_checked"], "tables": len(report["tables"]), "figures": len(report["figures"]), "pdf_sha256": report["pdf_sha256"], "source_sha256": report["source_sha256"], "font_directory": font_dir}, ensure_ascii=False))
 
 

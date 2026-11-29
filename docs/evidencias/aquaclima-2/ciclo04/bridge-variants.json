@@ -1,0 +1,81 @@
+{
+  "safe": "S2B_MSIL2A_20231215T132229_N0510_R038_T23KKA_20231215T142236.SAFE",
+  "baseline": "05.10",
+  "tile": "23KKA",
+  "matches": false,
+  "product_calibration": {
+    "contract": "pc-safe-boa-v1",
+    "product_uri": "S2B_MSIL2A_20231215T132229_N0510_R038_T23KKA_20231220T002906.SAFE",
+    "processing_baseline": "05.10",
+    "formula": "reflectance=(DN+BOA_ADD_OFFSET)/BOA_QUANTIFICATION_VALUE",
+    "quantification_value": 10000.0,
+    "special_values": {
+      "NODATA": 0,
+      "SATURATED": 65535
+    },
+    "offset_policy": "explicit_safe_band_offsets",
+    "bands": {
+      "red": {
+        "band_id": "3",
+        "scale": 0.0001,
+        "offset_dn": -1000.0,
+        "offset": -0.1
+      },
+      "nir": {
+        "band_id": "7",
+        "scale": 0.0001,
+        "offset_dn": -1000.0,
+        "offset": -0.1
+      },
+      "swir16": {
+        "band_id": "11",
+        "scale": 0.0001,
+        "offset_dn": -1000.0,
+        "offset": -0.1
+      }
+    },
+    "xml_source": "https://sentinel2l2a01.blob.core.windows.net/sentinel2-l2/23/K/KA/2023/12/15/S2B_MSIL2A_20231215T132229_N0510_R038_T23KKA_20231220T002906.SAFE/MTD_MSIL2A.xml",
+    "xml_path": "recovery/metadata/planetary/S2B_MSIL2A_20231215T132229_N0510_R038_T23KKA_20231220T002906.xml",
+    "xml_sha256": "67660de842bac8cf20f60adecb5597a91009a628e58f3c90c329a334926d263e",
+    "native_stac_item_id": "S2B_MSIL2A_20231215T132229_R038_T23KKA_20231220T002906",
+    "provider": "Microsoft Planetary Computer",
+    "dn_semantics": "native_SAFE_DN_preserved_in_PC_COG"
+  },
+  "comparisons": [
+    {
+      "pivot_id": "7036",
+      "group": "sao-marcos-grupo-03",
+      "pivots_sha256": "63f05d0d89d5f4667a26a79880df90bc09656ed7c47b3444ea92aa61aa165d8a",
+      "c1_batch_sha256": "45878bbe92ae5a257754fd2aa5bcbd08e627f52bd49d5d393d334bc827f031e2",
+      "bands": {
+        "red": {
+          "pixels": 7482,
+          "different_dn": 6859,
+          "c1_sha256": "bb4226b17d3a8e8b58936102fae5d23a9d93a8926680e3085e302f833f3fae10",
+          "pc_sha256": "f9c03c9cdea3d9d11c3ef65002a2445c0cd236c8948df7631ea5fe3b9cc777de"
+        },
+        "nir": {
+          "pixels": 7482,
+          "different_dn": 7127,
+          "c1_sha256": "5273c7ebffa2bb2273586d4c405f5809ddd04b791c6a05277ba0e96be5e75ee7",
+          "pc_sha256": "d754c47a0db125f1b46976dea883e9ba42ae0d6786360fd39179cb2eeeb4d083"
+        },
+        "swir16": {
+          "pixels": 2070,
+          "different_dn": 1882,
+          "c1_sha256": "a16c356495bfaaa35662c7e72a1a877b6ee3705f12fd14afd85ca04f9ad42333",
+          "pc_sha256": "6868f08e316402eb45edb41eb11827d0ca2fc72aff92fc710ac0d074eb9bbb25"
+        },
+        "scl": {
+          "pixels": 2070,
+          "different_dn": 0,
+          "c1_sha256": "5cc4b98765d176a9a843c49e21489592e63677a65ef53770ebc3d9a1177c25cc",
+          "pc_sha256": "f329319fb7c4e1c3a69f381633a87798b400cd67ce18c5fe128990582699f2de"
+        }
+      }
+    }
+  ],
+  "pc_safe": "S2B_MSIL2A_20231215T132229_N0510_R038_T23KKA_20231220T002906.SAFE",
+  "same_safe": false,
+  "comparison_scope": "Mesmo evento, edição distinta. Comparação diagnóstica sem autorização de equivalência."
+}

@@ -110,6 +110,51 @@ function empty(container) {
   container.replaceChildren(html('p', 'Nenhum mês disponível no período selecionado.', 'ac-empty'));
 }
 
+export function renderExperimentSeries(container, rows, indexLabel) {
+  observeSize(container, () => renderExperimentSeries(container, rows, indexLabel));
+  if (!rows.length) { empty(container); return; }
+  const { svg, tooltip, layout } = shell(container, `${indexLabel}: mediana observada e previsão retrospectiva`, 262);
+  const x = i => layout.left + (i + .5) * layout.plotWidth / rows.length;
+  const largest = Math.max(1, ...rows.flatMap(row => [Math.abs(row.observed ?? 0), Math.abs(row.predicted ?? 0)]));
+  const limit = Math.ceil(largest * 2) / 2;
+  const y = value => 24 + (limit - value) / (2 * limit) * 200;
+  axes(svg, rows, y, [-limit, -limit / 2, 0, limit / 2, limit], value => fmt(value, 2), layout, `${indexLabel} · adimensional`);
+  for (const [field, color, dash, label] of [['predicted', '#8b5720', '5 4', 'Estimativa'], ['observed', '#16675e', '', 'Observado']]) {
+    rows.forEach((row, i) => {
+      const value = row[field];
+      if (value == null) return;
+      if (i > 0 && rows[i - 1][field] != null) {
+        svg.append(ns('line', { x1: x(i - 1), x2: x(i), y1: y(rows[i - 1][field]), y2: y(value),
+          stroke: color, 'stroke-width': 2, 'stroke-dasharray': dash }));
+      }
+      const point = ns('circle', { cx: x(i), cy: y(value), r: 4, fill: field === 'observed' ? color : 'white', stroke: color, 'stroke-width': 2 });
+      pointInfo(point, `${monthName(row.month)} · ${label} ${fmt(value, 4)}`, tooltip, container);
+      svg.append(point);
+    });
+  }
+}
+
+export function renderTemperature(container, rows) {
+  observeSize(container, () => renderTemperature(container, rows));
+  if (!rows.length) { empty(container); return; }
+  const { svg, tooltip, layout } = shell(container, 'Temperatura mensal do ar a 2 m em célula MERRA-2', 240);
+  const values = rows.map(row => row.temperature_c).filter(Number.isFinite);
+  if (!values.length) { empty(container); return; }
+  const low = Math.floor(Math.min(...values) / 5) * 5 - 5, high = Math.ceil(Math.max(...values) / 5) * 5 + 5;
+  const x = i => layout.left + (i + .5) * layout.plotWidth / rows.length;
+  const y = value => 24 + (high - value) / (high - low) * 173;
+  const ticks = Array.from({ length: (high - low) / 5 + 1 }, (_, i) => low + 5 * i);
+  axes(svg, rows, y, ticks, value => fmt(value, 0), layout, 'Temperatura · °C');
+  rows.forEach((row, i) => {
+    if (row.temperature_c == null) return;
+    if (i && rows[i - 1].temperature_c != null) svg.append(ns('line', { x1: x(i - 1), x2: x(i), y1: y(rows[i - 1].temperature_c),
+      y2: y(row.temperature_c), stroke: '#9f5428', 'stroke-width': 2 }));
+    const point = ns('circle', { cx: x(i), cy: y(row.temperature_c), r: 3, fill: '#9f5428' });
+    pointInfo(point, `${monthName(row.month)} · ${fmt(row.temperature_c, 1)} °C`, tooltip, container);
+    svg.append(point);
+  });
+}
+
 export function renderSeries(container, rows, target, observations = [], quality = []) {
   observeSize(container, () => renderSeries(container, rows, target, observations, quality));
   if (!rows.length) { empty(container); return; }

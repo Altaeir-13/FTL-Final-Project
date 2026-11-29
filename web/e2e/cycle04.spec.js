@@ -1,0 +1,123 @@
+import { expect, test } from '@playwright/test';
+import { readFile } from 'node:fs/promises';
+
+test.beforeEach(async ({ context }, info) => {
+  const origin = new URL(info.project.use.baseURL).origin;
+  await context.route('**/*',route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
+});
+
+test('Cycle 04 validates lazy science, mobile navigation, comparison and standalone evidence', async ({ page }, info) => {
+  const outside = [];
+  const transfers = [];
+  page.on('request', request => {
+    const url = new URL(request.url());
+    if (url.protocol.startsWith('http') && url.hostname !== '127.0.0.1') outside.push(url.href);
+    transfers.push(url.pathname);
+  });
+  await page.setViewportSize({width:390,height:844});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('./?lab_period=2025&lab_pivot=8087#laboratorio');
+  await expect(page.locator('#lab-summary')).toBeVisible();
+  expect(transfers.filter(url => url.includes('/cycle04/'))).toHaveLength(0);
+  const panel = page.locator('#lab-cycle04');
+  await panel.locator('summary').first().press('Enter');
+  await expect(panel.getByRole('table',{name:'Cobertura antes e depois da recuperação'})).toContainText('71');
+  await panel.getByRole('button',{name:'Modelos',exact:true}).press('Enter');
+  await expect(panel.getByRole('table',{name:'Métricas em observações comuns'})).toContainText('Random Forest');
+  await panel.getByLabel('Protocolo',{exact:true}).selectOption('D_unseen_cell_and_year');
+  await expect(panel.getByLabel('Protocolo',{exact:true})).toHaveValue('D_unseen_cell_and_year');
+  await expect(panel.getByText(/de 26 partições ajustadas/)).toBeVisible();
+  const metrics = page.waitForEvent('download');
+  await panel.getByRole('button',{name:'CSV do contraste'}).click();
+  expect(await readFile(await (await metrics).path(),'utf8')).toContain('D_unseen_cell_and_year');
+  expect(transfers.some(url => url.endsWith('-rgb.png') && url.includes('/cycle04/'))).toBe(false);
+  await panel.getByRole('button',{name:'Centro orbital',exact:true}).press('Enter');
+  await expect(panel.getByRole('heading',{name:'Comparação orbital · ANA 8087'})).toBeVisible();
+  const newer = panel.getByRole('img',{name:'NDVI, ANA 8087, 2026-10-10'});
+  await expect.poll(() => newer.evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
+  await panel.getByRole('slider',{name:'Divisão orbital entre datas'}).press('ArrowRight');
+  await expect(newer).toHaveCSS('clip-path','inset(0px 0px 0px 51%)');
+  const sheet = page.waitForEvent('download');
+  await panel.getByRole('button',{name:'Baixar ficha orbital de 2026'}).click();
+  const html = await readFile(await (await sheet).path(),'utf8');
+  expect(html).toContain('2026-07-07');
+  expect(html).toContain('2026-10-10');
+  expect(html).toContain('data:image/png;base64,');
+  expect(html).toContain('Mediana histórica');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(391);
+  expect(outside).toEqual([]);
+  await panel.getByRole('heading',{name:'Comparação orbital · ANA 8087'}).evaluate(element => element.scrollIntoView({block:'center'}));
+  await page.screenshot({path:info.outputPath('ciclo04-mobile-centro-orbital.png')});
+});
+
+test('Cycle 04 keeps each source bound to the selected pivot through the guided route', async ({ page }) => {
+  await page.goto('./?lab_period=2025&lab_pivot=12910#laboratorio');
+  const panel = page.locator('#lab-cycle04');
+  await panel.locator('summary').first().click();
+  await panel.getByRole('button',{name:'Centro orbital',exact:true}).click();
+  await expect(panel.getByRole('heading',{name:'Evidências orbitais · ANA 12910'})).toBeVisible();
+  await expect(panel.getByRole('img',{name:/NDVI, ANA 8087/})).toHaveCount(0);
+  await panel.getByRole('button',{name:'Cobertura',exact:true}).click();
+  await panel.getByRole('button',{name:'Explorar o caso ANA 8087'}).click();
+  await expect(page.locator('#lab-pivot-select')).toHaveValue('8087');
+  await expect(panel.getByRole('heading',{name:'Observatório experimental de 2026'})).toBeVisible();
+  await panel.getByRole('button',{name:'Comparar julho e outubro no centro orbital'}).click();
+  await expect(panel.getByRole('heading',{name:'Comparação orbital · ANA 8087'})).toBeVisible();
+  await panel.getByRole('button',{name:'Sentinel-1',exact:true}).click();
+  await expect(panel.getByRole('table',{name:/Sentinel-1C · ANA 8087/})).toContainText('2025-07-06');
+  await expect(panel.getByRole('heading',{name:'Piloto Sentinel-1 RTC · 2025'})).toBeVisible();
+});
+
+test('shared investigation restores its orbital controls and verifies the scientific edition', async ({ page }) => {
+  await page.goto('./?lab_period=2025&lab_pivot=8087#laboratorio');
+  const panel = page.locator('#lab-cycle04');
+  await panel.locator('summary').first().click();
+  await panel.getByRole('button',{name:'Centro orbital',exact:true}).click();
+  await panel.getByLabel('Camada orbital').selectOption('ndmi');
+  await expect(panel.getByRole('img',{name:'NDMI, ANA 8087, 2026-10-10'})).toBeVisible();
+  await panel.getByRole('slider',{name:'Divisão orbital entre datas'}).press('ArrowRight');
+  const shared = await panel.getByRole('link',{name:'Link deste recorte'}).getAttribute('href');
+  const address = new URL(shared);
+  expect(address.searchParams.get('lab04_revision')).toMatch(/^[a-f0-9]{64}$/);
+  await page.goto(shared);
+  await expect(panel.getByRole('heading',{name:'Comparação orbital · ANA 8087'})).toBeVisible();
+  await expect(panel.getByLabel('Camada orbital')).toHaveValue('ndmi');
+  await expect(panel.getByRole('slider',{name:'Divisão orbital entre datas'})).toHaveValue('51');
+  address.searchParams.set('lab04_revision','0'.repeat(64));
+  await page.goto(address.href);
+  await expect(panel.getByRole('alert')).toContainText('outra edição científica');
+  await expect(panel.getByRole('img')).toHaveCount(0);
+  await panel.getByRole('link',{name:'Abrir o recorte na edição disponível'}).click();
+  await expect(panel.getByRole('heading',{name:'Comparação orbital · ANA 8087'})).toBeVisible();
+});
+
+test('Cycle 04 opens a real anomaly investigation and preserves the 2026 cut and old edition', async ({ page }, info) => {
+  await page.goto('./?lab_period=2025&lab_pivot=12910#laboratorio');
+  const panel = page.locator('#lab-cycle04');
+  await panel.locator('summary').first().click();
+  await panel.getByRole('button',{name:'Anomalias',exact:true}).click();
+  await expect(panel.getByRole('table',{name:'Suporte e sinalizações'})).toContainText('678');
+  const example = panel.locator('[data-c04-demo]').first();
+  await expect(example).toBeVisible();
+  await example.press('Enter');
+  const pivot = await panel.getByLabel('Pivô da investigação').inputValue();
+  await expect(panel.locator('[data-c04-map] [role=button][aria-pressed=true]')).toHaveAttribute('aria-label',new RegExp(`ANA ${pivot}`));
+  const sheet = page.waitForEvent('download');
+  await panel.getByRole('button',{name:'Baixar ficha de resíduos'}).click();
+  const contents = await readFile(await (await sheet).path(),'utf8');
+  expect(contents).toContain(`ANA ${pivot}`);
+  expect(contents).toContain('SHA-256');
+  await panel.screenshot({path:info.outputPath('ciclo04-investigacao.png')});
+  await panel.getByRole('button',{name:'Apenas harmônica · ANA 16708'}).click();
+  await expect(panel.getByRole('heading',{name:'ANA 16708 · 2025-05'})).toBeVisible();
+  await panel.getByText('Critérios e abstenções de ANA 16708',{exact:true}).click();
+  await expect(panel.getByRole('table',{name:'Limites e evidência por modelo'})).toContainText('Ridge com chuva');
+  await panel.getByRole('button',{name:`Concordantes · ANA ${pivot}`}).click();
+  await panel.getByRole('button',{name:'Ver no mapa do laboratório'}).click();
+  await expect(page.locator('#lab-pivot-select')).toHaveValue(pivot);
+  await panel.getByRole('button',{name:'Observatório',exact:true}).click();
+  await expect(panel.getByRole('table',{name:'Cobertura de São Marcos'}).getByRole('rowheader',{name:'2026-11'})).toBeVisible();
+  await expect(panel.getByRole('rowheader',{name:'2026-12'})).toHaveCount(0);
+  await page.locator('#lab-cycle03 summary').first().click();
+  await expect(page.locator('#lab-cycle03').getByRole('table',{name:'Cobertura histórica por ano'})).toBeVisible();
+});

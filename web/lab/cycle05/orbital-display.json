@@ -1,0 +1,20 @@
+{
+  "ndvi": {
+    "below": 1246,
+    "above": 0,
+    "min": -0.5848424434661865,
+    "max": -0.29217302799224854,
+    "common_pixels": 1327,
+    "asset": "8087-delta-ndvi-extended.png",
+    "limit": 0.6
+  },
+  "ndmi": {
+    "below": 46,
+    "above": 0,
+    "min": -0.5049615502357483,
+    "max": -0.21306493878364563,
+    "common_pixels": 1327,
+    "asset": "8087-delta-ndmi-extended.png",
+    "limit": 0.6
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": "sao-marcos-elastic-net-development-v1",
+  "development_protocol_sha256": "402c20b1fe66b7f6bd648b9dbd13e718c1e2bd8982965deed2e41523a7636b0a",
+  "l1_penalty": 0.25,
+  "l2_penalty": 0.75,
+  "solver_tolerance": 1e-10,
+  "solver_max_iterations": 3000,
+  "scope": "development in 2022–2024 only. Fixed regularization contrast versus the same Ridge design and identical support, with no 2025 or 2026 input"
+}

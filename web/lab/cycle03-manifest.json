@@ -1,0 +1,65 @@
+{
+  "contract": "aquaclima-cycle03-v1",
+  "files": {
+    "8087-2025-07-02-rgb.png": {
+      "bytes": 2333,
+      "sha256": "ba801e63f3b30e1eb19e9e997e875a55111d492f9dd279e804b37ff93ab266ad"
+    },
+    "8087-2025-07-22-rgb.png": {
+      "bytes": 2469,
+      "sha256": "49b8f56b25ca44f453b7bb3cb7b865ee5564e2e371450bd75829ffecb8221dc2"
+    },
+    "17373-2025-03-04-rgb.png": {
+      "bytes": 1275,
+      "sha256": "fbd476b2904a17384fa2ce8a91ffef5994173963d390328c9f15ef84ad46988a"
+    },
+    "17373-2025-04-03-rgb.png": {
+      "bytes": 1571,
+      "sha256": "c685f2b7f5ba351d264708dbf5468348630f4584399f0f9ba06bdf36331d38d6"
+    },
+    "12910-2024-02-28-rgb.png": {
+      "bytes": 3311,
+      "sha256": "8f98c775b8ae2a0f38355d8848c68064f32898f1d7f8b0237c49470605d63c07"
+    },
+    "12910-2024-03-19-rgb.png": {
+      "bytes": 3245,
+      "sha256": "ed6e35439701a1c3c815f0b9ad844a38f5ce8805f12e679b700737af4eff85b8"
+    },
+    "12910-2024-02-28-ndvi.png": {
+      "bytes": 3353,
+      "sha256": "7a25eb37ce9fa46e6e3048105590abf842ea5e2d2afdd2cbaee3d29d132613bc"
+    },
+    "12910-2024-03-19-ndvi.png": {
+      "bytes": 2295,
+      "sha256": "7bc91baa87b3091d0c72fed637ba4b2fbf89a033ff357e273eba16f9f4791798"
+    },
+    "12910-delta-ndvi.png": {
+      "bytes": 786,
+      "sha256": "63c0f8afd208928f55404af6ad87967259eaf10f8688a5bbb703458fb0156bd2"
+    },
+    "12910-2024-02-28-ndmi.png": {
+      "bytes": 2701,
+      "sha256": "cdbd8239690f3f36e1eb38141cca3f462d55631fab74490dcf5f748f1163cfe2"
+    },
+    "12910-2024-03-19-ndmi.png": {
+      "bytes": 2946,
+      "sha256": "72dceb0a595e632a9ca0980a827d1ff34c08247b27e6f49cb493102fdc63183d"
+    },
+    "12910-delta-ndmi.png": {
+      "bytes": 807,
+      "sha256": "dd46b5e8a86ce5b2c173678ad435471929c3bca36407fae684c6627a0531f5c9"
+    },
+    "12910-2024-02-28-false_colour.png": {
+      "bytes": 3541,
+      "sha256": "b40fbd1281ccb03f7e08bce91c2e05768615e4659fa2451c757ebd57ed16e22a"
+    },
+    "12910-2024-03-19-false_colour.png": {
+      "bytes": 3580,
+      "sha256": "5d9eb7a012273815b964720536a53737e0830e611c1be636dd3b6847aa9bcb16"
+    },
+    "cycle03.json": {
+      "bytes": 4238878,
+      "sha256": "4ac3b7e7909fbcc81cc0eaef502ee667e7d6fdd6b2c4ec1fb87d6c7a8ca77a09"
+    }
+  }
+}

@@ -10,6 +10,8 @@ import { mountTerritorialOverview } from './territorial-overview.js';
 import { mountDemoMode } from './demo-mode.js';
 import './territorial-overview.css';
 import './demo-mode.css';
+import './laboratory.css';
+import { productHeader, productOverview, mountProduct } from './product.js';
 import mark from './mark.svg';
 
 const icons = {
@@ -40,31 +42,15 @@ if (state.from > state.to) [state.from,state.to] = ['2022-01','2024-12'];
 
 function shell() {
   $('app').innerHTML = `
-    <aside class="sidebar">
-      <a class="brand" href="#estudos" aria-label="AquaClima início"><img src="${mark}" alt=""/><span>AquaClima<small>OBSERVATÓRIO ESPECTRAL</small></span></a>
-      <div class="project-label">WORKSPACE DE PESQUISA</div>
-      <nav aria-label="Navegação principal">
-        <a class="nav-link" href="#territorio">${icon('map')}<span>Visão territorial</span></a>
-        <a class="nav-link" href="#estudos">${icon('layers')}<span>Estudos de caso</span></a>
-        <a class="nav-link" href="#investigacao">${icon('activity')}<span>Investigação espectral</span></a>
-        <a class="nav-link active" href="#explorar">${icon('map')}<span>Explorar pivôs</span><span class="nav-count">05</span></a>
-        <a class="nav-link" href="#series">${icon('chart')}<span>Séries temporais</span></a>
-        <a class="nav-link" href="#cobertura">${icon('grid')}<span>Cobertura e qualidade</span></a>
-        <a class="nav-link" href="#mudancas">${icon('activity')}<span>Mudanças espectrais</span></a>
-        <a class="nav-link" href="#modelos">${icon('flask')}<span>Modelos e avaliação</span></a>
-        <a class="nav-link" href="#metodologia">${icon('book')}<span>Metodologia</span></a>
-      </nav>
-      <div class="sidebar-study"><span class="eyebrow">ÁREA DE ESTUDO</span><strong>Paracatu, MG</strong><span>Bacia do rio São Marcos</span><div class="study-coordinates">17,5° S &nbsp; 47,1° O</div><span class="study-tag">Cerrado brasileiro</span></div>
-      <div class="sidebar-bottom"><div class="science-dot"></div><span>Pesquisa científica<small>5 pivôs de demonstração · Capstone</small></span></div>
-    </aside>
-    <div class="workspace">
-      <header class="topbar"><span class="breadcrumb">AquaClima <span>/</span> <b>Investigação</b></span><span class="topbar-status">${icon('check')} Base científica congelada <span class="version-label">v1.1</span></span></header>
-      <main id="main">
-        <section class="territorial-hero"><div><span class="eyebrow">AQUACLIMA · CIÊNCIA ABERTA PARA OS TERRITÓRIOS</span><h1>Acompanhar a vegetação.<br/>Compreender os limites da evidência.</h1><p>Áreas irrigadas mudam ao longo do tempo. O AquaClima combina satélites, polígonos oficiais e precipitação para investigar essas mudanças, com qualidade e proveniência verificáveis.</p><p class="territorial-origin">De Paracatu, onde o pipeline foi desenvolvido e avaliado, à investigação no Maranhão e no Piauí, motivada pelo vínculo do pesquisador com Caxias, MA.</p></div><aside class="ods-context" aria-label="Relação com os Objetivos de Desenvolvimento Sustentável"><span class="eyebrow">CONTRIBUIÇÃO CIENTÍFICA AOS ODS</span><div><span class="ods-number">06</span><p><strong>Água potável e saneamento</strong><span>Evidências para estudar a vegetação irrigada; consumo e economia de água não foram medidos.</span></p></div><div><span class="ods-number">13</span><p><strong>Ação contra a mudança global do clima</strong><span>Contexto de precipitação e transparência das observações para pesquisas de adaptação.</span></p></div><p class="ods-secondary">ODS 2 e 9: pesquisa aplicada à agricultura e infraestrutura de dados aberta. Perspectiva futura de inteligência hídrica.</p></aside></section>
-        <p class="demo-start"><button id="start-demo" class="primary-button" disabled>Iniciar demonstração</button> <span>FTL · cinco passos no WebGIS real · controle manual</span></p>
+    ${productHeader(icon)}
+    <div class="workspace cycle05-shell">
+      <main id="main" tabindex="-1">
+        ${productOverview(icon)}
+        <section class="product-method" id="acervo"><h2>Acervo dos estudos anteriores</h2><p>Compare as observações e os protocolos publicados em Paracatu e no primeiro piloto de Guadalupe.</p><div class="product-actions"><a href="#estudos">Estudos de caso</a><a href="#investigacao">Comparação de duas datas</a><a href="#explorar">Explorar pivôs de Paracatu</a><a href="#cobertura">Cobertura e qualidade</a><a href="#modelos">Modelos e avaliação</a><button id="start-demo" type="button" disabled>Demonstração do acervo</button></div></section>
         <section id="territorio" aria-label="Visão territorial do Brasil"></section>
         <section id="estudos" class="studies-section" aria-labelledby="studies-title"><p class="regional-loading" role="status">Carregando catálogo independente de estudos…</p></section>
         <section id="investigacao" class="investigation-section" aria-labelledby="investigation-title"><p role="status">Preparando investigação sobre os pacotes verificados…</p></section>
+        <section id="laboratorio" class="laboratory" aria-labelledby="laboratorio-title"><div class="lab-entry card"><div><h2 id="laboratorio-title">Laboratório AquaClima 2.0</h2><p>Expansão de São Marcos, avaliação de 2025 e recortes orbitais.</p></div><button type="button" id="lab-open" class="primary-button">Abrir laboratório</button><p id="lab-load-state" role="status"></p></div></section>
         <section id="explorar" class="intro"><div><div class="eyebrow">OBSERVATÓRIO DE PARACATU, MG · 2022–2024</div><h2>Um olhar sobre a vegetação irrigada.</h2><p>Explore os históricos espectrais e a qualidade das observações dos cinco pivôs do estudo concluído.</p></div><a class="secondary-button intro-link" href="#metodologia">Sobre a pesquisa ${icon('arrow')}</a></section>
         <div class="kpi-grid" aria-label="Resumo do estudo">
           <article class="kpi"><span class="kpi-icon">${icon('map')}</span><div><span>Pivôs monitorados</span><strong id="kpi-pivots">—</strong><small>Polígonos reais · ANA</small></div></article>
@@ -102,6 +88,40 @@ function methodology() {
     ['Por que uma mudança não é um diagnóstico?', 'Culturas, estágios fenológicos, colheita, manejo, qualidade das cenas e intervalos sem dados podem alterar os índices. Não há rótulos de falhas reais de irrigação nem cultura identificada. Cinco pivôs próximos e séries dependentes não sustentam generalização estatística. O ano de 2025 foi excluído do ajuste e das métricas.', 'docs/recuperacao-2022.md'],
   ];
   return items.map(([title,text,doc]) => `<details><summary>${title}<span aria-hidden="true">+</span></summary><p>${text} <a href="${repo}${doc}" target="_blank" rel="noreferrer">Documento científico ↗</a></p></details>`).join('');
+}
+
+function configureLaboratory() {
+  const root = $('laboratorio');
+  const open = $('lab-open');
+  const state = $('lab-load-state');
+  let loading, controller;
+  function show() {
+    if (loading) return loading;
+    open.disabled = true;
+    state.textContent = 'Verificando o pacote experimental…';
+    loading = import('./laboratory.js').then(({mountLaboratory}) => mountLaboratory(root,params)).then(result => {
+      controller = result;
+      return result;
+    }).catch(error => {
+      state.textContent = error.message;
+      open.disabled = false;
+      loading = undefined;
+      return null;
+    });
+    return loading;
+  }
+  open.addEventListener('click', () => { location.hash = 'laboratorio'; void show(); });
+  window.addEventListener('hashchange', () => { if (location.hash === '#laboratorio') void show(); });
+  if (location.hash === '#laboratorio') void show();
+  return {
+    getController:() => controller,
+    async open(area, selection) {
+      location.hash = 'laboratorio';
+      const target = await show();
+      if (target) await target.open(area,selection);
+      else root.scrollIntoView({block:'start',behavior:'instant'});
+    },
+  };
 }
 
 function selectPivot(id, mapSource = false) {
@@ -220,7 +240,6 @@ function bind() {
   });
   $('more-events').addEventListener('click',()=>{showingAllEvents=!showingAllEvents;renderEvents();});
   $('comparison-select').addEventListener('change',renderModels);
-  document.querySelectorAll('.nav-link').forEach(a => a.addEventListener('click',() => {document.querySelectorAll('.nav-link').forEach(n=>n.classList.toggle('active',n===a));}));
 }
 
 async function start() {
@@ -266,6 +285,17 @@ async function start() {
       location.hash='investigacao'; $('investigacao').scrollIntoView();
     } });
     configureDemo(studies);
+    const laboratory = configureLaboratory();
+    const workspace = mountProduct((area, selection) => laboratory.open(area,selection),params.toString());
+    $('start-showcase').addEventListener('click', async () => {
+      const button = $('start-showcase');
+      button.disabled = true;
+      try {
+        const { startShowcase } = await import('./showcase.js');
+        await startShowcase({button,workspace,laboratory});
+      } catch (error) { $('showcase-status').textContent = error.message; }
+      finally { button.disabled = false; }
+    });
     if (location.hash || params.get('section') === 'investigacao') requestAnimationFrame(()=>$(location.hash ? location.hash.slice(1) : 'investigacao')?.scrollIntoView());
   } catch (error) {
     $('app').innerHTML=`<main class="load-error"><img src="${mark}" alt=""/><h1>Não foi possível abrir o pacote científico.</h1><p>${esc(error.message)}</p><p>Confirme os arquivos do build e sirva a aplicação por HTTP.</p><button onclick="location.reload()">Tentar novamente</button></main>`;

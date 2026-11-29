@@ -34,7 +34,7 @@ export function createMap(container, geojson, onSelect, study = {}) {
     attributionControl: true,
     scrollWheelZoom: false,
     keyboard: true,
-    minZoom: 11,
+    minZoom: study.minZoom ?? 11,
     maxZoom: 18,
     zoomSnap: 0.25,
   });
@@ -54,10 +54,30 @@ export function createMap(container, geojson, onSelect, study = {}) {
   map.getPane('acGridLabels').style.pointerEvents = 'none';
   const graticule = L.layerGroup().addTo(map);
   const labels = L.layerGroup().addTo(map);
+  const symbols = L.layerGroup();
+  const points = new Map();
+  if (study.contextGeometry) {
+    L.geoJSON(study.contextGeometry, { interactive:false, style:{ color:'#7d9c87', fillColor:'#c0d7bd', weight:1, fillOpacity:.1 } }).addTo(map);
+  }
   const layers = new Map();
   const markers = new Map();
   const preparedPaths = new WeakSet();
   let selectedId = null;
+  const pivotStyle = feature => ({ ...normalStyle, ...study.polygonStyle?.(feature.properties.pivot_id) });
+  function layerStyle(layer, selected) {
+    const style = pivotStyle(layer.feature);
+    if (!selected) return style;
+    return study.polygonStyle ? { ...style, color: selectedStyle.color, weight: 4, fillOpacity: 0.86 } : selectedStyle;
+  }
+
+  function styleSymbol(id) {
+    const point = points.get(id);
+    if (!point) return;
+    const selected = id === selectedId, style = pivotStyle(layers.get(id).feature);
+    point.setRadius(selected ? 7 : 5.5);
+    point.setStyle({ color:selected ? '#566816' : '#254f43', fillColor:style.fillColor, fillOpacity:style.fillOpacity, weight:selected ? 3 : 1 });
+    if (selected && map.hasLayer(symbols)) point.bringToFront();
+  }
 
   function choose(pivotId) {
     const id = String(pivotId);
@@ -66,7 +86,7 @@ export function createMap(container, geojson, onSelect, study = {}) {
   }
 
   const polygons = L.geoJSON(geojson, {
-    style: normalStyle,
+    style: pivotStyle,
     onEachFeature(feature, layer) {
       const id = String(feature.properties.pivot_id);
       layers.set(id, layer);
@@ -81,7 +101,7 @@ export function createMap(container, geojson, onSelect, study = {}) {
       layer.on('mouseover', () => {
         if (id !== selectedId) layer.setStyle({ fillOpacity: 0.52 });
       });
-      layer.on('mouseout', () => layer.setStyle(id === selectedId ? selectedStyle : normalStyle));
+      layer.on('mouseout', () => layer.setStyle(layerStyle(layer, id === selectedId)));
       layer.on('add', () => {
         const path = layer.getElement();
         if (!path) return;
@@ -110,6 +130,14 @@ export function createMap(container, geojson, onSelect, study = {}) {
       keyboard: false,
     }).addTo(labels);
     markers.set(id, marker);
+    if (study.symbolBelowZoom && layer.feature.properties.map_point) {
+      const [lon, lat] = layer.feature.properties.map_point;
+      const point = L.circleMarker([lat, lon], { radius:5.5, bubblingMouseEvents:false }).addTo(symbols);
+      point.bindTooltip(textElement('strong', '', `ANA ${id}`), { direction:'top' });
+      point.on('click', () => choose(id));
+      points.set(id, point);
+      styleSymbol(id);
+    }
   }
 
   const allBounds = polygons.getBounds();
@@ -122,14 +150,17 @@ export function createMap(container, geojson, onSelect, study = {}) {
   function select(pivotId) {
     const id = String(pivotId);
     if (!layers.has(id)) return;
+    const focused = document.activeElement;
     selectedId = id;
     for (const [key, layer] of layers) {
       const selected = key === id;
-      layer.setStyle(selected ? selectedStyle : normalStyle);
+      layer.setStyle(layerStyle(layer, selected));
       layer.getElement()?.setAttribute('aria-pressed', String(selected));
       markers.get(key)?.getElement()?.classList.toggle('ac-map-label-selected', selected);
       if (selected) layer.bringToFront();
+      styleSymbol(key);
     }
+    if (focused !== document.activeElement && container.contains(focused)) focused.focus({preventScroll:true});
     const center = layers.get(id).getBounds().getCenter();
     if (!map.getBounds().pad(-0.14).contains(center)) map.panTo(center, { animate: false });
   }
@@ -158,7 +189,7 @@ export function createMap(container, geojson, onSelect, study = {}) {
 
   control('bottomleft', 'ac-map-legend', element => {
     const line = document.createElement('div');
-    line.append(textElement('i', 'ac-map-swatch', ''), textElement('span', '', 'Pivôs ANA'));
+    line.append(textElement('i', 'ac-map-swatch', ''), textElement('span', '', study.legendLabel || 'Pivôs ANA'));
     const selected = document.createElement('div');
     selected.append(textElement('i', 'ac-map-swatch ac-map-swatch-selected', ''), textElement('span', '', 'Selecionado'));
     const toggleLabel = document.createElement('label');
@@ -169,6 +200,7 @@ export function createMap(container, geojson, onSelect, study = {}) {
     toggle.addEventListener('change', () => {
       if (toggle.checked) { polygons.addTo(map); labels.addTo(map); }
       else { map.removeLayer(polygons); map.removeLayer(labels); }
+      updateSymbols();
     });
     toggleLabel.append(toggle, textElement('span', '', 'Exibir polígonos'));
     element.append(line, selected, toggleLabel);
@@ -204,7 +236,19 @@ export function createMap(container, geojson, onSelect, study = {}) {
     }
   }
   map.on('moveend zoomend resize', drawGraticule);
+  function updateSymbols() {
+    if (!study.symbolBelowZoom) return;
+    if (map.hasLayer(polygons) && map.getZoom() < study.symbolBelowZoom) symbols.addTo(map);
+    else map.removeLayer(symbols);
+  }
+  if (study.symbolBelowZoom) map.on('zoomend', updateSymbols);
+  if (study.labelMinZoom) {
+    const showLabels = () => container.classList.toggle('ac-map-labels-hidden', map.getZoom() < study.labelMinZoom);
+    map.on('zoomend', showLabels);
+    map.whenReady(showLabels);
+  }
   fitAll();
+  updateSymbols();
   drawGraticule();
   const observer = new ResizeObserver(() => map.invalidateSize({ animate: false }));
   observer.observe(container);
@@ -212,6 +256,12 @@ export function createMap(container, geojson, onSelect, study = {}) {
   return {
     select,
     fitAll,
+    refreshStyles() {
+      for (const [key, layer] of layers) {
+        layer.setStyle(layerStyle(layer, key === selectedId));
+        styleSymbol(key);
+      }
+    },
     getView() { const center = map.getCenter(); return { lat:center.lat, lng:center.lng, zoom:map.getZoom(), polygonsVisible:map.hasLayer(polygons) }; },
     setView(view) {
       if (!view) return;

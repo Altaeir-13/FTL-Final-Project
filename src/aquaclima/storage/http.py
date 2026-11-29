@@ -8,9 +8,11 @@ import re
 import shutil
 import tempfile
 import time
+from collections import OrderedDict
 from datetime import UTC, datetime
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from threading import Lock
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 import requests
@@ -122,6 +124,37 @@ def retry_delay(retry_after: str | None, attempt: int) -> float:
     return min(30, 2 ** attempt)
 
 
+class PublicRangeCache:
+    """Bounded in-process reuse for verified blocks of a public, strongly tagged object."""
+
+    def __init__(self, max_bytes: int):
+        if max_bytes <= 0:
+            raise ValueError("O cache de intervalos requer um limite positivo")
+        self.max_bytes = max_bytes
+        self.bytes = 0
+        self._lock = Lock()
+        self._blocks: OrderedDict[tuple[str, str, int, int], bytes] = OrderedDict()
+
+    def get(self, key: tuple[str, str, int, int]) -> bytes | None:
+        with self._lock:
+            data = self._blocks.get(key)
+            if data is not None:
+                self._blocks.move_to_end(key)
+            return data
+
+    def store(self, key: tuple[str, str, int, int], data: bytes) -> None:
+        if len(data) > self.max_bytes:
+            return
+        with self._lock:
+            previous = self._blocks.pop(key, b"")
+            self.bytes -= len(previous)
+            while self.bytes + len(data) > self.max_bytes:
+                _, evicted = self._blocks.popitem(last=False)
+                self.bytes -= len(evicted)
+            self._blocks[key] = data
+            self.bytes += len(data)
+
+
 class HttpClient:
     def __init__(
         self,
@@ -133,6 +166,7 @@ class HttpClient:
         attempts: int = 4,
         timeout: tuple[float, float] = (10, 45),
         session: requests.Session | None = None,
+        range_cache: PublicRangeCache | None = None,
     ):
         self.ledger = Path(ledger).resolve()
         self.ledger.parent.mkdir(parents=True, exist_ok=True)
@@ -145,6 +179,8 @@ class HttpClient:
         self.session = session if session is not None else requests.Session()
         self.session.headers.update({"Accept-Encoding": "identity", "User-Agent": "AquaClima/0.1"})
         self.transferred = self.stored = self.downloads = 0
+        self.range_cache = range_cache
+        self.range_cache_bytes = self.range_cache_hits = 0
         self.failures = []
         self._last_chirps_request = None
         self.files = {
@@ -345,6 +381,18 @@ class HttpClient:
     def range_bytes(self, url, start: int, stop: int, *, etag: str | None = None) -> bytes:
         if start < 0 or stop <= start:
             raise ValueError("Intervalo HTTP inválido")
+        cache_key = None
+        cache = self.range_cache
+        if cache is not None and etag and re.fullmatch(r'"[^"\r\n]+"', etag):
+            parts = urlsplit(url)
+            if parts.scheme == "https" and not (parts.query or parts.fragment or parts.username or parts.password):
+                cache_key = (url, etag, start, stop)
+                cached = cache.get(cache_key)
+                if cached is not None:
+                    self.range_cache_hits += 1
+                    self.range_cache_bytes += len(cached)
+                    self._log("range_cache", url=url, etag=etag, range=f"bytes={start}-{stop - 1}", bytes=len(cached))
+                    return cached
         self._reserve_transfer(stop - start)
         headers = {"Range": f"bytes={start}-{stop - 1}"}
         if etag and not etag.startswith("W/"):
@@ -361,7 +409,10 @@ class HttpClient:
                 raise AcquisitionError(f"ETag mudou durante leitura de {url}", status_code=206)
             return self._body(response, expected=stop - start, max_body=stop - start)
 
-        return self._request("GET", url, consume, headers=headers)
+        data = self._request("GET", url, consume, headers=headers)
+        if cache is not None and cache_key is not None:
+            cache.store(cache_key, data)
+        return data
 
     def download(self, url, path: Path, *, validate=None) -> Path:
         if self.is_verified(path, source=url):

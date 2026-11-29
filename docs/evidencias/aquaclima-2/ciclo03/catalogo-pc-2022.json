@@ -1,0 +1,14 @@
+{
+  "catalog_sha256": "ba7b9566c7155d1e36fa725a2a163a2b2e15b8da78d0d0fd2ea904a1fde410cb",
+  "validated_baselines": [
+    "05.10"
+  ],
+  "audit_sha256": "5c90b29fbc920fbc41ff33d27857acd7c3fc64932e4a766870fe2bae506ea124",
+  "native_counts": {
+    "04.00": 2,
+    "03.00": 10
+  },
+  "calibrated": null,
+  "http_requests": 1,
+  "http_bytes": 187085
+}

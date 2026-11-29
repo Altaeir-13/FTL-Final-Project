@@ -1,0 +1,14 @@
+{
+  "version": "sao-marcos-development-lab-v1",
+  "development_years": [2022, 2023, 2024],
+  "temporal_evaluation_year": 2024,
+  "ridge_alpha": 1.0,
+  "minimum_training_cells": 3,
+  "minimum_training_cell_months": 18,
+  "minimum_training_calendar_months": 8,
+  "rain_nominal_lag_months": 2,
+  "temperature_nominal_lag_months": 6,
+  "weighting": "one unit per CHIRPS cell and month, distributed equally among eligible pivots",
+  "evaluation": "retrospective development only, with 2025 and 2026 excluded",
+  "paired_uncertainty": {"minimum_cells": 8, "minimum_quarters": 8, "resamples": 1000, "seed": 20261127}
+}

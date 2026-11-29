@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 56" role="img" aria-label="AquaClima 2.0">
+  <rect width="248" height="56" rx="7" fill="#102f3b"/>
+  <g transform="translate(4 4)">
+    <rect width="48" height="48" rx="9" fill="#173f4b"/>
+    <path d="M8 18v-7h7m18 0h7v7m0 12v7h-7m-18 0H8v-7" fill="none" stroke="#96d8d7" stroke-width="1.5"/>
+    <circle cx="24" cy="24" r="12" fill="none" stroke="#eaf5f4" stroke-width="1.5"/>
+    <path d="M24 24V12a12 12 0 0 1 12 12z" fill="#96d8d7"/>
+    <path d="M11 31c7 2 9-7 17-6l9 1" fill="none" stroke="#eaf5f4" stroke-width="1.5"/>
+  </g>
+  <text x="63" y="36" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#ffffff">AquaClima</text>
+  <text x="211" y="34" font-family="Consolas,monospace" font-size="15" font-weight="700" fill="#97d6d9">2.0</text>
+</svg>

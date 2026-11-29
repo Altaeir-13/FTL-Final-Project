@@ -1,0 +1,459 @@
+{
+  "arquivos": 284,
+  "webgis_sha256": "78e7f0d3f349c0401e7a55795fa53d9a5f6331ce47f010133941841b066c5cfa",
+  "inventario_sha256": "1a4ece4a22105475c314c159dd5fbbb062a4e50e028e28a16a2e1d8a1fab51b1",
+  "zip_sha256": "167c6b83e3a2d699c4a649c7c38763b1a1b0049b150ccf6756c57c6712419f09",
+  "candidata": "2.0.0-ciclo05",
+  "data": "2026-11-28",
+  "tamanho_zip_bytes": 11720115,
+  "checkpoint_documentacao": "73c1a57293abe29eb58f56e97ea1be7f72f5b9cd",
+  "manifesto": {
+    "candidata": "2.0.0-ciclo05",
+    "webgis_commit": "21c56df6498600c84c94faaac632bbd48c38180d",
+    "webgis_sha256": "78e7f0d3f349c0401e7a55795fa53d9a5f6331ce47f010133941841b066c5cfa",
+    "edicao_cientifica_sha256": "487517f974e5131760b698007e04c5b3469b7f5b2186c9a8718321f2fee4910e",
+    "apresentacao_sha256": "98a75b582cea518a0a98d0e57a2e744f93fb20f89d54b25073717263b1aea2ba",
+    "referencias": {
+      "ciclo04": "ea5ec28",
+      "entrada_ciclo05": "2a63130",
+      "publica": "1.1.0"
+    },
+    "recibo_navegador_incluido": true
+  },
+  "homologacao_isolada": {
+    "extraido_e_conferido": true,
+    "rede_edge": "Proxy externo bloqueado, loopback permitido. Na repeticao orbital, rotas limitadas a origem do servidor extraido.",
+    "webgis_sha256": "78e7f0d3f349c0401e7a55795fa53d9a5f6331ce47f010133941841b066c5cfa",
+    "server": "ThreadingHTTPServer do ZIP extraído, HTTP/1.1",
+    "proved_served_sha256": {
+      "index.html": "61d7c4e67b1f61f0be0ff4b405ce9fb6444b1c4de3ac3733e54caaf2e96afaf5",
+      "data/manifest.json": "69fb2f8083daaf2cc8bcb4b062bb922d36b40ea849468b778d3397aae1ae49b8",
+      "lab/cycle04/manifest.json": "487517f974e5131760b698007e04c5b3469b7f5b2186c9a8718321f2fee4910e",
+      "lab/cycle05/manifest.json": "98a75b582cea518a0a98d0e57a2e744f93fb20f89d54b25073717263b1aea2ba"
+    },
+    "edge": {
+      "version": "158.0.4370.45",
+      "passed": 50,
+      "failed": 0,
+      "flaky": 0,
+      "skipped": 0,
+      "total": 50,
+      "duration_ms": 87884
+    },
+    "orbital": {
+      "coldContexts": 8,
+      "layerChecks": 32,
+      "decodedImages": 80,
+      "external": [],
+      "errors": [],
+      "cases": [
+        {
+          "run": 2,
+          "layer": "rgb",
+          "images": 2
+        },
+        {
+          "run": 1,
+          "layer": "rgb",
+          "images": 2
+        },
+        {
+          "run": 2,
+          "layer": "false_colour",
+          "images": 2
+        },
+        {
+          "run": 1,
+          "layer": "false_colour",
+          "images": 2
+        },
+        {
+          "run": 2,
+          "layer": "ndmi",
+          "images": 3
+        },
+        {
+          "run": 2,
+          "layer": "ndvi",
+          "images": 3
+        },
+        {
+          "run": 1,
+          "layer": "ndmi",
+          "images": 3
+        },
+        {
+          "run": 1,
+          "layer": "ndvi",
+          "images": 3
+        },
+        {
+          "run": 3,
+          "layer": "rgb",
+          "images": 2
+        },
+        {
+          "run": 3,
+          "layer": "false_colour",
+          "images": 2
+        },
+        {
+          "run": 3,
+          "layer": "ndmi",
+          "images": 3
+        },
+        {
+          "run": 3,
+          "layer": "ndvi",
+          "images": 3
+        },
+        {
+          "run": 4,
+          "layer": "rgb",
+          "images": 2
+        },
+        {
+          "run": 4,
+          "layer": "false_colour",
+          "images": 2
+        },
+        {
+          "run": 4,
+          "layer": "ndmi",
+          "images": 3
+        },
+        {
+          "run": 4,
+          "layer": "ndvi",
+          "images": 3
+        },
+        {
+          "run": 6,
+          "layer": "rgb",
+          "images": 2
+        },
+        {
+          "run": 6,
+          "layer": "false_colour",
+          "images": 2
+        },
+        {
+          "run": 6,
+          "layer": "ndmi",
+          "images": 3
+        },
+        {
+          "run": 6,
+          "layer": "ndvi",
+          "images": 3
+        },
+        {
+          "run": 5,
+          "layer": "rgb",
+          "images": 2
+        },
+        {
+          "run": 5,
+          "layer": "false_colour",
+          "images": 2
+        },
+        {
+          "run": 5,
+          "layer": "ndmi",
+          "images": 3
+        },
+        {
+          "run": 5,
+          "layer": "ndvi",
+          "images": 3
+        },
+        {
+          "run": 7,
+          "layer": "rgb",
+          "images": 2
+        },
+        {
+          "run": 7,
+          "layer": "false_colour",
+          "images": 2
+        },
+        {
+          "run": 7,
+          "layer": "ndmi",
+          "images": 3
+        },
+        {
+          "run": 7,
+          "layer": "ndvi",
+          "images": 3
+        },
+        {
+          "run": 8,
+          "layer": "rgb",
+          "images": 2
+        },
+        {
+          "run": 8,
+          "layer": "false_colour",
+          "images": 2
+        },
+        {
+          "run": 8,
+          "layer": "ndmi",
+          "images": 3
+        },
+        {
+          "run": 8,
+          "layer": "ndvi",
+          "images": 3
+        }
+      ]
+    },
+    "cenarios": [
+      {
+        "cenario": "development coverage and true colour load on demand, with evidence for the chosen pivot",
+        "status": "passed"
+      },
+      {
+        "cenario": "expanded orbital evidence and calibrated residues export the selected real pivot",
+        "status": "passed"
+      },
+      {
+        "cenario": "Cycle 04 validates lazy science, mobile navigation, comparison and standalone evidence",
+        "status": "passed"
+      },
+      {
+        "cenario": "Cycle 04 keeps each source bound to the selected pivot through the guided route",
+        "status": "passed"
+      },
+      {
+        "cenario": "shared investigation restores its orbital controls and verifies the scientific edition",
+        "status": "passed"
+      },
+      {
+        "cenario": "Cycle 04 opens a real anomaly investigation and preserves the 2026 cut and old edition",
+        "status": "passed"
+      },
+      {
+        "cenario": "overview uses registered denominators and heavier resources wait for navigation",
+        "status": "passed"
+      },
+      {
+        "cenario": "territorial search, synchronized controls, exports and individual climate survive navigation",
+        "status": "passed"
+      },
+      {
+        "cenario": "the investigation link binds selections and both inventories, the A4 report freezes the original case",
+        "status": "passed"
+      },
+      {
+        "cenario": "optical comparison exposes exact clipping, complementary grid and recovered controls",
+        "status": "passed"
+      },
+      {
+        "cenario": "selection remains coherent during a delayed region change and retries the requested recorte",
+        "status": "passed"
+      },
+      {
+        "cenario": "blocked or corrupt derived resources produce retryable states and no silent fallback",
+        "status": "passed"
+      },
+      {
+        "cenario": "short showcase runs all real cases offline and restores the selected pivot, filters and route",
+        "status": "passed"
+      },
+      {
+        "cenario": "complete showcase advances manually through seven steps from the overview",
+        "status": "passed"
+      },
+      {
+        "cenario": "navigation and map remain operable at 320px",
+        "status": "passed"
+      },
+      {
+        "cenario": "navigation and map remain operable at 390px",
+        "status": "passed"
+      },
+      {
+        "cenario": "navigation and map remain operable at 768px",
+        "status": "passed"
+      },
+      {
+        "cenario": "navigation and map remain operable at 1024px",
+        "status": "passed"
+      },
+      {
+        "cenario": "navigation and map remain operable at 1440px",
+        "status": "passed"
+      },
+      {
+        "cenario": "navigation and map remain operable at 1920px",
+        "status": "passed"
+      },
+      {
+        "cenario": "territorial Brazil has 27 states and opens only the two scientifically distinct studies",
+        "status": "passed"
+      },
+      {
+        "cenario": "Paracatu comparison uses actual accepted monthly aggregates, signed deltas, rain and full scene provenance",
+        "status": "passed"
+      },
+      {
+        "cenario": "Guadalupe scene selection shows exactly the published real images and never a rejected or substituted acquisition",
+        "status": "passed"
+      },
+      {
+        "cenario": "A4 evidence report freezes exact current values, matching images, scientific identity and complete provenance",
+        "status": "passed"
+      },
+      {
+        "cenario": "shared investigation survives reload and preserves legacy pivot, index and exploration periods",
+        "status": "passed"
+      },
+      {
+        "cenario": "invalid and cross-region URL entries are corrected and a different package blocks export until explicitly changed",
+        "status": "passed"
+      },
+      {
+        "cenario": "five manual demo steps navigate the real WebGIS and back, restart and Escape restore the prior selection",
+        "status": "passed"
+      },
+      {
+        "cenario": "mobile investigation, evidence preview and keyboard demo fit the viewport with local runtime assets",
+        "status": "passed"
+      },
+      {
+        "cenario": "Paracatu interactions during regional loading and from an active regional study preserve a valid synchronized investigation",
+        "status": "passed"
+      },
+      {
+        "cenario": "laboratory map synchronizes the matched cohort, selected month and verified exports",
+        "status": "passed"
+      },
+      {
+        "cenario": "mobile laboratory verifies exact orbital pairs, changes the overlay and fits the viewport",
+        "status": "passed"
+      },
+      {
+        "cenario": "lab corruption is reported independently of the frozen WebGIS",
+        "status": "passed"
+      },
+      {
+        "cenario": "research comparisons preserve the selected index and matched months",
+        "status": "passed"
+      },
+      {
+        "cenario": "annual expansion keeps the uncovered January pivot and exports all twenty features",
+        "status": "passed"
+      },
+      {
+        "cenario": "overview and all five selections use frozen observations and real geometries",
+        "status": "passed"
+      },
+      {
+        "cenario": "NDVI/NDMI tabs, years and custom periods synchronize chart values without filling gaps",
+        "status": "passed"
+      },
+      {
+        "cenario": "rainfall and quality distinguish regional context, missing months and limited quality",
+        "status": "passed"
+      },
+      {
+        "cenario": "common-month models show real Ridge metrics and insufficient training explicitly",
+        "status": "passed"
+      },
+      {
+        "cenario": "events show observed changes, exact endpoints, gaps and provenance",
+        "status": "passed"
+      },
+      {
+        "cenario": "map polygons support keyboard selection, focus controls and optional layer visibility",
+        "status": "passed"
+      },
+      {
+        "cenario": "project subpath assets, shareable filters and hash navigation survive reload",
+        "status": "passed"
+      },
+      {
+        "cenario": "production runtime remains functional when localhost services, tiles and CDNs are unavailable",
+        "status": "passed"
+      },
+      {
+        "cenario": "390px mobile layout stays inside the viewport and all primary interactions work",
+        "status": "passed"
+      },
+      {
+        "cenario": "scientific notes meet WCAG text contrast and reduced motion is respected",
+        "status": "passed"
+      },
+      {
+        "cenario": "missing mandatory data fails visibly instead of rendering invented values",
+        "status": "passed"
+      },
+      {
+        "cenario": "corrupted scientific bytes fail the browser SHA-256 validation",
+        "status": "passed"
+      },
+      {
+        "cenario": "case selector keeps regional evidence, quality rejections and frozen Paracatu separate",
+        "status": "passed"
+      },
+      {
+        "cenario": "real image comparison loads verified local PNGs with dates, bands and scientific caveats",
+        "status": "passed"
+      },
+      {
+        "cenario": "regional view fits a 390px viewport and exposes municipal inventory and provenance",
+        "status": "passed"
+      },
+      {
+        "cenario": "corrupt regional bytes fail separately while the frozen study remains usable",
+        "status": "passed"
+      }
+    ],
+    "streamlit": {
+      "passed": 11,
+      "panels": [
+        "Cena comum de julho de 2025",
+        "Série anual 2025",
+        "Experimento 2026",
+        "Desenvolvimento · Ciclo 03",
+        "Cobertura",
+        "Modelos",
+        "Anomalias",
+        "Observatório 2026",
+        "Centro orbital",
+        "Sentinel-1",
+        "Guadalupe"
+      ]
+    },
+    "rede_streamlit": "Execucao com uv --offline e dependencias no cache local."
+  },
+  "suites_checkout": {
+    "python": {
+      "passed": 273
+    },
+    "javascript": {
+      "passed": 69
+    },
+    "ci_policy": {
+      "passed": 5
+    }
+  },
+  "auditoria_visual": {
+    "before": 30,
+    "after": 36,
+    "viewport_widths": [
+      320,
+      390,
+      768,
+      1024,
+      1440,
+      1920
+    ]
+  },
+  "referencias_preservadas": {
+    "ciclo04_zip_sha256": "6a889415564f0e4a2b5bbbdc838908b7a029d5789190d4bf0bdd1a3f1df468a1",
+    "manifesto_publico_110_sha256": "69fb2f8083daaf2cc8bcb4b062bb922d36b40ea849468b778d3397aae1ae49b8"
+  }
+}

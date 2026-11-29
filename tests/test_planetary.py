@@ -43,6 +43,19 @@ def test_pre_pb04_zero_offset_is_explicit_protocol():
     assert calibration["bands"]["red"]["offset"] == 0
 
 
+def test_pb0513_requires_opt_in_and_declared_saturation():
+    product = PRODUCT.replace("N0400", "N0513")
+    xml = metadata("05.13", product=product)
+    with pytest.raises(ValueError, match="saturação SAFE inesperados"):
+        parse_product_calibration(xml, product_uri=product, baseline="05.13", saturation_dn=32767)
+    correct = xml.replace(b">65535<", b">32767<")
+    with pytest.raises(ValueError, match="saturação SAFE inesperados"):
+        parse_product_calibration(correct, product_uri=product, baseline="05.13")
+    value = parse_product_calibration(correct, product_uri=product, baseline="05.13", saturation_dn=32767)
+    assert value["special_values"]["SATURATED"] == 32767
+    assert value["bands"]["nir"]["offset"] == -0.1
+
+
 @pytest.mark.parametrize("data,baseline", [
     (metadata(offsets=False), "04.00"),
     (metadata().replace(b'band_id="12"', b'band_id="11"'), "04.00"),

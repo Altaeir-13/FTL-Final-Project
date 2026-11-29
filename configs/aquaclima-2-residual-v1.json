@@ -1,0 +1,11 @@
+{
+  "version": "sao-marcos-residual-diagnostic-v1",
+  "model": "harmonic_ridge_with_antecedent_precipitation",
+  "calibration_year": 2024,
+  "minimum_calibration_months": 9,
+  "mad_to_scale": 1.4826,
+  "mad_multiplier": 3.5,
+  "maximum_jackknife_width_ratio": 1.75,
+  "minimum_valid_pixel_pct": 80,
+  "minimum_prediction_for_relative_residual": 0.1
+}

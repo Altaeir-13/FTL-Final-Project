@@ -1,0 +1,10 @@
+{
+  "version": "sao-marcos-temporal-replay-2025-v1",
+  "development_protocol_sha256": "402c20b1fe66b7f6bd648b9dbd13e718c1e2bd8982965deed2e41523a7636b0a",
+  "training_years": [2022, 2023, 2024],
+  "evaluation_year": 2025,
+  "assessment_scope": "retrospective chronological replay on previously explored 2025 data for known pivots, using fixed development configuration",
+  "exposure": "June, July and August of 2025 were examined in the five-pivot pilot. Cycle 02 inspected 2025 across twenty pivots and used shared July and November scenes. The 2025 replay is not a blind test.",
+  "eligibility": "all 48 monthly positions per target pivot must have an acquisition disposition; both model and reference must score exactly the same observed positions",
+  "selection": "no model, hyperparameter, threshold or covariate selection from replay results; no records from 2026"
+}

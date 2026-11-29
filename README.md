@@ -2,6 +2,14 @@
 
 O AquaClima investiga se o histórico da vegetação e o contexto meteorológico ajudam a identificar comportamentos espectrais atípicos em áreas irrigadas. O primeiro piloto cruza polígonos de pivôs da ANA, reflectância de superfície Sentinel-2 e precipitação mensal CHIRPS na bacia do rio São Marcos. O projeto integra o Capstone do Future Tech Leaders Brasil.
 
+## Desenvolvimento AquaClima 2.0
+
+A candidata `2.0.0-ciclo06` reúne a revisão científica e os materiais definitivos. [Guia de entrega](entrega/aquaclima-2-ciclo06/LEIA-ME.md) · [Relatório científico](docs/ciclo06/relatorio.md) · [Notas de lançamento](docs/ciclo06/notas-2.0.0.md) · [Escopo de distribuição](docs/ciclo06/distribuicao.md).
+
+A branch acadêmica `codex/aquaclima-2.0` reúne a expansão de São Marcos, a avaliação cronológica e o laboratório geoespacial experimental. O [primeiro ciclo](docs/aquaclima-2-ciclo-01.md) documenta as aquisições e o relatório científico. O [segundo ciclo](docs/aquaclima-2-ciclo-02.md) registra a série anual de 20 pivôs e as comparações de temperatura e transferência entre pivôs. O [terceiro ciclo](docs/aquaclima-2-ciclo-03.md) reúne a expansão histórica, o mapa mensal, as ablações climáticas e a comparação intrapivô em RGB.
+
+Com Node.js 22.12 ou posterior e as dependências instaladas em `web/`, execute `npm.cmd --prefix web run build` e `npm.cmd --prefix web run preview` na raiz. Abra `http://127.0.0.1:4173/FTL-Final-Project/#laboratorio`. O snapshot de exploração acompanha a branch. As reexecuções científicas usam as raízes de cache registradas nos ciclos.
+
 ## Entrega do Capstone — auditoria de 17/11/2026
 
 A Fase 7 está publicada na [URL oficial](https://altaeir-13.github.io/FTL-Final-Project/), após o merge do [PR #3](https://github.com/Altaeir-13/FTL-Final-Project/pull/3) em `ad107d0c29c63ad9eb9f91a5970d96906676e3df` e o [deployment aprovado](https://github.com/Altaeir-13/FTL-Final-Project/actions/runs/44067496065). Os **25 testes Playwright passaram diretamente no site público**, sem servidor local, em desktop e viewport móvel de 390 px. Os 24 arquivos efetivamente servidos são idênticos ao build validado; `.nojekyll` é um marcador de deployment, sem função de runtime.

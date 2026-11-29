@@ -1,0 +1,358 @@
+{
+  "protocol": {
+    "version": "guadalupe-territory-v1",
+    "development_years": [
+      "2023",
+      "2024"
+    ],
+    "minimum_area_ha": 25,
+    "min_cached_footprint_months_per_year": 6,
+    "max_scene_cloud_percent": 40,
+    "coverage_status": "cached catalog spatial and temporal screen only; pixel observations require processing",
+    "source": "https://portal1.snirh.gov.br/server/rest/services/SFI/PIVOS_2022_SNIRH/MapServer/0",
+    "chirps_grid": {
+      "driver": "GTiff",
+      "crs": "EPSG:4326",
+      "grid_degrees": 0.05,
+      "native_resolution_degrees": [
+        0.05000000074505806,
+        0.05000000074505806
+      ],
+      "width": 1720,
+      "height": 1900,
+      "bounds": [
+        -120.0,
+        -60.00000141561031,
+        -33.99999871850014,
+        35.0
+      ],
+      "dtype": "float32",
+      "nodata": null,
+      "provider_nodata": -9999.0,
+      "provider_nodata_reference": "https://wiki.chc.ucsb.edu/CHIRPS3_FAQ",
+      "scale": 1.0,
+      "offset": 0.0,
+      "file_unit_tag": null,
+      "units": "mm",
+      "accumulation": "calendar month",
+      "unit_reference": "https://doi.org/10.1038/s41597-026-07096-4",
+      "document_name": "/home/CHIRPS/v3.0/monthly/latam/chirps-v3.0.2025.06.tif",
+      "tiff_software": "IDL 8.7.2, Harris Geospatial Solutions, Inc.",
+      "tiff_datetime": "2025:07:15 11:32:30"
+    }
+  },
+  "counts": {
+    "at_least_one_development_month": 10,
+    "eligible_for_cohort": 10,
+    "ana_geometry_candidates": 10,
+    "usable_catalog_products": 68
+  },
+  "inputs": {
+    "public_integrity_files": {
+      "comparison.json": "c2d44dae1c6f1211097f3ad3228f9ef00f11cf4372dab3a35966622f2f3964d0",
+      "inventory.geojson": "d1c52d7df7cb48867bf307c16ca1eb7e72fed4eae50e6de0d4c56dff152edc92",
+      "sample-2204501.geojson": "51d38995ab528c00b380ba8d4fce7fb041c70151702cf98e013e47d3edba859b",
+      "stac-summary-2204501.json": "deeefb11fb9f88ee97086f425bdc14c2fa427f6a8b08456185c0ac820b6cee77"
+    },
+    "regional_stac_pages": {
+      "raw/stac-2204501/1135f791a6e32a70/page-0001.json": {
+        "source": "https://earth-search.aws.element84.com/v1/search [corpo sha256=114ba8b9549de0c620ab32ecb818264adb7d5effa9ef6754a11c9bbfdee921c9]",
+        "bytes": 1774870,
+        "sha256": "42181637f08a529c7d76894b40ba8e9f7f79f7c1cc1d208d36bb8b879d273d3c"
+      },
+      "raw/stac-2204501/1135f791a6e32a70/page-0002.json": {
+        "source": "https://earth-search.aws.element84.com/v1/search [corpo sha256=a84a40eb0a8fdee2f1194104569b493315c230c65931f86e1bdd9369eadffe66]",
+        "bytes": 820257,
+        "sha256": "8b7bee21b1660887efd381c7d31736879b2ca8a1ee64934522c101e53b6f9c05"
+      },
+      "raw/stac-2204501/1135f791a6e32a70/page-0003.json": {
+        "source": "https://earth-search.aws.element84.com/v1/search [corpo sha256=da68fcfaa13e205e492f5345a8550db0e116a1a287389a64e2d9518f8363017e]",
+        "bytes": 278,
+        "sha256": "da6bfd33295e557b85e6aee3db54a790374600476600cc25b260b93910b61688"
+      }
+    },
+    "chirps": {
+      "raw/chirps/latam/chirps-v3.0.2025.06.tif": {
+        "source": "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/latam/tifs/chirps-v3.0.2025.06.tif",
+        "bytes": 4178734,
+        "sha256": "6080ed1202ae9016d2f45570bae0692fdf738a87829cc6bdfdcadfc768721fd0"
+      }
+    }
+  },
+  "cohorts": {
+    "10": {
+      "status": "selected_for_acquisition",
+      "path": "cohort-10.geojson",
+      "sha256": "51c9e8d52acf71318ad3aa4d53f7aac51ad629f84c5c83ae6f584bca83433ed1",
+      "pivot_ids": [
+        "PI:5795",
+        "PI:5797",
+        "PI:5798",
+        "PI:5802",
+        "PI:5804",
+        "PI:5799",
+        "PI:5793",
+        "PI:5796",
+        "PI:5803",
+        "PI:5801"
+      ],
+      "chirps_cells": 5,
+      "sentinel_tiles": [
+        "23MPN"
+      ]
+    },
+    "20": {
+      "status": "insufficient_eligible_pivots",
+      "available": 10
+    }
+  },
+  "nearby_municipalities_prior_screen": [
+    {
+      "name": "Caxias",
+      "UF": "MA",
+      "IBGE_code": "2103000",
+      "ANA_polygon_count": 0,
+      "eligible_geometry_count": 0,
+      "geometric_intersection_count": 0,
+      "preliminary_stac_months_original_sample": null,
+      "center_distance_to_caxias_km": null
+    },
+    {
+      "name": "Timon",
+      "UF": "MA",
+      "IBGE_code": "2112209",
+      "ANA_polygon_count": 5,
+      "eligible_geometry_count": 3,
+      "geometric_intersection_count": 5,
+      "preliminary_stac_months_original_sample": [
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-01",
+        "2024-02",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12"
+      ],
+      "center_distance_to_caxias_km": 76.78082515193375
+    },
+    {
+      "name": "Jerumenha",
+      "UF": "PI",
+      "IBGE_code": "2205300",
+      "ANA_polygon_count": 2,
+      "eligible_geometry_count": 2,
+      "geometric_intersection_count": 2,
+      "preliminary_stac_months_original_sample": null,
+      "center_distance_to_caxias_km": 252.07513366895793
+    },
+    {
+      "name": "Landri Sales",
+      "UF": "PI",
+      "IBGE_code": "2205607",
+      "ANA_polygon_count": 0,
+      "eligible_geometry_count": 0,
+      "geometric_intersection_count": 0,
+      "preliminary_stac_months_original_sample": null,
+      "center_distance_to_caxias_km": null
+    },
+    {
+      "name": "Balsas",
+      "UF": "MA",
+      "IBGE_code": "2101400",
+      "ANA_polygon_count": 49,
+      "eligible_geometry_count": 45,
+      "geometric_intersection_count": 49,
+      "preliminary_stac_months_original_sample": [
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-03",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12"
+      ],
+      "center_distance_to_caxias_km": 439.42119394234084
+    },
+    {
+      "name": "Riachão",
+      "UF": "MA",
+      "IBGE_code": "2109502",
+      "ANA_polygon_count": 33,
+      "eligible_geometry_count": 33,
+      "geometric_intersection_count": 37,
+      "preliminary_stac_months_original_sample": [
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-03",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12"
+      ],
+      "center_distance_to_caxias_km": 429.165640685681
+    },
+    {
+      "name": "Loreto",
+      "UF": "MA",
+      "IBGE_code": "2106102",
+      "ANA_polygon_count": 3,
+      "eligible_geometry_count": 3,
+      "geometric_intersection_count": 3,
+      "preliminary_stac_months_original_sample": [
+        "2023-01",
+        "2023-02",
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11",
+        "2024-12"
+      ],
+      "center_distance_to_caxias_km": 367.2550215094231
+    },
+    {
+      "name": "Anapurus",
+      "UF": "MA",
+      "IBGE_code": "2100808",
+      "ANA_polygon_count": 1,
+      "eligible_geometry_count": 0,
+      "geometric_intersection_count": 1,
+      "preliminary_stac_months_original_sample": null,
+      "center_distance_to_caxias_km": null
+    },
+    {
+      "name": "Barra do Corda",
+      "UF": "MA",
+      "IBGE_code": "2101608",
+      "ANA_polygon_count": 4,
+      "eligible_geometry_count": 4,
+      "geometric_intersection_count": 4,
+      "preliminary_stac_months_original_sample": [
+        "2023-04",
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11"
+      ],
+      "center_distance_to_caxias_km": 205.8999307348433
+    },
+    {
+      "name": "Colinas",
+      "UF": "MA",
+      "IBGE_code": "2103505",
+      "ANA_polygon_count": 3,
+      "eligible_geometry_count": 3,
+      "geometric_intersection_count": 3,
+      "preliminary_stac_months_original_sample": [
+        "2023-05",
+        "2023-06",
+        "2023-07",
+        "2023-08",
+        "2023-09",
+        "2023-10",
+        "2023-11",
+        "2023-12",
+        "2024-03",
+        "2024-05",
+        "2024-06",
+        "2024-07",
+        "2024-08",
+        "2024-09",
+        "2024-10",
+        "2024-11"
+      ],
+      "center_distance_to_caxias_km": 161.3524233813807
+    },
+    {
+      "name": "Parnarama",
+      "UF": "MA",
+      "IBGE_code": "2107803",
+      "ANA_polygon_count": 2,
+      "eligible_geometry_count": 2,
+      "geometric_intersection_count": 2,
+      "preliminary_stac_months_original_sample": null,
+      "center_distance_to_caxias_km": 86.72050845497695
+    },
+    {
+      "name": "Palmeirais",
+      "UF": "PI",
+      "IBGE_code": "2207504",
+      "ANA_polygon_count": 1,
+      "eligible_geometry_count": 1,
+      "geometric_intersection_count": 1,
+      "preliminary_stac_months_original_sample": null,
+      "center_distance_to_caxias_km": 116.65457383241404
+    },
+    {
+      "name": "Teresina",
+      "UF": "PI",
+      "IBGE_code": "2211001",
+      "ANA_polygon_count": 1,
+      "eligible_geometry_count": 1,
+      "geometric_intersection_count": 1,
+      "preliminary_stac_months_original_sample": null,
+      "center_distance_to_caxias_km": 77.25521414941218
+    }
+  ],
+  "network_requests": 0
+}
