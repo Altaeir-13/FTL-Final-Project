@@ -81,7 +81,7 @@ export async function mountLaboratory(root, initialSearch, inLab) {
   root.innerHTML = `
     <header class="lab-header">
       <div><p class="lab-kicker">Análises avançadas</p><h2 id="laboratorio-title">Laboratório científico AquaClima</h2>
-      <p>Consulte os experimentos, protocolos e acervos da pesquisa. <a href="./?modo=simples#inicio">Voltar à experiência principal</a></p></div>
+      <p>Consulte os experimentos, protocolos e acervos da pesquisa. <a href="./?modo=simples#inicio" data-interface-link>Voltar à experiência principal</a></p></div>
       <dl><div><dt>Cenas comuns em 2025</dt><dd>Julho e novembro</dd></div><div><dt>Polígonos ANA</dt><dd>${data.geometries.features.length}</dd></div></dl>
     </header>
     <details class="lab-section"><summary>Glossário científico</summary><dl>
@@ -411,6 +411,7 @@ export async function mountLaboratory(root, initialSearch, inLab) {
   render();
   const initial = {...state, cycle04:renderCycle04.capture()};
   return {
+    getSelection:() => ({region:'sao-marcos',pivot:state.pivot,month:reference().slice(0,7),index:state.target.split('_')[0]}),
     async open(area, selection) {
       if (selection?.pivot && shapes.has(selection.pivot)) {
         state.pivot = selection.pivot; state.size = '30'; state.mode = 'scene';

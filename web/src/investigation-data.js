@@ -223,6 +223,10 @@ export function parseInvestigationURL(search, studies) {
 export function serializeInvestigationURL(selection, current = '') {
   const params = new URLSearchParams(current);
   const output = new URLSearchParams();
+  const mode = params.get('modo');
+  if (['simples','tecnico','laboratorio'].includes(mode)) output.set('modo',mode);
+  const panel = params.get('painel');
+  if (['orbital','observatory','models','regional','anomalies','radar'].includes(panel)) output.set('painel',panel);
   for (const key of ['from', 'to']) if (MONTH.test(params.get(key) || '')) output.set(key, params.get(key));
   const lab = {
     lab_period: /^(scene|scene-nov|2025|2026)$/, lab_pivot: /^[1-9]\d{0,7}$/, lab_month: /^202[56]-(0[1-9]|1[0-2])$/,

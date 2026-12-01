@@ -33,15 +33,12 @@ const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;',
 const names = { calendar_month_median:'Mediana sazonal', harmonic_ridge:'Ridge harmônica', previous_year_same_calendar_month:'Mesmo mês de 2023' };
 const methods = Object.keys(names);
 const repo = 'https://github.com/Altaeir-13/FTL-Final-Project/blob/1440f3e/';
-const $ = id => document.getElementById(id);
+const $ = id => app.querySelector(`#${CSS.escape(id)}`);
 let data, map, investigation, studiesUI, showingAllEvents = false, legacyInteraction = false;
-const params = new URLSearchParams(location.search);
-const state = { pivot:params.get('pivot') || '8087', target:params.get('indice') === 'ndmi' ? 'ndmi_median' : 'ndvi_median', from:'2022-01', to:'2024-12' };
-for (const key of ['from','to']) if (/^202[234]-(0[1-9]|1[0-2])$/.test(params.get(key) || '')) state[key] = params.get(key);
-if (state.from > state.to) [state.from,state.to] = ['2022-01','2024-12'];
+let app, params, state, product, laboratory, activation, resumeStart, showcase, legacyDemo;
 
 function shell() {
-  $('app').innerHTML = `
+  app.innerHTML = `
     ${productHeader(icon)}
     <div class="workspace cycle05-shell">
       <main id="main" tabindex="-1">
@@ -94,7 +91,7 @@ function configureLaboratory() {
   const root = $('laboratorio');
   const open = $('lab-open');
   const state = $('lab-load-state');
-  const inLab = () => location.hash === '#laboratorio';
+  const inLab = () => app.isConnected && location.hash === '#laboratorio';
   let loading, controller, intent;
   function show() {
     if (loading) return loading;
@@ -134,13 +131,16 @@ function configureLaboratory() {
     if (!inLab()) intent = undefined;
     else if (!intent) void show();
   });
-  if (inLab()) {
-    const area = params.get('painel');
+  function navigate(selection) {
+    if (!inLab()) return;
+    const query = new URLSearchParams(location.search);
+    const area = query.get('painel');
+    const index = query.get('lab_index');
     if (['orbital','observatory','models','regional','anomalies','radar'].includes(area)) {
-      void openArea(area,{pivot:params.get('lab_pivot'),index:params.get('lab_index') === 'ndmi' ? 'ndmi' : 'ndvi',month:params.get('lab_month')});
+      void openArea(area,{pivot:query.get('lab_pivot') || selection?.pivot,index:['ndvi','ndmi'].includes(index) ? index : selection?.index || 'ndvi',month:query.get('lab_month') || selection?.month});
     } else void show();
   }
-  return {getController:() => controller,open:openArea};
+  return {getController:() => controller,open:openArea,navigate,deactivate() { intent = undefined; }};
 }
 
 function selectPivot(id, mapSource = false) {
@@ -174,9 +174,9 @@ function render() {
   $('from-month').value = state.from;
   $('to-month').value = state.to;
   $('pivot-list').innerHTML = data.pivots.features.map(f => `<button class="pivot-option ${f.properties.pivot_id === state.pivot ? 'selected' : ''}" data-pivot="${esc(f.properties.pivot_id)}" aria-pressed="${f.properties.pivot_id === state.pivot}"><span><i></i> ANA ${esc(f.properties.pivot_id)}</span><span>${fmt(f.properties.area_ha,2)} <b>↗</b></span></button>`).join('');
-  document.querySelectorAll('[data-pivot]').forEach(b => b.addEventListener('click', () => selectPivot(b.dataset.pivot)));
-  document.querySelectorAll('[data-year]').forEach(b => { const on = b.dataset.year === 'all' ? state.from === '2022-01' && state.to === '2024-12' : state.from === `${b.dataset.year}-01` && state.to === `${b.dataset.year}-12`; b.classList.toggle('active',on); b.setAttribute('aria-pressed',on); });
-  document.querySelectorAll('[data-target]').forEach(b => { b.classList.toggle('active', b.dataset.target === state.target); b.setAttribute('aria-pressed', b.dataset.target === state.target); });
+  app.querySelectorAll('[data-pivot]').forEach(b => b.addEventListener('click', () => selectPivot(b.dataset.pivot)));
+  app.querySelectorAll('[data-year]').forEach(b => { const on = b.dataset.year === 'all' ? state.from === '2022-01' && state.to === '2024-12' : state.from === `${b.dataset.year}-01` && state.to === `${b.dataset.year}-12`; b.classList.toggle('active',on); b.setAttribute('aria-pressed',on); });
+  app.querySelectorAll('[data-target]').forEach(b => { b.classList.toggle('active', b.dataset.target === state.target); b.setAttribute('aria-pressed', b.dataset.target === state.target); });
   $('series-context').textContent = `ANA ${state.pivot} · ${state.from} a ${state.to}`;
   renderSeries($('series-chart'),rows,state.target,data.observations.filter(r => r.pivot_id === state.pivot),qrows);
   renderPrecipitation($('rain-chart'),filterMonthly(data.precipitation,state.pivot,state.from,state.to));
@@ -200,7 +200,7 @@ function render() {
     }
   }
   search.set('from',state.from); search.set('to',state.to);
-  history.replaceState(null,'',`${location.pathname}?${search}${location.hash}`);
+  if (app.isConnected) history.replaceState(history.state,'',`${location.pathname}?${search}${location.hash}`);
   if (investigation?.getSelection().region === 'paracatu-mg') investigation.setSelection({ pivot:state.pivot, index:state.target }, { notify:false });
 }
 
@@ -246,12 +246,12 @@ function renderModels() {
 
 function bind() {
   $('pivot-select').addEventListener('change', e => selectPivot(e.target.value));
-  document.querySelectorAll('[data-year]').forEach(b => b.addEventListener('click',() => {
+  app.querySelectorAll('[data-year]').forEach(b => b.addEventListener('click',() => {
     state.from = b.dataset.year === 'all' ? '2022-01' : `${b.dataset.year}-01`;
     state.to = b.dataset.year === 'all' ? '2024-12' : `${b.dataset.year}-12`;
     $('period-error').textContent = ''; showingAllEvents = false; render();
   }));
-  document.querySelectorAll('[data-target]').forEach(b => b.addEventListener('click',() => {legacyInteraction=true;state.target=b.dataset.target;syncParacatuInvestigation();showingAllEvents=false;render();}));
+  app.querySelectorAll('[data-target]').forEach(b => b.addEventListener('click',() => {legacyInteraction=true;state.target=b.dataset.target;syncParacatuInvestigation();showingAllEvents=false;render();}));
   $('apply-period').addEventListener('click',() => {
     const from = $('from-month').value, to = $('to-month').value;
     if (!/^202[234]-(0[1-9]|1[0-2])$/.test(from) || !/^202[234]-(0[1-9]|1[0-2])$/.test(to) || from > to) { $('period-error').textContent='Escolha um intervalo válido entre 2022-01 e 2024-12.'; return; }
@@ -264,6 +264,7 @@ function bind() {
 async function start() {
   try {
     data = await loadPackage();
+    if (!app.isConnected) await new Promise(resolve => { resumeStart = resolve; });
     if (!data.pivots.features.some(f=>f.properties.pivot_id===state.pivot)) state.pivot='8087';
     shell();
     $('kpi-pivots').textContent=data.pivots.features.length;
@@ -277,19 +278,20 @@ async function start() {
     map=createMap($('map'),data.pivots,id=>selectPivot(String(id),true));
     bind(); map.select(state.pivot); render();
     const initialHash = location.hash;
-    const laboratory = configureLaboratory();
-    const workspace = mountProduct(laboratory.open,params.toString());
+    laboratory = configureLaboratory();
+    product = mountProduct(laboratory.open,params.toString(),app);
+    activate(activation);
     $('start-showcase').addEventListener('click', async () => {
       const button = $('start-showcase');
       button.disabled = true;
       try {
-        const { startShowcase } = await import('./showcase.js');
-        await startShowcase({button,workspace,laboratory});
+        showcase ??= await import('./showcase.js');
+        if (app.isConnected) await showcase.startShowcase({button,workspace:product.getWorkspace,laboratory});
       } catch (error) { $('showcase-status').textContent = error.message; }
       finally { button.disabled = false; }
     });
     const destination = initialHash.slice(1) || (params.get('section') === 'investigacao' ? 'investigacao' : '');
-    if (destination) requestAnimationFrame(() => { if (location.hash === initialHash) $(destination)?.scrollIntoView(); });
+    if (destination) requestAnimationFrame(() => { if (app.isConnected && location.hash === initialHash) $(destination)?.scrollIntoView(); });
     studiesUI = await mountStudies($('estudos'), {
       onStudy: region => investigation?.setSelection({ region, pivot:region === 'paracatu-mg' ? state.pivot : undefined, index:region === 'paracatu-mg' ? state.target : 'ndvi', a:undefined, b:undefined }),
       onPivot: pivot => investigation?.setSelection({ region:'guadalupe-pi', pivot, index:studiesUI?.getState().index }),
@@ -319,11 +321,55 @@ async function start() {
     } });
     configureDemo(studies);
   } catch (error) {
-    $('app').innerHTML=`<main class="load-error"><img src="${mark}" alt=""/><h1>Não foi possível abrir o pacote científico.</h1><p>${esc(error.message)}</p><p>Confirme os arquivos do build e sirva a aplicação por HTTP.</p><button onclick="location.reload()">Tentar novamente</button></main>`;
+    app.innerHTML=`${productHeader(icon)}<main class="load-error"><img src="${mark}" alt=""/><h1>Não foi possível abrir o pacote científico.</h1><p>${esc(error.message)}</p><p>Confirme os arquivos do build e sirva a aplicação por HTTP.</p><button onclick="location.reload()">Tentar novamente</button></main>`;
     console.error(error);
   }
 }
-start();
+
+function activate(options = {}) {
+  activation = options;
+  resumeStart?.();
+  resumeStart = undefined;
+  document.title = 'AquaClima 2.0 · Observatório territorial';
+  if (!product) return;
+  const {selection,focus} = options;
+  map.invalidateSize();
+  laboratory.navigate(selection);
+  void product.navigate(false,selection);
+  if (focus && location.hash === '#visao-geral') window.scrollTo({top:0,behavior:'instant'});
+}
+
+export function mountTechnical(container, options) {
+  app = container;
+  params = new URLSearchParams(location.search);
+  state = {pivot:params.get('pivot') || '8087',target:params.get('indice') === 'ndmi' ? 'ndmi_median' : 'ndvi_median',from:'2022-01',to:'2024-12'};
+  for (const key of ['from','to']) if (/^202[234]-(0[1-9]|1[0-2])$/.test(params.get(key) || '')) state[key] = params.get(key);
+  if (state.from > state.to) [state.from,state.to] = ['2022-01','2024-12'];
+  activate(options);
+  void start();
+  return {
+    activate,
+    getSelection() {
+      if (location.hash === '#laboratorio') {
+        const selected = laboratory?.getController()?.getSelection();
+        if (selected) return selected;
+      }
+      if (location.hash === '#investigacao' && investigation) {
+        const selected = investigation.getSelection();
+        return {region:selected.region === 'guadalupe-pi' ? 'guadalupe' : 'sao-marcos',pivot:selected.pivot,month:selected.b?.slice(0,7) || '2025-07',index:selected.index};
+      }
+      if (['#explorar','#series','#cobertura','#mudancas','#modelos'].includes(location.hash)) {
+        return {region:'sao-marcos',pivot:state.pivot,month:state.to,index:state.target.split('_')[0]};
+      }
+      return product?.getSelection() ?? activation?.selection;
+    },
+    async deactivate() {
+      await showcase?.endShowcase();
+      if (legacyDemo?.getState().active) await legacyDemo.end();
+      laboratory?.deactivate();
+    },
+  };
+}
 
 function configureDemo(studies) {
   const paracatu = studies.find(study => study.id === 'paracatu-mg');
@@ -335,7 +381,7 @@ function configureDemo(studies) {
   const regionalPivot = regional?.pivots.features[0].properties.pivot_id;
   const visualPair = regional ? availableObservations(regional, regionalPivot).filter(row => row.image) : [];
   $('start-demo').disabled=false;
-  mountDemoMode({ button:$('start-demo'),
+  legacyDemo = mountDemoMode({ button:$('start-demo'),
     captureState: () => ({ exploration:{ ...state }, showingAllEvents, comparison:$('comparison-select').value, investigation:investigation.getSelection(), regional:studiesUI?.getState(), url:location.href, scroll:window.scrollY, mapView:map.getView() }),
     onStep: step => {
       if (step.index === 1 || step.index === 2) {

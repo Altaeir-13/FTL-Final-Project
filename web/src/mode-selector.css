@@ -1,0 +1,10 @@
+.mode-header-group { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+.mode-picker { display:inline-flex; align-items:center; gap:2px; padding:2px; border:1px solid #a5b7a6; border-radius:6px; }
+.mode-picker button { border:0; border-radius:3px; min-height:36px; padding:4px 9px; background:transparent; font-size:.82rem; font-weight:650; white-space:nowrap; }
+.mode-picker button:hover, .mode-picker button[aria-pressed="true"] { background:#e1edcf; color:#173b36; }
+.product-bar .mode-picker { color:#f1f7f8; border-color:#78949c; }
+.product-bar .mode-picker button:focus-visible { outline-color:#f4ce89; }
+@media (max-width:780px) {
+  .mode-header-group { gap:6px; }
+  .mode-picker button { min-height:40px; padding-inline:6px; }
+}

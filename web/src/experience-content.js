@@ -2,7 +2,7 @@ import { currentCycle04 } from './cycle04-data.js';
 
 const day = iso => iso.split('-').reverse().join('/');
 const format = (value, places = 0) => value.toLocaleString('pt-BR', {minimumFractionDigits:places, maximumFractionDigits:places});
-export const labURL = (panel, pivot = '8087') => `./?modo=laboratorio&painel=${panel}&lab_pivot=${pivot}#laboratorio`;
+export const labURL = (panel, pivot = '8087') => `./?modo=tecnico&painel=${panel}&lab_pivot=${pivot}#laboratorio`;
 
 export async function verifiedImage(element, bytes) {
   const url = URL.createObjectURL(new Blob([await bytes], {type:'image/png'}));
@@ -97,14 +97,14 @@ export async function showCase(target) {
     <section class="field-takeaway"><h2>O que podemos concluir?</h2><p><strong>Houve uma mudança forte entre as imagens. O mês de outubro ficou próximo ao padrão histórico.</strong> Para explicar a causa, ainda seriam necessários dados sobre cultura, plantio e colheita, irrigação e verificação em campo.</p></section>
     <details class="field-disclosure"><summary>Detalhes científicos e ficha original</summary>
       <p>NDVI é o Índice de Vegetação por Diferença Normalizada. Nas imagens, o valor é a mediana dos pixels válidos nas duas datas, em grade de 20 m. Em julho e outubro, cada resumo mensal usa duas imagens aceitas. A referência de outubro usa a mediana de ${oct.historical_sample_months} outubros de 2022 a 2025.</p>
-      <div class="field-actions"><a class="field-button" href="${labURL('orbital')}">Abrir comparador e ficha orbital original</a><a class="field-button" href="./lab/cycle04/observatory.csv" download>Baixar observações de 2026</a></div>
+      <div class="field-actions"><a class="field-button" href="${labURL('orbital')}" data-interface-link>Abrir comparador e ficha orbital original</a><a class="field-button" href="./lab/cycle04/observatory.csv" download>Baixar observações de 2026</a></div>
       <p>No comparador, selecione <strong>Baixar ficha orbital de 2026</strong>.</p></details>
     <div class="field-actions"><a class="field-button field-primary" href="#resultados">Conhecer os resultados da pesquisa <span aria-hidden="true">→</span></a><a class="field-button" href="#mapa-das-areas">Investigar outra área</a></div>`;
   await Promise.all([...caseBody.querySelectorAll('img')].map((image,i) => verifiedImage(image, science.verified(`orbital/${pair.rgb[i].asset}`))));
   target.replaceChildren(...caseBody.childNodes);
 }
 
-const technical = (description, label, url) => `<details><summary>Ver dados técnicos</summary><p>${description}</p><a href="${url}">${label} <span aria-hidden="true">↗</span></a></details>`;
+const technical = (description, label, url) => `<details><summary>Ver dados técnicos</summary><p>${description}</p><a href="${url}" ${url.startsWith('./?modo=tecnico') ? 'data-interface-link' : ''}>${label} <span aria-hidden="true">↗</span></a></details>`;
 const finding = (title, intro, evidence, reading, limit, details) => `<article class="field-finding"><div><h2>${title}</h2><p>${intro}</p>${evidence}</div><div><h3>O que isso indica</h3><p>${reading}</p><h3>Até onde podemos concluir</h3><p>${limit}</p>${details}</div></article>`;
 
 export function results() {
@@ -143,7 +143,7 @@ export function howItWorks() {
     <li><h2>Comparar com o histórico</h2><p>O aprendizado de máquina usa valores do passado para estimar padrões, como oscilações que se repetem ao longo do ano. Na investigação, conferimos as datas, a qualidade das imagens e o comportamento do mesmo mês em outros anos quando há referência.</p></li>
   </ol>
   <section class="field-takeaway"><h2>O que o sistema não consegue determinar</h2><p>Para confirmar cultura, colheita, saúde das plantas, falha de irrigação ou volume de água consumido, são necessários registros do produtor, medições e observações em campo.</p></section>
-  <div class="field-actions"><a class="field-button field-primary" href="#ana-8087">Ver como foi feita uma investigação</a><a class="field-button" href="./?modo=laboratorio#laboratorio">Consultar protocolos no laboratório</a></div>`;
+  <div class="field-actions"><a class="field-button field-primary" href="#ana-8087">Ver como foi feita uma investigação</a><a class="field-button" href="./?modo=tecnico#laboratorio" data-interface-link>Consultar protocolos no laboratório</a></div>`;
 }
 
 export async function showPageImage(section) {
