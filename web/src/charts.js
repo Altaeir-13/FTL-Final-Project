@@ -206,7 +206,7 @@ export function renderPrecipitation(container, rows) {
   const width = layout.plotWidth / ordered.length;
   for (let i = 0; i < ordered.length; i++) {
     const row = ordered[i];
-    const valid = row.precip_status === 'ok' && row.precip_mm != null;
+    const valid = (row.precip_status == null || row.precip_status === 'ok') && Number.isFinite(row.precip_mm);
     const bar = ns('rect', { x: layout.left + i * width + width * .18, y: valid ? y(row.precip_mm) : 25, width: width * .64, height: valid ? Math.max(0, 145 - y(row.precip_mm)) : 120, fill: valid ? '#80a6bc' : '#e5e9e5', rx: 2, 'data-month': row.month, 'data-value': valid ? row.precip_mm : '', 'data-unit': 'mm' });
     pointInfo(bar, `${monthName(row.month)}\n${valid ? `${fmt(row.precip_mm, 2)} mm acumulados` : 'Precipitação ausente'}\nCélula regional compartilhada (~0,05°)\nAcumulado completo após o encerramento do mês`, tooltip, container);
     svg.append(bar);
