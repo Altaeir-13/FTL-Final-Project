@@ -108,9 +108,9 @@ function outline(feature) {
   return `<svg viewBox="0 0 132 132" role="img" aria-label="Contorno geográfico ANA, norte para cima"><path d="${path}" fill="#c6e9eb" stroke="#176075" stroke-width="1.5" fill-rule="evenodd"/><text x="112" y="16" fill="#176075" font-size="10">N ↑</text></svg>`;
 }
 
-export function mountWorkspace({openLab, search = location.search, initial = {}, simple = false}) {
-  const root = document.querySelector('#observatorio');
-  const detail = document.querySelector('#pivo');
+export function mountWorkspace({openLab, search = location.search, initial = {}, simple = false, app = document}) {
+  const root = app.querySelector('#observatorio');
+  const detail = app.querySelector('#pivo');
   const eligibility = `<label>${simple ? 'Mostrar somente' : 'Elegibilidade'}<select data-work-key="eligibility">${options({all:'Todos os pivôs',observed:'Com dados disponíveis',quality:'Qualidade de 80% ou mais',model:'Com comparação de modelos'})}</select></label>`;
   const searchBox = `<label for="work-search">Buscar identificador ANA${simple ? '<input id="work-search" type="search" autocomplete="off" inputmode="numeric" placeholder="Ex.: 8087">' : ''}</label>${simple ? '' : '<input id="work-search" type="search" autocomplete="off" inputmode="numeric" placeholder="Ex.: 8087">'}`;
   const exportButtons = `<div class="work-export"><button type="button" data-work-export="csv">${simple ? 'Baixar CSV' : 'CSV'}</button><button type="button" data-work-export="geojson">${simple ? 'Baixar GeoJSON' : 'GeoJSON'}</button></div>`;
@@ -284,16 +284,16 @@ export function mountWorkspace({openLab, search = location.search, initial = {},
     drawList();
     q('[data-work-open]').textContent = `Investigar ${title(state.pivot)}`;
     showDetail();
-    if (match && nextSnapshot !== match.snapshot) {
+    if (root.isConnected && match && nextSnapshot !== match.snapshot) {
       const url = new URL(location.href);
       for (const key of keys) url.searchParams.delete(`ac_${key}`);
-      history.replaceState(null,'',url.href);
+      history.replaceState(history.state,'',url.href);
       match = null; search = '';
     }
   }
 
   function showMap() {
-    if (!cache || grid.hidden || (simple && !root.getClientRects().length)) return;
+    if (!cache || grid.hidden || !root.isConnected || (simple && !root.getClientRects().length)) return;
     if (mapRegion !== state.region) {
       map?.destroy();
       const symbolGeometry = {...cache.geometry,features:cache.geometry.features.map(feature => {
@@ -315,7 +315,7 @@ export function mountWorkspace({openLab, search = location.search, initial = {},
   }
 
   function showDetail() {
-    if (!cache || d('[data-work-detail]').hidden || (simple && !detail.getClientRects().length)) return;
+    if (!cache || d('[data-work-detail]').hidden || !detail.isConnected || (simple && !detail.getClientRects().length)) return;
     if (renderedDetail !== `${snapshot}/${state.tab}`) {
       renderDetail();
       renderedDetail = `${snapshot}/${state.tab}`;

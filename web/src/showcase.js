@@ -2,6 +2,7 @@ import { currentCycle04 } from './cycle04-data.js';
 import { mountDemoMode } from './demo-mode.js';
 
 let tour;
+export const endShowcase = () => tour?.getState().active ? tour.end() : undefined;
 
 export async function startShowcase({button,workspace,laboratory}) {
   if (tour?.getState().active) return;
@@ -10,6 +11,7 @@ export async function startShowcase({button,workspace,laboratory}) {
     mapHidden:document.querySelector('#observatorio').hidden};
   const [{data}, portal] = await Promise.all([currentCycle04(),workspace()]);
   await portal.ready();
+  if (!button.isConnected) return;
   if (document.querySelector('.work-controls').hidden) throw new Error('Abra a edição disponível antes da demonstração.');
   const example = data.anomalies.cases.find(row => row.agreement === 'both_same_direction');
   if (!example) throw new Error('A edição não contém o caso temporal usado nesta demonstração.');

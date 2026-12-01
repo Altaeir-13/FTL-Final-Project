@@ -73,7 +73,7 @@ export function mountInvestigation(container, { studies, search = location.searc
     $('investigation-share-label').hidden = true;
     $('investigation-share-status').textContent = '';
     if (!blocked) {
-      history.replaceState(null, '', `${location.pathname}${serializeInvestigationURL(selection, location.search)}${location.hash}`);
+      if (container.isConnected) history.replaceState(history.state, '', `${location.pathname}${serializeInvestigationURL(selection, location.search)}${location.hash}`);
       if (notify) onChange({ ...selection }, snapshot);
     }
   }

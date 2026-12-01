@@ -1,6 +1,7 @@
 import './cycle05.css';
 import { currentCycle04 } from './cycle04-data.js';
 import mark from './mark.svg';
+import { modeSelector } from './mode-selector.js';
 
 const p = (value, digits = 0) => Number(value).toLocaleString('pt-BR',{maximumFractionDigits:digits});
 const coverage = (part, whole) => `${p(part)} / ${p(whole)}`;
@@ -8,7 +9,7 @@ const date = value => value.split('-').reverse().join('/');
 
 export function productHeader(icon) {
   return `<header class="product-bar"><div class="product-bar-inner">
-    <a class="product-brand" href="./?modo=simples#inicio" aria-label="AquaClima · voltar ao início"><img src="${mark}" alt="" width="36" height="36"><strong>AquaClima</strong><small>Início</small></a>
+    <div class="mode-header-group"><a class="product-brand" href="./?modo=simples#inicio" data-interface-link aria-label="AquaClima · voltar ao início"><img src="${mark}" alt="" width="36" height="36"><strong>AquaClima</strong><small>Início</small></a>${modeSelector('tecnico')}</div>
     <nav aria-label="Navegação principal">
       <a class="nav-link" href="#visao-geral">${icon('grid')} Visão geral</a>
       <a class="nav-link" href="#observatorio">${icon('map')} Observatório</a>
@@ -54,10 +55,10 @@ export function productOverview(icon) {
   </section>`;
 }
 
-export function mountProduct(openLab, search) {
-  const overview = document.querySelector('#visao-geral');
+export function mountProduct(openLab, search, app) {
+  const overview = app.querySelector('#visao-geral');
   const metrics = overview.querySelector('[data-product-metrics]');
-  let workspace;
+  let workspace, controller;
   let overviewTask;
   async function readyOverview() {
     if (overviewTask) return overviewTask;
@@ -96,29 +97,38 @@ export function mountProduct(openLab, search) {
 
   const routes = ['#observatorio','#pivo'];
   function getWorkspace(initial) {
-    for (const route of routes) document.querySelector(route).hidden = false;
-    workspace ??= import('./workspace.js').then(({mountWorkspace}) => mountWorkspace({openLab, search, initial})).catch(error => {
+    for (const route of routes) app.querySelector(route).hidden = false;
+    workspace ??= import('./workspace.js').then(({mountWorkspace}) => {
+      controller = mountWorkspace({openLab,search,initial,app});
+      return controller;
+    }).catch(error => {
       workspace = undefined;
       throw error;
     });
     return workspace;
   }
   let lastLink;
-  async function navigate(preserveScroll = false) {
+  async function navigate(preserveScroll = false, selection) {
+    if (!app.isConnected) return;
     const hash = location.hash || '#visao-geral';
-    for (const link of document.querySelectorAll('.product-bar .nav-link')) {
+    for (const link of app.querySelectorAll('.product-bar .nav-link')) {
       const active = link.hash === hash && (hash !== '#laboratorio' || link === lastLink);
       link.classList.toggle('active',active);
       if (active) link.setAttribute('aria-current','location'); else link.removeAttribute('aria-current');
     }
     if (hash === '#visao-geral') void readyOverview();
     if (routes.includes(hash)) {
-      try { await (await getWorkspace()).ready(); }
-      catch (error) { document.querySelector(hash).textContent = error.message; }
-      if (!preserveScroll && location.hash === hash) document.querySelector(hash).scrollIntoView({block:'start',behavior:'instant'});
+      try {
+        const reopen = Boolean(workspace);
+        const page = await getWorkspace(selection);
+        await page.ready();
+        if (reopen && selection) await page.select(selection);
+        page.showMap(); page.showDetail();
+      } catch (error) { app.querySelector(hash).textContent = error.message; }
+      if (!preserveScroll && app.isConnected && location.hash === hash) app.querySelector(hash).scrollIntoView({block:'start',behavior:'instant'});
     }
   }
-  document.addEventListener('click', async event => {
+  app.addEventListener('click', async event => {
     const link = event.target.closest('a[data-lab-area],a[data-territory-open]');
     if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
@@ -127,7 +137,7 @@ export function mountProduct(openLab, search) {
       const region = link.dataset.territoryOpen;
       location.hash = 'observatorio';
       await (await getWorkspace({region,pivot:region === 'guadalupe' ? 'PI:5795' : '8087'})).select({region});
-      if (location.hash === '#observatorio') await navigate();
+      if (app.isConnected && location.hash === '#observatorio') await navigate();
     } else {
       const selection = workspace?.then(target => target.getState(), () => undefined);
       const opening = openLab(link.dataset.labArea,selection);
@@ -136,6 +146,5 @@ export function mountProduct(openLab, search) {
     }
   });
   window.addEventListener('hashchange', event => void navigate(event.detail?.preserveScroll));
-  void navigate();
-  return getWorkspace;
+  return {getWorkspace,navigate,getSelection:() => controller?.getState()};
 }
