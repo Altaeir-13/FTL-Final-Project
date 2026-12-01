@@ -4,6 +4,7 @@ import { currentCycle05 } from './cycle05-data.js';
 import { digest256 } from './cycle04-data.js';
 import { AQUACLIMA_VERSION, evidenceReopening, openPrintableEvidence } from './evidence-report.js';
 import { orbitalClipping } from './cycle03-evidence.js';
+import { renderSimpleDetail } from './workspace-detail.js';
 
 const regions = {'sao-marcos':'São Marcos', guadalupe:'Guadalupe'};
 const layers = {coverage:'Disponibilidade', spectral:'Índice espectral', quality:'Pixels válidos', residual:'Desvio experimental', agreement:'Concordância'};
@@ -31,6 +32,28 @@ const observationState = row => !accepted(row) ? 'gap' : review(row) ? 'quality'
 const methods = {harmonic:'Ridge harmônica', rain:'Ridge com chuva'};
 const eligible = row => row?.agreement != null && !['abstained','not_in_model_evaluation'].includes(row.agreement);
 const title = id => `ANA ${id.split(':').at(-1)}`;
+const monthFormatter = new Intl.DateTimeFormat('pt-BR',{month:'long',year:'numeric',timeZone:'UTC'});
+const monthLabel = month => monthFormatter.format(new Date(`${month}-01T00:00:00Z`));
+const views = {coverage:'Áreas com dados disponíveis',ndvi:'Índice de vegetação (NDVI)',ndmi:'Índice sensível à água na vegetação (NDMI)',quality:'Qualidade das imagens'};
+const agreementColors = {both_same_direction:colors.agree,both_opposite_directions:colors.opposite,
+  harmonic_only:colors.flag,rain_only:colors.flag,within_limits:colors.within};
+const scales = {
+  ndvi:{low:-1,high:1,stops:['#ead9ae','#c8d996','#006851'],note:'Valores mais altos costumam indicar uma resposta mais forte da vegetação à luz.'},
+  ndmi:{low:-1,high:1,stops:['#eecdab','#cabfe4','#403482'],note:'Valores mais altos indicam uma resposta maior do índice, que é sensível à água na vegetação.'},
+  quality:{low:70,high:100,stops:['#f5e5a7','#e49b52','#843b14'],note:'Menor porcentagem de pixels utilizáveis entre as imagens aceitas no mês. O recorte aceito tem pelo menos 70%.'},
+  residual:{low:-0.6,high:0.6,stops:['#2d5890','#f8f0e5','#a3442a'],note:'Diferença entre o índice observado e o estimado pelo modelo sazonal. A escala vai de −0,6 a 0,6 neste acervo.'},
+};
+
+function paletteColor(value, {low,high,stops}) {
+  const position = Math.max(0,Math.min(1,(value-low)/(high-low))) * (stops.length-1);
+  const i = Math.min(Math.floor(position),stops.length-2);
+  const channels = [1,3,5].map(offset => {
+    const start = Number.parseInt(stops[i].slice(offset,offset+2),16);
+    const end = Number.parseInt(stops[i+1].slice(offset,offset+2),16);
+    return Math.round(start + (end-start)*(position-i)).toString(16).padStart(2,'0');
+  });
+  return `#${channels.join('')}`;
+}
 
 export function parseWorkspaceLink(search) {
   const params = new URLSearchParams(search);
@@ -49,10 +72,10 @@ export const workspaceIdentity = (state, edition, views) => digest256(new TextEn
   'aqua5-investigation-v1', edition, views, state.region, state.pivot, state.month, state.index,
 ])));
 
-function linkFor(state, edition, views, snapshot) {
+function linkFor(state, edition, views, snapshot, simple) {
   const url = new URL(location.pathname, location.origin);
   for (const key of keys) url.searchParams.set(`ac_${key}`, ({edition,views,snapshot})[key] ?? state[key]);
-  url.hash = 'pivo';
+  url.hash = simple ? 'area-selecionada' : 'pivo';
   return url.href;
 }
 
@@ -85,40 +108,46 @@ function outline(feature) {
   return `<svg viewBox="0 0 132 132" role="img" aria-label="Contorno geográfico ANA, norte para cima"><path d="${path}" fill="#c6e9eb" stroke="#176075" stroke-width="1.5" fill-rule="evenodd"/><text x="112" y="16" fill="#176075" font-size="10">N ↑</text></svg>`;
 }
 
-export function mountWorkspace({openLab, search = location.search, initial = {}}) {
+export function mountWorkspace({openLab, search = location.search, initial = {}, simple = false}) {
   const root = document.querySelector('#observatorio');
   const detail = document.querySelector('#pivo');
-  root.innerHTML = `<header class="workspace-heading"><div><p class="product-kicker">Geometrias oficiais e séries mensais</p><h2 id="workspace-title">Observatório territorial</h2></div><span data-work-edition></span></header>
+  const eligibility = `<label>${simple ? 'Mostrar somente' : 'Elegibilidade'}<select data-work-key="eligibility">${options({all:'Todos os pivôs',observed:'Com dados disponíveis',quality:'Qualidade de 80% ou mais',model:'Com comparação de modelos'})}</select></label>`;
+  const searchBox = `<label for="work-search">Buscar identificador ANA${simple ? '<input id="work-search" type="search" autocomplete="off" inputmode="numeric" placeholder="Ex.: 8087">' : ''}</label>${simple ? '' : '<input id="work-search" type="search" autocomplete="off" inputmode="numeric" placeholder="Ex.: 8087">'}`;
+  const exportButtons = `<div class="work-export"><button type="button" data-work-export="csv">${simple ? 'Baixar CSV' : 'CSV'}</button><button type="button" data-work-export="geojson">${simple ? 'Baixar GeoJSON' : 'GeoJSON'}</button></div>`;
+  root.innerHTML = `${simple ? '<h3 id="workspace-title" class="sr-only">Visualizações do mapa</h3>' : '<header class="workspace-heading"><div><p class="product-kicker">Geometrias oficiais e séries mensais</p><h2 id="workspace-title">Observatório territorial</h2></div><span data-work-edition></span></header>'}
     <div class="work-controls" hidden>
       <label>Região<select data-work-key="region">${options(regions)}</select></label>
       <label>Mês <select data-work-key="month"></select></label>
-      <label>Índice<select data-work-key="index">${options(indices)}</select></label>
-      <label>Camada<select data-work-key="layer">${options(layers)}</select></label>
-      <label>Elegibilidade<select data-work-key="eligibility">${options({all:'Todos os pivôs',observed:'Observação aceita',quality:'Qualidade ≥ 80%',model:'Resíduos comparáveis'})}</select></label>
+      ${simple ? '<label>O que você deseja visualizar?<select data-work-key="view"></select></label>' : `
+      <label>Índice<select data-work-key="index">${options(indices)}</select></label><label>Camada<select data-work-key="layer">${options(layers)}</select></label>${eligibility}`}
     </div>
     <p class="work-status" role="status" data-work-status></p>
+    ${simple ? `<details class="work-advanced" hidden><summary>Filtros avançados e exportações</summary><div>${searchBox}${eligibility}
+      <label data-work-agreement hidden><input type="checkbox" data-work-match> Ver concordância dos modelos</label>${exportButtons}</div></details>` : ''}
     <div class="work-grid" hidden><div class="work-map-frame"><div id="territory-map" aria-label="Mapa de pivôs por região"></div><div class="work-legend" data-work-legend></div></div>
-      <div class="work-list-pane"><label for="work-search">Buscar identificador ANA</label><input id="work-search" type="search" autocomplete="off" inputmode="numeric" placeholder="Ex.: 8087">
-        <p data-work-count></p><div data-work-list class="work-list" aria-label="Pivôs no recorte"></div><div class="work-export"><button type="button" data-work-export="csv">CSV</button><button type="button" data-work-export="geojson">GeoJSON</button></div><a class="work-open-pivot" href="#pivo" data-work-open>Investigar pivô</a></div></div>`;
-  detail.innerHTML = `<header class="workspace-heading"><div><p class="product-kicker" data-work-context>Observação mensal verificada</p><h2 id="workspace-pivot-title">Investigação de pivô</h2></div><a href="#observatorio">Voltar ao mapa</a></header>
+      <div class="work-list-pane">${simple ? '<h3>Escolha um pivô</h3><p class="work-map-selection" data-work-selection></p><a class="work-open-pivot" href="#area-selecionada" data-work-open>Investigar pivô</a>' : searchBox}
+        <p data-work-count></p><div data-work-list class="work-list" aria-label="Pivôs no recorte"></div>${simple ? '' : `${exportButtons}<a class="work-open-pivot" href="#pivo" data-work-open>Investigar pivô</a>`}</div></div>`;
+  const actions = `<div class="work-detail-actions"><a data-work-share>Link desta investigação</a><button type="button" data-work-copy>Copiar link</button><button type="button" data-work-sheet>${simple ? 'Abrir ficha de investigação (A4)' : 'Imprimir ficha A4'}</button></div>`;
+  detail.innerHTML = `<header class="workspace-heading"><div><p class="product-kicker" data-work-context>Observação mensal verificada</p>${simple ? '<h1 id="workspace-pivot-title">Investigação de uma área</h1>' : '<h2 id="workspace-pivot-title">Investigação de pivô</h2>'}</div><a href="${simple ? '#mapa-das-areas' : '#observatorio'}">Voltar ao mapa</a></header>
     <p class="work-status" data-detail-status role="status"></p><div data-work-detail hidden>
-    <div class="work-facts" data-work-facts></div><div class="work-tabbar" role="group" aria-label="Evidências do pivô">${Object.entries(tabs).map(([key,label]) => `<button type="button" data-work-tab="${key}">${label}</button>`).join('')}</div>
-    <section class="work-tab" data-work-tab-body></section>
-    <div class="work-detail-actions"><a data-work-share>Link desta investigação</a><button type="button" data-work-copy>Copiar link</button><button type="button" data-work-sheet>Imprimir ficha A4</button></div></div>`;
+    ${simple ? '<div class="work-simple-detail" data-work-tab-body></div>' : `<div class="work-facts" data-work-facts></div><div class="work-tabbar" role="group" aria-label="Evidências do pivô">${Object.entries(tabs).map(([key,label]) => `<button type="button" data-work-tab="${key}">${label}</button>`).join('')}</div><section class="work-tab" data-work-tab-body></section>`}
+    ${actions}</div>`;
   const q = selector => root.querySelector(selector);
   const d = selector => detail.querySelector(selector);
   const controls = q('.work-controls');
   const list = q('[data-work-list]');
   const grid = q('.work-grid');
+  const advanced = q('.work-advanced');
   const status = q('[data-work-status]');
   const pane = d('[data-work-tab-body]');
   const detailStatus = d('[data-detail-status]');
   const state = {region:'sao-marcos',pivot:'8087',month:'2025-07',index:'ndvi',layer:'coverage',eligibility:'all',tab:'series',...initial};
   const remembered = {};
-  let pkg, cache, map, mapRegion, readyTask, shown, match, snapshot, renderedDetail, requested, current = 0;
+  let pkg, cache, map, mapRegion, readyTask, shown, anomalies, match, snapshot, renderedDetail, requested, current = 0;
 
   function blocked(message, onRetry, label = 'Tentar novamente') {
-    for (const node of [controls,grid,d('[data-work-detail]')]) node.hidden = true;
+    for (const node of [controls,grid,advanced,d('[data-work-detail]')].filter(Boolean)) node.hidden = true;
+    for (const node of [root,detail]) node.removeAttribute('aria-busy');
     for (const node of [status,detailStatus]) {
       node.setAttribute('role','alert'); node.textContent = message;
       const button = document.createElement('button');
@@ -138,7 +167,7 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
     const months = [...new Set(rows.map(row => row.month))].sort();
     if (isMain && !recent.length) for (const row of pkg.science.data.observatory.coverage) months.push(row.month);
     const anomalies = isMain && selection.month.startsWith('2025') &&
-      (['residual','agreement'].includes(selection.layer) || selection.tab === 'residuals' || selection.eligibility === 'model') ? await pkg.science.json('anomalies.json') : [];
+      (simple || ['residual','agreement'].includes(selection.layer) || selection.tab === 'residuals' || selection.eligibility === 'model') ? await pkg.science.json('anomalies.json') : [];
     return {geometry, rows, months, climate, anomalies};
   }
 
@@ -192,7 +221,8 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
     }
     Object.assign(next,patch);
     requested = next;
-    status.textContent = 'Verificando o recorte selecionado…';
+    status.textContent = simple ? 'Atualizando o mapa…' : 'Verificando o recorte selecionado…';
+    q('[data-work-open]').setAttribute('aria-disabled','true');
     d('[data-work-sheet]').disabled = true;
     d('[data-work-share]').setAttribute('aria-disabled','true');
     for (const button of root.querySelectorAll('[data-work-export]')) button.disabled = true;
@@ -202,6 +232,7 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
     } finally {
       if (requested === next) {
         requested = null;
+        q('[data-work-open]').removeAttribute('aria-disabled');
         d('[data-work-sheet]').disabled = false;
         d('[data-work-share]').removeAttribute('aria-disabled');
       }
@@ -223,33 +254,36 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
     Object.assign(state,next);
     cache = data; snapshot = nextSnapshot;
     shown = new Map(cache.rows.filter(row => row.month === state.month).map(row => [row.pivot_id,row]));
+    anomalies = new Map(cache.anomalies.filter(row => row.month === state.month && row.target === targetOf(state.index)).map(row => [row.pivot_id,row]));
+    const hasExperimental = [...anomalies.values()].some(row => eligible(row) && Number.isFinite(row.residual_harmonic));
+    const fellBack = simple && !hasExperimental && ['residual','agreement'].includes(state.layer);
+    if (simple && !hasExperimental) {
+      if (fellBack) state.layer = 'coverage';
+      if (state.eligibility === 'model') state.eligibility = 'all';
+    }
     status.setAttribute('role','status'); status.textContent = '';
     detailStatus.setAttribute('role','status'); detailStatus.textContent = '';
-    for (const node of [controls,grid,d('[data-work-detail]')]) node.hidden = false;
-    q('[data-work-edition]').textContent = 'Ciclo 04 · edição científica';
-    q('[data-work-key=month]').innerHTML = options(Object.fromEntries(cache.months.slice().reverse().map(month => [month,month])));
-    for (const input of controls.querySelectorAll('select')) input.value = state[input.dataset.workKey];
-    if (mapRegion !== state.region) {
-      map?.destroy();
-      const symbolGeometry = {...cache.geometry,features:cache.geometry.features.map(feature => {
-        const ring = feature.geometry.type === 'MultiPolygon' ? feature.geometry.coordinates[0][0] : feature.geometry.coordinates[0];
-        const point = [0,1].map(axis => (Math.min(...ring.map(p => p[axis])) + Math.max(...ring.map(p => p[axis]))) / 2);
-        return {...feature,properties:{...feature.properties,map_point:point}};
-      })};
-      map = createMap(q('#territory-map'),symbolGeometry,id => void select({pivot:id}),{
-        minZoom:6,label:regions[state.region],title:regions[state.region],subtitle:'Edição de investigação',
-        contextGeometry:state.region === 'sao-marcos' ? cache.climate.basin : null, symbolBelowZoom:13,labelMinZoom:13,
-        ariaLabel:'Mapa territorial. Use Tab e Enter para selecionar polígonos ou escolha um pivô na lista.',polygonStyle, legendLabel:'Pivôs ANA',
-      });
-      mapRegion = state.region;
+    for (const node of [controls,grid,advanced,d('[data-work-detail]')].filter(Boolean)) node.hidden = false;
+    for (const node of [root,detail]) node.removeAttribute('aria-busy');
+    if (!simple) q('[data-work-edition]').textContent = 'Ciclo 04 · edição científica';
+    q('[data-work-key=month]').innerHTML = options(Object.fromEntries(cache.months.slice().reverse().map(month => [month,simple ? monthLabel(month) : month])));
+    if (simple) {
+      const view = q('[data-work-key=view]');
+      const selected = state.layer === 'spectral' ? state.index : state.layer === 'agreement' ? 'residual' : state.layer;
+      view.innerHTML = options(hasExperimental ? {...views,residual:`Desvios experimentais (${indices[state.index]})`} : views);
+      view.value = selected;
+      q('[data-work-agreement]').hidden = !hasExperimental;
+      q('[data-work-match]').checked = state.layer === 'agreement';
+      q('[data-work-key=eligibility] option[value=model]').hidden = !hasExperimental;
+      const count = cache.geometry.features.filter(feature => evidence(idOf(feature)).kind !== 'gap').length;
+      const mode = state.layer === 'agreement' ? 'Concordância dos modelos' : view.selectedOptions[0].textContent;
+      status.textContent = `${regions[state.region]} · ${monthLabel(state.month)} · ${mode}. ${count} de ${cache.geometry.features.length} pivôs com dados para esta visualização.${fellBack ? ' Desvios experimentais indisponíveis neste recorte.' : ''}${state.month === '2026-11' ? ' Novembro de 2026 tem dados parciais.' : ''}`;
     }
-    map.refreshStyles(); map.select(state.pivot);
+    for (const input of root.querySelectorAll('select[data-work-key]:not([data-work-key=view])')) input.value = state[input.dataset.workKey];
+    showMap();
     drawList();
     q('[data-work-open]').textContent = `Investigar ${title(state.pivot)}`;
-    if (renderedDetail !== `${snapshot}/${state.tab}`) {
-      renderDetail();
-      renderedDetail = `${snapshot}/${state.tab}`;
-    }
+    showDetail();
     if (match && nextSnapshot !== match.snapshot) {
       const url = new URL(location.href);
       for (const key of keys) url.searchParams.delete(`ac_${key}`);
@@ -258,48 +292,99 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
     }
   }
 
-  const anomaliesFor = () => new Map(cache.anomalies.filter(row => row.month === state.month && row.target === targetOf(state.index)).map(row => [row.pivot_id,row]));
-  function included(id, anomaly) {
-    const row = shown.get(id);
-    return ({all:true,observed:accepted(row),quality:accepted(row) && !review(row),model:eligible(anomaly)})[state.eligibility];
+  function showMap() {
+    if (!cache || grid.hidden || (simple && !root.getClientRects().length)) return;
+    if (mapRegion !== state.region) {
+      map?.destroy();
+      const symbolGeometry = {...cache.geometry,features:cache.geometry.features.map(feature => {
+        const ring = feature.geometry.type === 'MultiPolygon' ? feature.geometry.coordinates[0][0] : feature.geometry.coordinates[0];
+        const point = [0,1].map(axis => (Math.min(...ring.map(p => p[axis])) + Math.max(...ring.map(p => p[axis]))) / 2);
+        return {...feature,properties:{...feature.properties,map_point:point}};
+      })};
+      map = createMap(q('#territory-map'),symbolGeometry,id => void select({pivot:id}),{
+        minZoom:6,label:regions[state.region],title:regions[state.region],
+        subtitle:simple ? (state.region === 'sao-marcos' ? 'Bacia do rio São Marcos · Goiás e Minas Gerais' : 'Piauí · amostra de 2025') : 'Edição de investigação',
+        contextGeometry:state.region === 'sao-marcos' ? cache.climate.basin : null, symbolBelowZoom:13,labelMinZoom:13,
+        ariaLabel:'Mapa territorial. Use Tab e Enter para selecionar polígonos ou escolha um pivô na lista.',polygonStyle, legendLabel:'Pivôs ANA',
+        valueLabel:id => evidence(id).label, compactLegend:simple,
+      });
+      mapRegion = state.region;
+    }
+    map.invalidateSize();
+    map.refreshStyles(); map.select(state.pivot);
   }
 
-  function polygonStyle(id) {
+  function showDetail() {
+    if (!cache || d('[data-work-detail]').hidden || (simple && !detail.getClientRects().length)) return;
+    if (renderedDetail !== `${snapshot}/${state.tab}`) {
+      renderDetail();
+      renderedDetail = `${snapshot}/${state.tab}`;
+    }
+  }
+
+  function included(id) {
     const row = shown.get(id);
-    const anomaly = cache.anomalies.find(entry => entry.pivot_id === id && entry.month === state.month && entry.target === targetOf(state.index));
-    const kind = observationState(row);
-    let fill = colors[kind];
-    if (state.layer === 'spectral' && accepted(row)) fill = ['#b6d8df','#6da9b8','#236783'][row[targetOf(state.index)] < .2 ? 0 : row[targetOf(state.index)] < .6 ? 1 : 2];
-    if (state.layer === 'agreement' && eligible(anomaly)) fill = colors[({both_same_direction:'agree',both_opposite_directions:'opposite',
-      harmonic_only:'flag',rain_only:'flag',within_limits:'within'})[anomaly.agreement]];
-    if (state.layer === 'residual' && eligible(anomaly)) fill = anomaly.status_harmonic === 'experimental_outlier' ? colors.flag : colors.within;
-    if (['residual','agreement'].includes(state.layer) && !eligible(anomaly) && kind === 'observed') fill = colors.abstain;
-    const available = included(id,anomaly);
+    return ({all:true,observed:accepted(row),quality:accepted(row) && !review(row),model:eligible(anomalies.get(id))})[state.eligibility];
+  }
+
+  function evidence(id) {
+    const row = shown.get(id);
+    const anomaly = anomalies.get(id);
+    const layer = state.layer;
+    if (layer === 'coverage') {
+      const kind = simple && accepted(row) ? 'observed' : observationState(row);
+      return {kind,fill:colors[kind],label:kind === 'gap' && simple ? 'Sem dados de satélite aceitos' : states[kind]};
+    }
+    if (layer === 'agreement' && eligible(anomaly)) {
+      return {kind:'observed',fill:agreementColors[anomaly.agreement],label:agreementLabels[anomaly.agreement]};
+    }
+    const key = layer === 'spectral' ? state.index : layer;
+    const values = {ndvi:row?.ndvi_median,ndmi:row?.ndmi_median,quality:row?.valid_pixel_pct_min,residual:eligible(anomaly) ? anomaly.residual_harmonic : null};
+    const value = values[key];
+    if (accepted(row) && Number.isFinite(value)) {
+      return {kind:'observed',fill:paletteColor(value,scales[key]),label:`${number(value,key === 'quality' ? 1 : 3)}${key === 'quality' ? '%' : ''}`};
+    }
+    return {kind:'gap',fill:colors.gap,label:accepted(row) ? 'Sem valor para esta visualização' : 'Sem dados de satélite aceitos'};
+  }
+
+  const matchesSearch = id => id.includes(q('#work-search').value.trim().replace(/^ANA\s*/i,'').toUpperCase());
+  function polygonStyle(id) {
+    const {kind,fill} = evidence(id);
+    const available = included(id) && (!simple || matchesSearch(id));
     return {color:kind === 'gap' ? '#61727c' : '#234f60',fillColor:fill,fillOpacity:available ? .78 : .08,
       opacity:available ? 1 : .28,dashArray:kind === 'gap' ? '3 3' : null};
   }
 
   function matching() {
-    const searchTerm = q('#work-search').value.trim().replace(/^ANA\s*/i,'').toUpperCase();
-    const anomalies = anomaliesFor();
-    return cache.geometry.features.filter(feature => idOf(feature).includes(searchTerm) && included(idOf(feature),anomalies.get(idOf(feature))));
+    return cache.geometry.features.filter(feature => matchesSearch(idOf(feature)) && included(idOf(feature)));
   }
 
   function drawList() {
     const features = matching();
-    q('[data-work-count]').textContent = `${features.length} de ${cache.geometry.features.length} pivôs no filtro`;
+    q('[data-work-count]').textContent = `${features.length} de ${cache.geometry.features.length} pivôs na lista`;
     list.innerHTML = features.map(feature => {
-      const id = idOf(feature), row = shown.get(id), kind = observationState(row);
-      const value = state.layer === 'quality' && accepted(row) ? `${number(row.valid_pixel_pct_min,1)}%` :
-        state.layer === 'spectral' && accepted(row) ? number(row[targetOf(state.index)],3) : states[kind];
-      return `<button type="button" data-work-pivot="${escape(id)}" aria-pressed="${id === state.pivot}"><strong>${title(id)}</strong><span>${escape(value)}</span></button>`;
-    }).join('') || '<p>Nenhum pivô corresponde ao filtro. Ajuste a busca ou a elegibilidade.</p>';
+      const id = idOf(feature);
+      return `<button type="button" data-work-pivot="${escape(id)}" aria-pressed="${id === state.pivot}"><strong>${title(id)}</strong><span>${escape(evidence(id).label)}</span></button>`;
+    }).join('') || '<p>Nenhum pivô corresponde à busca e aos filtros.</p>';
+    if (simple) {
+      const feature = cache.geometry.features.find(item => idOf(item) === state.pivot);
+      const location = feature.properties;
+      q('[data-work-selection]').innerHTML = `<strong>${title(state.pivot)} · ${escape(evidence(state.pivot).label)}</strong>${escape(location.MUNIC_NOME)}${location.UF ? `, ${escape(location.UF)}` : ''}${features.includes(feature) ? '' : ' · fora do filtro'}`;
+    }
     for (const button of root.querySelectorAll('[data-work-export]')) button.disabled = !features.length;
-    let legend = [['#208394',states.observed],['#d19241','Atenção à qualidade · abaixo de 80% ou valor ausente'],['#b4c1c7',states.gap]];
-    if (state.layer === 'spectral') legend = [['#b6d8df','−1 a < 0,2'],['#6da9b8','0,2 a < 0,6'],['#236783','0,6 a 1'],[colors.gap,states.gap]];
-    if (state.layer === 'agreement') legend = ['agree','opposite','flag','within','quality','abstain'].map(key => [colors[key],states[key]]);
-    if (state.layer === 'residual') legend = [['#b272c5','Ridge harmônica · fora do limiar local'],['#679fac',states.within],[colors.quality,states.quality],[colors.abstain,states.abstain]];
-    q('[data-work-legend]').innerHTML = legend.map(([fill,label]) => `<span><i style="background:${fill}" aria-hidden="true"></i>${label}</span>`).join('');
+    const scale = scales[state.layer === 'spectral' ? state.index : state.layer];
+    const gap = [colors.gap, state.layer === 'coverage' ? 'Sem observação aceita' : 'Sem dado para esta visualização', true];
+    const legend = [gap];
+    if (state.layer === 'coverage') {
+      legend.unshift([colors.observed,states.observed]);
+      if (!simple) legend.unshift([colors.quality,'Atenção à qualidade · abaixo de 80% ou valor ausente']);
+    }
+    if (state.layer === 'agreement') legend.unshift(...['agree','opposite','flag','within'].map(key => [colors[key],states[key]]));
+    const unit = state.layer === 'quality' ? '%' : '';
+    const labels = scale && [scale.low,(scale.low + scale.high)/2,scale.high].map(value => `<span>${number(value,1).replace('-','−')}${unit}</span>`).join('');
+    q('[data-work-legend]').innerHTML = `${scale ? `<div class="work-scale"><div class="work-scale-key" style="background:linear-gradient(90deg,${scale.stops.join(',')})" aria-hidden="true"></div><div class="work-scale-labels">${labels}</div></div>` : ''}
+      ${legend.map(([fill,label,dashed]) => `<span><i ${dashed ? 'class="work-dashed"' : ''} style="background:${fill}" aria-hidden="true"></i>${label}</span>`).join('')}
+      ${simple ? `<p>${scale?.note ?? (state.layer === 'agreement' ? 'Os modelos podem sinalizar sozinhos ou juntos. Os sinais têm caráter experimental.' : 'A cor indica se houve imagem aceita no mês.')} A borda de destaque indica a área selecionada.</p>` : ''}`;
   }
 
   function pivotRows() {
@@ -321,12 +406,23 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
     const power = cache.climate.temperature;
     const cell = state.region === 'sao-marcos' ? power.membership[state.pivot] : null;
     const isMain = state.region === 'sao-marcos';
+    const share = d('[data-work-share]');
+    share.href = linkFor(state,pkg.science.inventory,pkg.inventory,snapshot,simple);
+    share.setAttribute('aria-label','Reabrir esta investigação compartilhada');
+    d('#workspace-pivot-title').textContent = title(state.pivot);
+    if (simple) {
+      d('[data-work-context]').textContent = `${regions[state.region]} · ${monthLabel(state.month)}`;
+      const anomaly = anomalies.get(state.pivot);
+      renderSimpleDetail(pane,{state,row,feature,rows,history:cache.rows,science:pkg.science,cell:chirpsCell(row),
+        temperature:power.rows.find(item => item.power_cell_id === cell && item.month === state.month)?.temperature_c,
+        experimental:eligible(anomaly) ? residualTable(anomaly) : ''});
+      return;
+    }
     const past = offset => {
       const day = new Date(`${state.month}-01T00:00:00Z`);
       day.setUTCMonth(day.getUTCMonth() - offset);
       return day.toISOString().slice(0,7);
     };
-    d('#workspace-pivot-title').textContent = title(state.pivot);
     d('[data-work-context]').textContent = `${regions[state.region]} · ${state.month} · ${indices[state.index]}`;
     d('[data-work-facts]').innerHTML = `<div><span>Polígono ANA</span><strong>${number(feature.properties.area_ha)} ha</strong></div>
       <div><span>Observação no mês</span><strong>${states[observationState(row)]}</strong></div>
@@ -351,7 +447,7 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
         ['Temperatura M−6 · °C',number(antecedentTemperature,1)],['Fonte e escala','CHIRPS Final e NASA POWER · defasagens nominais'],
       ])}</details>`);
     } else if (state.tab === 'residuals') {
-      const anomaly = anomaliesFor().get(state.pivot);
+      const anomaly = anomalies.get(state.pivot);
       pane.innerHTML = `<h3>Resíduos e referência</h3>${residualTable(anomaly)}${row?.[`historical_${targetOf(state.index)}`] != null ?
         `<p>Mediana histórica do mês: ${number(row[`historical_${targetOf(state.index)}`],4)} · ${row.historical_sample_months} posições históricas.</p>` : ''}
         <p>O residual é observado menos estimado. A sinalização segue o limiar local e a elegibilidade da edição. A causa de um desvio exige evidência agronômica independente.</p>
@@ -365,8 +461,6 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
         ['Célula NASA POWER',cell ?? 'Indisponível'],['Inventário Ciclo 04',pkg.science.inventory],['Inventário de apresentação',pkg.inventory],['Identidade da investigação',snapshot],
       ])}`;
     }
-    const share = d('[data-work-share]'); share.href = linkFor(state,pkg.science.inventory,pkg.inventory,snapshot);
-    share.setAttribute('aria-label','Reabrir esta investigação compartilhada');
   }
 
   async function sheet(trigger) {
@@ -415,11 +509,18 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
         ${evidenceReopening(href)}</footer></article>`,{utility:false,returnFocus:trigger});
   }
 
-  controls.addEventListener('change',event => {
+  root.addEventListener('change',event => {
     const key = event.target.dataset.workKey;
-    if (key) void select({[key]:event.target.value});
+    const value = event.target.value;
+    if (key === 'view') void select(Object.hasOwn(indices,value) ? {index:value,layer:'spectral'} : {layer:value});
+    else if (key) void select({[key]:value});
+    else if (event.target.hasAttribute('data-work-match')) void select({layer:event.target.checked ? 'agreement' : 'residual'});
   });
-  q('#work-search').addEventListener('input',() => { if (!requested) drawList(); });
+  q('#work-search').addEventListener('input',() => {
+    if (!cache || requested) return;
+    if (simple) map?.refreshStyles();
+    drawList();
+  });
   list.addEventListener('click', async event => {
     const button = event.target.closest('[data-work-pivot]');
     if (!button) return;
@@ -428,9 +529,9 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
     list.querySelector(`[data-work-pivot="${CSS.escape(pivot)}"]`)?.focus({preventScroll:true});
   });
   root.addEventListener('click',event => {
+    if (requested && event.target.closest('[data-work-open]')) { event.preventDefault(); return; }
     const format = event.target.dataset.workExport;
     if (!format || requested) return;
-    const anomalies = anomaliesFor();
     const features = matching().map(feature => ({type:'Feature', geometry:feature.geometry,properties:{pivot_id:idOf(feature),area_ha:feature.properties.area_ha,
       region:state.region,month:state.month,index:state.index,layer:state.layer,edition:pkg.science.inventory,
       ...shown.get(idOf(feature)),agreement:anomalies.get(idOf(feature))?.agreement ?? null}}));
@@ -458,7 +559,7 @@ export function mountWorkspace({openLab, search = location.search, initial = {}}
       .catch(() => { detailStatus.textContent = 'Use a opção de copiar endereço no link da investigação.'; });
   });
 
-  return {ready,select,getState:() => ({...state}),
+  return {ready,select,showMap,showDetail,getState:() => ({...state}),
     capture:() => ({state:{...state},view:map?.getView(),search:q('#work-search').value,remembered:structuredClone(remembered)}),
     async restore(saved) {
       await select(saved.state);

@@ -80,10 +80,20 @@ export async function mountLaboratory(root, initialSearch, inLab) {
   let map, lastMap, imageVersion = 0;
   root.innerHTML = `
     <header class="lab-header">
-      <div><p class="lab-kicker">Bacia do rio São Marcos</p><h2 id="laboratorio-title">Laboratório AquaClima 2.0</h2>
-      <p>Explore a expansão territorial, a série de 2025 e os desvios dos modelos com evidências rastreáveis.</p></div>
+      <div><p class="lab-kicker">Análises avançadas</p><h2 id="laboratorio-title">Laboratório científico AquaClima</h2>
+      <p>Consulte os experimentos, protocolos e acervos da pesquisa. <a href="./?modo=simples#inicio">Voltar à experiência principal</a></p></div>
       <dl><div><dt>Cenas comuns em 2025</dt><dd>Julho e novembro</dd></div><div><dt>Polígonos ANA</dt><dd>${data.geometries.features.length}</dd></div></dl>
     </header>
+    <details class="lab-section"><summary>Glossário científico</summary><dl>
+      <dt><strong>NDVI e NDMI</strong></dt><dd>Índices de satélite. O NDVI responde à presença e à atividade da vegetação. O NDMI é sensível à água na vegetação e à sua estrutura.</dd>
+      <dt><strong>Ridge harmônica e regularização</strong></dt><dd>Modelo que aprende padrões que se repetem ao longo do ano. A regularização limita o ajuste a oscilações muito específicas dos dados de treino.</dd>
+      <dt><strong>Resíduo, anomalia e concordância</strong></dt><dd>O resíduo é o valor observado menos o estimado. Um desvio além do intervalo experimental é sinalizado. Concordância compara os sinais entre modelos.</dd>
+      <dt><strong>Ablação</strong></dt><dd>Comparação com e sem uma informação, como chuva, para medir sua contribuição ao modelo no mesmo teste.</dd>
+      <dt><strong>Coorte e elegibilidade</strong></dt><dd>Coorte é o grupo estudado. Elegibilidade indica que os dados atendem aos critérios de uma análise. Quando faltam esses critérios, o teste pode se abster.</dd>
+      <dt><strong>Célula CHIRPS e protocolo multicélula</strong></dt><dd>A chuva é estimada por pedaços de uma grade geográfica. O protocolo multicélula organiza as comparações levando em conta os pivôs que compartilham a mesma estimativa.</dd>
+      <dt><strong>MAE e RMSE</strong></dt><dd>O MAE é o tamanho médio do erro. O RMSE dá mais peso a erros grandes. Ambos são calculados sobre os índices observados.</dd>
+      <dt><strong>Referência sazonal e emissão prospectiva</strong></dt><dd>A referência resume meses equivalentes de anos anteriores. A emissão de dezembro de 2026 registra estimativas antes do mês e aguarda observações para avaliação.</dd>
+    </dl></details>
     <div class="lab-toolbar" aria-label="Filtros do laboratório">
       <label>Recorte <select id="lab-period" aria-label="Recorte"></select></label><label>Coorte <select id="lab-cohort" aria-label="Coorte"></select></label>
       <label>Mês <select id="lab-month"></select></label><label>Mapa <select id="lab-layer"></select></label>

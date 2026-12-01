@@ -8,13 +8,13 @@ const date = value => value.split('-').reverse().join('/');
 
 export function productHeader(icon) {
   return `<header class="product-bar"><div class="product-bar-inner">
-    <a class="product-brand" href="#visao-geral" aria-label="AquaClima · visão geral"><img src="${mark}" alt="" width="36" height="36"><strong>AquaClima</strong><small>2.0</small></a>
+    <a class="product-brand" href="./?modo=simples#inicio" aria-label="AquaClima · voltar ao início"><img src="${mark}" alt="" width="36" height="36"><strong>AquaClima</strong><small>Início</small></a>
     <nav aria-label="Navegação principal">
       <a class="nav-link" href="#visao-geral">${icon('grid')} Visão geral</a>
       <a class="nav-link" href="#observatorio">${icon('map')} Observatório</a>
       <a class="nav-link" href="#pivo">${icon('activity')} Investigação</a>
       <a class="nav-link" href="#laboratorio" data-lab-area="orbital">${icon('layers')} Centro orbital</a>
-      <a class="nav-link" href="#laboratorio" data-lab-area="models">${icon('flask')} Laboratório</a>
+      <a class="nav-link" href="#laboratorio" data-lab-area="models">${icon('flask')} Laboratório científico</a>
       <a class="nav-link" href="#proveniencia">${icon('book')} Metodologia</a>
     </nav></div></header>`;
 }

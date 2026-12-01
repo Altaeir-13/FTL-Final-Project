@@ -67,15 +67,15 @@ export function createMap(container, geojson, onSelect, study = {}) {
   function layerStyle(layer, selected) {
     const style = pivotStyle(layer.feature);
     if (!selected) return style;
-    return study.polygonStyle ? { ...style, color: selectedStyle.color, weight: 4, fillOpacity: 0.86 } : selectedStyle;
+    return study.polygonStyle ? { ...style, color: selectedStyle.color, weight: 4, fillOpacity: Math.min(.86,style.fillOpacity * 1.1) } : selectedStyle;
   }
 
   function styleSymbol(id) {
     const point = points.get(id);
     if (!point) return;
-    const selected = id === selectedId, style = pivotStyle(layers.get(id).feature);
+    const selected = id === selectedId, style = layerStyle(layers.get(id),selected);
     point.setRadius(selected ? 7 : 5.5);
-    point.setStyle({ color:selected ? '#566816' : '#254f43', fillColor:style.fillColor, fillOpacity:style.fillOpacity, weight:selected ? 3 : 1 });
+    point.setStyle({ ...style, weight:selected ? 3 : 1 });
     if (selected && map.hasLayer(symbols)) point.bringToFront();
   }
 
@@ -96,6 +96,11 @@ export function createMap(container, geojson, onSelect, study = {}) {
         textElement('div', '', `${number.format(feature.properties.area_ha)} ha · ${study.label || 'Paracatu, MG'}`),
         textElement('small', '', 'Clique ou pressione Enter para explorar'),
       );
+      if (study.valueLabel) {
+        const reading = textElement('div','','');
+        detail.insertBefore(reading,detail.lastChild);
+        layer.on('tooltipopen', () => { reading.textContent = study.valueLabel(id); });
+      }
       layer.bindTooltip(detail, { direction: 'top', className: 'ac-map-tooltip', sticky: true });
       layer.on('click', () => choose(id));
       layer.on('mouseover', () => {
@@ -107,6 +112,7 @@ export function createMap(container, geojson, onSelect, study = {}) {
         if (!path) return;
         path.setAttribute('tabindex', '0');
         path.setAttribute('role', 'button');
+        path.dataset.mapPivot = id;
         path.setAttribute('aria-label', `Selecionar pivô ANA ${id}, ${number.format(feature.properties.area_ha)} hectares`);
         path.setAttribute('aria-pressed', String(id === selectedId));
         if (preparedPaths.has(path)) return;
@@ -133,7 +139,10 @@ export function createMap(container, geojson, onSelect, study = {}) {
     if (study.symbolBelowZoom && layer.feature.properties.map_point) {
       const [lon, lat] = layer.feature.properties.map_point;
       const point = L.circleMarker([lat, lon], { radius:5.5, bubblingMouseEvents:false }).addTo(symbols);
-      point.bindTooltip(textElement('strong', '', `ANA ${id}`), { direction:'top' });
+      const caption = textElement('strong', '', `ANA ${id}`);
+      point.bindTooltip(caption, { direction:'top' });
+      point.on('add', () => { point.getElement().dataset.mapSymbol = id; });
+      if (study.valueLabel) point.on('tooltipopen', () => { caption.textContent = `ANA ${id} · ${study.valueLabel(id)}`; });
       point.on('click', () => choose(id));
       points.set(id, point);
       styleSymbol(id);
@@ -187,7 +196,7 @@ export function createMap(container, geojson, onSelect, study = {}) {
     element.append(fit, focus);
   }).addTo(map);
 
-  control('bottomleft', 'ac-map-legend', element => {
+  if (!study.compactLegend) control('bottomleft', 'ac-map-legend', element => {
     const line = document.createElement('div');
     line.append(textElement('i', 'ac-map-swatch', ''), textElement('span', '', study.legendLabel || 'Pivôs ANA'));
     const selected = document.createElement('div');
@@ -266,7 +275,7 @@ export function createMap(container, geojson, onSelect, study = {}) {
     setView(view) {
       if (!view) return;
       map.setView([view.lat,view.lng],view.zoom,{ animate:false });
-      if (typeof view.polygonsVisible === 'boolean') {
+      if (!study.compactLegend && typeof view.polygonsVisible === 'boolean') {
         const toggle = container.querySelector('input[aria-label="Exibir camada de pivôs ANA"]');
         if (toggle.checked !== view.polygonsVisible) { toggle.checked=view.polygonsVisible; toggle.dispatchEvent(new Event('change')); }
       }

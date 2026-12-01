@@ -50,7 +50,7 @@ function shell() {
         <section id="territorio" aria-label="Visão territorial do Brasil"></section>
         <section id="estudos" class="studies-section" aria-labelledby="studies-title"><p class="regional-loading" role="status">Carregando catálogo independente de estudos…</p></section>
         <section id="investigacao" class="investigation-section" aria-labelledby="investigation-title"><p role="status">Preparando investigação sobre os pacotes verificados…</p></section>
-        <section id="laboratorio" class="laboratory" aria-labelledby="laboratorio-title"><div class="lab-entry card"><div><h2 id="laboratorio-title">Laboratório AquaClima 2.0</h2><p>Expansão de São Marcos, avaliação de 2025 e recortes orbitais.</p></div><button type="button" id="lab-open" class="primary-button">Abrir laboratório</button><p id="lab-load-state" role="status"></p></div></section>
+        <section id="laboratorio" class="laboratory" aria-labelledby="laboratorio-title"><div class="lab-entry card"><div><h2 id="laboratorio-title">Laboratório científico AquaClima</h2><p>Análises avançadas, comparação de modelos e evidências de satélite.</p></div><button type="button" id="lab-open" class="primary-button">Abrir laboratório</button><p id="lab-load-state" role="status"></p></div></section>
         <section id="explorar" class="intro"><div><div class="eyebrow">OBSERVATÓRIO DE PARACATU, MG · 2022–2024</div><h2>Um olhar sobre a vegetação irrigada.</h2><p>Explore os históricos espectrais e a qualidade das observações dos cinco pivôs do estudo concluído.</p></div><a class="secondary-button intro-link" href="#metodologia">Sobre a pesquisa ${icon('arrow')}</a></section>
         <div class="kpi-grid" aria-label="Resumo do estudo">
           <article class="kpi"><span class="kpi-icon">${icon('map')}</span><div><span>Pivôs monitorados</span><strong id="kpi-pivots">—</strong><small>Polígonos reais · ANA</small></div></article>
@@ -134,7 +134,12 @@ function configureLaboratory() {
     if (!inLab()) intent = undefined;
     else if (!intent) void show();
   });
-  if (inLab()) void show();
+  if (inLab()) {
+    const area = params.get('painel');
+    if (['orbital','observatory','models','regional','anomalies','radar'].includes(area)) {
+      void openArea(area,{pivot:params.get('lab_pivot'),index:params.get('lab_index') === 'ndmi' ? 'ndmi' : 'ndvi',month:params.get('lab_month')});
+    } else void show();
+  }
   return {getController:() => controller,open:openArea};
 }
 

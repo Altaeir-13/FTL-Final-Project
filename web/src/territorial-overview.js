@@ -29,6 +29,13 @@ export const TERRITORIAL_POINTS = Object.freeze([
 ]);
 
 const labels = { '21': 'MA', '22': 'PI', '31': 'MG' };
+// Centers of the published ANA samples, measured from the two packaged GeoJSON bounds.
+const currentPoints = [TERRITORIAL_POINTS[0],
+  { ...TERRITORIAL_POINTS[1], label:'São Marcos', role:'Região principal da pesquisa', coordinates:[-47.47056,-17.56607],
+    description:'São 30 pivôs em Goiás e Minas Gerais. Abra o mapa para escolher uma área.', studyId:'sao-marcos' },
+  { ...TERRITORIAL_POINTS[2], label:'Guadalupe, PI', role:'Teste em outra região', coordinates:[-43.70086,-6.79009],
+    description:'São 10 pivôs com dados de 2025 neste teste. Abra o mapa para escolher uma área.', studyId:'guadalupe' },
+];
 const svgNS = 'http://www.w3.org/2000/svg';
 export function projectTerritorialPoint([longitude, latitude]) {
   if (!Number.isFinite(longitude) || !Number.isFinite(latitude) || Math.abs(longitude) > 180 || Math.abs(latitude) > 90) throw new TypeError('Coordenada territorial inválida.');
@@ -51,17 +58,19 @@ function svgElement(name, attributes = {}, value) {
   return element;
 }
 
-export function mountTerritorialOverview(container, { onOpenStudy = () => {} } = {}) {
+export function mountTerritorialOverview(container, { onOpenStudy = () => {}, mapOnly = false } = {}) {
+  const points = mapOnly ? currentPoints : TERRITORIAL_POINTS;
   container.classList.add('territorial-overview');
   container.setAttribute('aria-labelledby', 'territorial-title');
-  container.innerHTML = `<div class="territorial-heading"><div><span class="eyebrow">TRAJETÓRIA DO PROJETO · BRASIL</span><h2 id="territorial-title">Caxias → Paracatu → Guadalupe</h2><p>Três territórios, três papéis na pesquisa.</p></div><span class="subtle-badge">Contexto territorial · sem cobertura nacional</span></div><div class="territorial-layout"><div class="territorial-map-container"></div><div class="territorial-locations"><div class="territorial-legend" aria-label="Legenda dos papéis territoriais"></div><p class="territorial-point-detail" role="status"></p><details><summary>Fontes e referências geográficas</summary><div class="territorial-sources"></div></details></div></div><p class="territorial-narrative">O AquaClima iniciou sua validação em Paracatu, Minas Gerais, onde a concentração de pivôs facilitou a construção e a auditoria do pipeline. Em seguida, a metodologia foi aplicada exploratoriamente a Guadalupe, no Piauí, após uma seleção territorial orientada por dados oficiais. Essa expansão aproxima a pesquisa da região de Caxias, Maranhão.</p><p class="territorial-footnote">Os marcadores representam a sede pública de Caxias e a localização das amostras de pivôs. A trajetória indica a motivação e as etapas da pesquisa; não representa rotas, expansão operacional ou validação em todo o Brasil.</p>`;
+  container.innerHTML = mapOnly ? `<h2 id="territorial-title">Onde ficam as áreas</h2><div class="territorial-map-container"></div><p class="territorial-point-detail" role="status">Selecione São Marcos ou Guadalupe para abrir o mapa de pivôs.</p>` :
+    `<div class="territorial-heading"><div><span class="eyebrow">TRAJETÓRIA DO PROJETO · BRASIL</span><h2 id="territorial-title">Caxias → Paracatu → Guadalupe</h2><p>Três territórios, três papéis na pesquisa.</p></div><span class="subtle-badge">Contexto territorial · sem cobertura nacional</span></div><div class="territorial-layout"><div class="territorial-map-container"></div><div class="territorial-locations"><div class="territorial-legend" aria-label="Legenda dos papéis territoriais"></div><p class="territorial-point-detail" role="status"></p><details><summary>Fontes e referências geográficas</summary><div class="territorial-sources"></div></details></div></div><p class="territorial-narrative">O AquaClima iniciou sua validação em Paracatu, Minas Gerais, onde a concentração de pivôs facilitou a construção e a auditoria do pipeline. Em seguida, a metodologia foi aplicada exploratoriamente a Guadalupe, no Piauí, após uma seleção territorial orientada por dados oficiais. Essa expansão aproxima a pesquisa da região de Caxias, Maranhão.</p><p class="territorial-footnote">Os marcadores representam a sede pública de Caxias e a localização das amostras de pivôs. A trajetória indica a motivação e as etapas da pesquisa; não representa rotas, expansão operacional ou validação em todo o Brasil.</p>`;
   const mapContainer = container.querySelector('.territorial-map-container');
   const legend = container.querySelector('.territorial-legend');
   const detail = container.querySelector('.territorial-point-detail');
   const sources = container.querySelector('.territorial-sources');
   const svg = svgElement('svg', { viewBox: '0 0 500 470', 'aria-labelledby': 'territorial-map-title territorial-map-description', role: 'group' });
   svg.append(svgElement('title', { id: 'territorial-map-title' }, 'Brasil: estados e três referências territoriais do AquaClima'));
-  svg.append(svgElement('desc', { id: 'territorial-map-description' }, 'Caxias no Maranhão é a origem do pesquisador; Paracatu em Minas Gerais tem estudo científico concluído; Guadalupe no Piauí tem prova exploratória. Use Tab e Enter nos marcadores para explorar.'));
+  svg.append(svgElement('desc', { id: 'territorial-map-description' }, mapOnly ? 'São Marcos, entre Goiás e Minas Gerais, é a região principal. Guadalupe, no Piauí, é a região do teste de transferência. Caxias, no Maranhão, contextualiza a origem do projeto.' : 'Caxias no Maranhão é a origem do pesquisador; Paracatu em Minas Gerais tem estudo científico concluído; Guadalupe no Piauí tem prova exploratória. Use Tab e Enter nos marcadores para explorar.'));
   for (const feature of brazil.features) {
     const code = String(feature.properties.codarea);
     const path = svgElement('path', { d: territorialPath(feature.geometry), class: `territorial-state${labels[code] ? ' territorial-state-highlight' : ''}`, 'fill-rule': 'evenodd' });
@@ -80,7 +89,7 @@ export function mountTerritorialOverview(container, { onOpenStudy = () => {} } =
     buttons.forEach((button, id) => button.setAttribute('aria-pressed', String(id === point.id)));
     if (point.studyId) onOpenStudy(point.studyId);
   };
-  for (const point of TERRITORIAL_POINTS) {
+  for (const point of points) {
     const [x, y] = projectTerritorialPoint(point.coordinates);
     const marker = svgElement('g', { class: `territorial-marker ${point.status}`, tabindex: '0', role: 'button', 'aria-label': `${point.label}: ${point.role}${point.studyId ? '. Abrir investigação.' : '. Sem dados espectrais.'}`, 'aria-pressed': 'false' });
     marker.append(svgElement('circle', { cx: x, cy: y, r: 13, class: 'territorial-marker-halo' }));
@@ -90,6 +99,7 @@ export function mountTerritorialOverview(container, { onOpenStudy = () => {} } =
     marker.addEventListener('click', () => activate(point));
     marker.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); activate(point); } });
     svg.append(marker); markers.set(point.id, marker);
+    if (mapOnly) continue;
     const button = document.createElement('button'); button.type = 'button'; button.className = `territorial-location ${point.status}`; button.dataset.territory = point.id; button.setAttribute('aria-pressed', 'false');
     const name = document.createElement('strong'); name.textContent = `${point.status === 'origin' ? '△' : point.status === 'exploratory' ? '◇' : '●'} ${point.label}`;
     const role = document.createElement('span'); role.textContent = point.role;
@@ -97,9 +107,11 @@ export function mountTerritorialOverview(container, { onOpenStudy = () => {} } =
     button.append(name, role, action); button.addEventListener('click', () => activate(point)); legend.append(button); buttons.set(point.id, button);
     const source = document.createElement('p'); const link = document.createElement('a'); link.href = point.source; link.target = '_blank'; link.rel = 'noreferrer'; link.textContent = `${point.label} · fonte ↗`; source.append(link, document.createTextNode(`. ${point.reference}. WGS84: ${point.coordinates.join(', ')}.`)); sources.append(source);
   }
-  const attribution = document.createElement('p'); const link = document.createElement('a'); link.href = TERRITORIAL_SOURCE.url; link.target = '_blank'; link.rel = 'noreferrer'; link.textContent = TERRITORIAL_SOURCE.name; attribution.append(link, document.createTextNode(`. ${TERRITORIAL_SOURCE.projection} Camada de apresentação ${TERRITORIAL_SOURCE.version}. SHA-256: ${TERRITORIAL_SOURCE.sha256}.`)); sources.prepend(attribution);
-  const attributionCaption = document.createElement('p'); attributionCaption.className = 'territorial-map-attribution'; attributionCaption.textContent = 'IBGE · UF 2022 · projeção equiretangular · dados locais';
+  if (sources) {
+    const attribution = document.createElement('p'); const link = document.createElement('a'); link.href = TERRITORIAL_SOURCE.url; link.target = '_blank'; link.rel = 'noreferrer'; link.textContent = TERRITORIAL_SOURCE.name; attribution.append(link, document.createTextNode(`. ${TERRITORIAL_SOURCE.projection} Camada de apresentação ${TERRITORIAL_SOURCE.version}. SHA-256: ${TERRITORIAL_SOURCE.sha256}.`)); sources.prepend(attribution);
+    detail.textContent = 'Escolha Paracatu ou Guadalupe para abrir uma investigação com dados reais. Caxias indica somente a origem e a motivação regional.';
+  }
+  const attributionCaption = document.createElement('p'); attributionCaption.className = 'territorial-map-attribution'; attributionCaption.textContent = mapOnly ? 'Limites dos estados · IBGE 2022 · mapa vetorial local' : 'IBGE · UF 2022 · projeção equiretangular · dados locais';
   mapContainer.append(svg, attributionCaption);
-  detail.textContent = 'Escolha Paracatu ou Guadalupe para abrir uma investigação com dados reais. Caxias indica somente a origem e a motivação regional.';
-  return { select(id) { const point = TERRITORIAL_POINTS.find(point => point.id === id); if (point) activate(point); } };
+  return { select(id) { const point = points.find(point => point.id === id); if (point) activate(point); } };
 }

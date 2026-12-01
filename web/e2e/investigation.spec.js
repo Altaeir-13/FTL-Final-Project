@@ -35,7 +35,7 @@ test.afterEach(async ({ page }, info) => {
 });
 
 async function open(page, suffix = '') {
-  await page.goto(`./${suffix}`);
+  await page.goto(`./${suffix || '?modo=laboratorio'}`);
   await expect(page.locator('#investigation-region')).toBeVisible();
   await expect(page.locator('#investigation-id')).toHaveText(/^AQ-[a-f0-9]{64}$/);
 }

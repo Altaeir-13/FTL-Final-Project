@@ -99,6 +99,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .work-legend { display:flex; flex-wrap:wrap; gap:7px 16px; padding:9px 14px; border-top:1px solid var(--ac-line); color:var(--ac-mid); font-size:12px; }
 .work-legend span { display:inline-flex; gap:6px; align-items:center; }
 .work-legend i { width:12px; height:12px; border:1px solid #58717b; display:inline-block; flex:none; }
+.work-scale { width:min(275px,100%); }
+.work-scale-key { display:block; height:11px; border:1px solid #627781; border-radius:2px; }
+.work-scale-labels { display:flex; justify-content:space-between; }
+.work-legend .work-dashed { border-style:dashed; }
 .work-list-pane { border-left:1px solid var(--ac-line); padding:15px; min-width:0; }
 .work-list-pane p { margin:10px 0; color:var(--ac-mid); font-size:12px; }
 .work-list { max-height:clamp(248px,29vw,450px); overflow:auto; }

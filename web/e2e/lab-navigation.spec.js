@@ -2,7 +2,7 @@ import {expect,test} from '@playwright/test';
 
 const regional = '**/regions/catalog.json';
 const orbital = page => page.getByRole('link',{name:'Centro orbital',exact:true});
-const laboratory = page => page.getByRole('link',{name:'Laboratório',exact:true});
+const laboratory = page => page.getByRole('link',{name:'Laboratório científico',exact:true});
 const panel = page => page.locator('#lab-cycle04');
 const orbitalTitle = page => panel(page).getByRole('heading',{name:'Comparação orbital · ANA 8087'});
 const modelsTitle = page => panel(page).getByRole('heading',{name:/^Experimentos · /});
@@ -56,7 +56,7 @@ for (const width of [1440,390,320]) {
     test.use({viewport:{width,height:900},serviceWorkers:'block'});
 
     test('first orbital click opens the comparator while the regional catalog is pending', async ({page}) => {
-      await withPendingCatalog(page,'./',async catalog => {
+      await withPendingCatalog(page,'./?modo=laboratorio',async catalog => {
         await orbital(page).click();
         await expectComparison(page);
         await expect(page.locator('.regional-loading')).toBeVisible();
@@ -71,7 +71,7 @@ for (const width of [1440,390,320]) {
       const paths = [];
       page.on('request',request => paths.push(new URL(request.url()).pathname));
       try {
-        await withPendingCatalog(page,'./',async () => {
+        await withPendingCatalog(page,'./?modo=laboratorio',async () => {
           await orbital(page).click();
           await lab.received;
           await laboratory(page).click();
@@ -109,7 +109,7 @@ for (const width of [1440,390,320]) {
     });
 
     test('overview Images and radar link works with the keyboard before regional data arrives', async ({page}) => {
-      await withPendingCatalog(page,'./',async () => {
+      await withPendingCatalog(page,'./?modo=laboratorio',async () => {
         const link = page.getByRole('link',{name:/Imagens e radar/});
         await link.focus();
         await expect(link).toBeFocused();
@@ -136,7 +136,7 @@ for (const width of [1440,390,320]) {
     test('abandoning an in-flight opening does not replay it when returning via history', async ({page}) => {
       const lab = await holdResponse(page,'**/lab/data.json');
       try {
-        await withPendingCatalog(page,'./',async () => {
+        await withPendingCatalog(page,'./?modo=laboratorio',async () => {
           await orbital(page).click();
           await lab.received;
           await page.getByRole('link',{name:'Visão geral',exact:true}).click();
@@ -157,7 +157,7 @@ for (const width of [1440,390,320]) {
 
     test('regional HTTP 503 is isolated and the orbital intent can be retried explicitly', async ({page}) => {
       await page.context().route('**/lab/manifest.json',route => route.fulfill({status:503}),{times:1});
-      await withPendingCatalog(page,'./',async catalog => {
+      await withPendingCatalog(page,'./?modo=laboratorio',async catalog => {
         await orbital(page).click();
         await expect(page.locator('#lab-load-state')).toContainText('503');
         await catalog.release({status:503});

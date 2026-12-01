@@ -51,7 +51,7 @@ test.afterEach(async ({ page }, testInfo) => {
 });
 
 async function open(page, suffix = '') {
-  await page.goto(`./${suffix}`);
+  await page.goto(`./${suffix || '?modo=laboratorio'}`);
   await expect(page.locator('#kpi-observations')).toHaveText('256');
 }
 
@@ -329,7 +329,7 @@ test('scientific notes meet WCAG text contrast and reduced motion is respected',
 test('missing mandatory data fails visibly instead of rendering invented values', async ({ page }) => {
   test.info().annotations.push({ type: 'expected-load-failure', description: '404 deliberado em monthly.csv.' });
   await page.route('**/data/**/monthly.csv', route => route.fulfill({ status: 404, contentType: 'text/plain', body: 'Pacote ausente para teste de falha.' }));
-  await page.goto('./');
+  await page.goto('./?modo=laboratorio');
   await expect(page.getByRole('heading', { name: 'Não foi possível abrir o pacote científico.' })).toBeVisible();
   await expect(page.locator('.load-error')).toContainText('HTTP 404');
   await expect(page.locator('#kpi-observations')).toHaveCount(0);
@@ -341,7 +341,7 @@ test('corrupted scientific bytes fail the browser SHA-256 validation', async ({ 
   const corrupted = Buffer.from(original);
   corrupted[corrupted.length - 2] = corrupted[corrupted.length - 2] === 97 ? 98 : 97;
   await page.route('**/data/**/monthly.csv', route => route.fulfill({ status: 200, contentType: 'text/csv; charset=utf-8', body: corrupted }));
-  await page.goto('./');
+  await page.goto('./?modo=laboratorio');
   await expect(page.getByRole('heading', { name: 'Não foi possível abrir o pacote científico.' })).toBeVisible();
   await expect(page.locator('.load-error')).toContainText('SHA-256 de monthly');
   await expect(page.locator('#series-chart')).toHaveCount(0);

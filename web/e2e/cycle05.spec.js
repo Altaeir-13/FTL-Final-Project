@@ -14,7 +14,7 @@ test.beforeEach(async ({context}, info) => {
 test('overview uses registered denominators and heavier resources wait for navigation', async ({page}) => {
   const requests = [];
   page.on('request', request => requests.push(new URL(request.url()).pathname));
-  await page.goto('./');
+  await page.goto('./?modo=laboratorio');
   const metrics = page.locator('[data-product-metrics]');
   await expect(metrics).toContainText('1.245 / 1.440');
   await expect(metrics).toContainText('316 / 330');
@@ -107,7 +107,7 @@ test('the investigation link binds selections and both inventories, the A4 repor
 });
 
 test('optical comparison exposes exact clipping, complementary grid and recovered controls', async ({page}) => {
-  await page.goto('./');
+  await page.goto('./?modo=laboratorio');
   await page.locator('.product-bar [data-lab-area=orbital]').click();
   await expect(panel(page).getByText(/1\.246 pixels ficam abaixo/)).toBeVisible();
   await panel(page).getByLabel('Modo de comparação').selectOption('side');
@@ -237,7 +237,7 @@ for (const width of [320,390,768,1024,1440,1920]) {
   test(`navigation and map remain operable at ${width}px`, async ({page}) => {
     await page.setViewportSize({width,height:850});
     await page.emulateMedia({reducedMotion:'reduce'});
-    await page.goto('./');
+    await page.goto('./?modo=laboratorio');
     const nav = page.locator('.product-bar nav');
     const link = nav.getByRole('link',{name:'Observatório',exact:true});
     await link.focus();
